@@ -55,7 +55,7 @@ $mod_strings = array(
     // END Dashlet Categories
 
     'ERR_DELETE_RECORD' => 'È necessario specificare un numero di record per eliminare l\'account.',
-    'LBL_ACCOUNT_INFORMATION' => 'OVERVIEW', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
+    'LBL_ACCOUNT_INFORMATION' => 'PANORAMICA', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
     'LBL_ACCOUNT_NAME' => 'Nome azienda:',
     'LBL_ACCOUNT' => 'Azienda:',
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Attività',
