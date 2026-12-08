@@ -86,8 +86,8 @@ $mod_strings = array(
     'LBL_ANY_STREET' => '123 Main Street',
     'LBL_ANY_TOWN' => 'Anytown',
     'LBL_ANY_WHERE' => '12345',
-    'LBL_COMPANY_REG_NO' => 'Company Registration No.',
-    'LBL_REGISTERED_OFFICE' => 'Registered office',
+    'LBL_COMPANY_REG_NO' => '公司注册号',
+    'LBL_REGISTERED_OFFICE' => '注册办公地址',
     'LBL_SUMMARY' => '摘要',
 
     'LBL_QUOTE_GROUP_SAMPLE' => '报价组示例',
