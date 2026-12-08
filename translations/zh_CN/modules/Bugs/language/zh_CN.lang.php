@@ -59,11 +59,11 @@ $mod_strings = array(
     'LBL_LIST_NUMBER' => '编号',
     'LBL_LIST_SUBJECT' => '主题',
     'LBL_LIST_STATUS' => '状态',
-    'LBL_LIST_PRIORITY' => 'Priority',
+    'LBL_LIST_PRIORITY' => '优先级',
     'LBL_LIST_RESOLUTION' => '附加信息',
     'LBL_LIST_LAST_MODIFIED' => '最新修改',
     'LBL_INVITEE' => '联系人',
-    'LBL_TYPE' => 'Type:',
+    'LBL_TYPE' => '类型：',
     'LBL_LIST_TYPE' => '类型',
     'LBL_RESOLUTION' => '分析',
     'LBL_RELEASE' => '版本',
@@ -84,8 +84,8 @@ $mod_strings = array(
 
     'LBL_LIST_EMAIL_ADDRESS' => 'Email 地址',
     'LBL_LIST_CONTACT_NAME' => '联系人',
-    'LBL_LIST_ACCOUNT_NAME' => 'Account Name',
-    'LBL_LIST_PHONE' => 'Phone',
+    'LBL_LIST_ACCOUNT_NAME' => '客户名称',
+    'LBL_LIST_PHONE' => '电话',
     'NTC_DELETE_CONFIRMATION' => '您确定要删除此项记录？',
     'NTC_SNOOZE_CONFIRMATION' => '确定要暂停吗？',
 
@@ -97,7 +97,7 @@ $mod_strings = array(
     'LBL_CASES_SUBPANEL_TITLE' => '客户反馈',
     'LBL_PROJECTS_SUBPANEL_TITLE' => '项目',
     'LBL_DOCUMENTS_SUBPANEL_TITLE' => '文档',
-    'LBL_LIST_ASSIGNED_TO_NAME' => 'Assigned User',
+    'LBL_LIST_ASSIGNED_TO_NAME' => '负责人',
     'LBL_ASSIGNED_TO_NAME' => '分配给',
 
     'LBL_BUG_INFORMATION' => 'OVERVIEW', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
