@@ -4471,7 +4471,7 @@ $app_strings['LBL_DRAFT_DELETED_SUCCESSFULLY'] = 'Draft Deleted Successfully.';
 
 $app_strings['LBL_CANNOT_DELETE_LATEST_REVISION'] = 'You cannot delete the latest revision of a document.';
 $app_strings['LBL_NO_DOCUMENT_ID_PROVIDED'] = 'Cannot find document to delete revision, no document id provided.';
-$app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Cannot find docuemnt revision to delete, no record id provided.';
+$app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Cannot find document revision to delete, no record id provided.';
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Are you sure you want to delete this revision?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Document not found.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'One or more attached documents have been deleted and cannot be sent.';
@@ -4489,11 +4489,11 @@ $app_strings['LBL_MIGRATE_GOOGLE_CALENDAR_SYNC_USERS_SIBLING_RUNNING'] = 'Cannot
 
 $app_strings['LBL_CANNOT_DELETE_LATEST_REVISION'] = 'You cannot delete the latest revision of a document.';
 $app_strings['LBL_NO_DOCUMENT_ID_PROVIDED'] = 'Cannot find document to delete revision, no document id provided.';
-$app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Cannot find docuemnt revision to delete, no record id provided.';
+$app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Cannot find document revision to delete, no record id provided.';
 
 $app_strings['LBL_CANNOT_DELETE_LATEST_REVISION'] = 'You cannot delete the latest revision of a document.';
 $app_strings['LBL_NO_DOCUMENT_ID_PROVIDED'] = 'Cannot find document to delete revision, no document id provided.';
-$app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Cannot find docuemnt revision to delete, no record id provided.';
+$app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Cannot find document revision to delete, no record id provided.';
 
 $app_list_strings['email_import_timeframe_start_dom'] = [
     '-1 year' => '1 Year',
