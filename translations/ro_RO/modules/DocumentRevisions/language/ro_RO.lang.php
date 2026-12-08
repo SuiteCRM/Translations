@@ -45,7 +45,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = array(
     //module
     'LBL_MODULE_NAME' => 'Revizii de documente',
-    'LBL_NEW_REVISION' => 'Add Revision',
+    'LBL_NEW_REVISION' => 'Adaugă revizie',
 
     'LNK_NEW_DOCUMENT' => 'Creează document',
     'LNK_DOCUMENT_LIST' => 'Documente',
@@ -71,7 +71,7 @@ $mod_strings = array(
     //document revisions.
     'LBL_REV_LIST_REVISION' => 'Revizie',
     'LBL_REV_LIST_ENTERED' => 'Creat la',
-    'LBL_REV_LIST_CREATED' => 'Created by',
+    'LBL_REV_LIST_CREATED' => 'Creat de',
     'LBL_REV_LIST_LOG' => 'Jurnalul de modificări',
     'LBL_REV_LIST_FILENAME' => 'Nume fișier',
 
