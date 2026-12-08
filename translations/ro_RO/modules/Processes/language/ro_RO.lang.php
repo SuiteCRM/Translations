@@ -36,22 +36,22 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = [
 
     // Module naming
-    'LBL_LIST_FORM_TITLE' => 'Processes List',
-    'LBL_MODULE_NAME' => 'Processes',
-    'LBL_MODULE_TITLE' => 'Processes',
-    'LBL_HOMEPAGE_TITLE' => 'My Processes',
-    'LNK_NEW_RECORD' => 'Create Process',
-    'LNK_LIST' => 'View Processes',
-    'LBL_SEARCH_FORM_TITLE' => 'Search Processes',
-    'LBL_NEW_FORM_TITLE' => 'New Process',
+    'LBL_LIST_FORM_TITLE' => 'Listă procese',
+    'LBL_MODULE_NAME' => 'Procese',
+    'LBL_MODULE_TITLE' => 'Procese',
+    'LBL_HOMEPAGE_TITLE' => 'Procesele mele',
+    'LNK_NEW_RECORD' => 'Creează proces',
+    'LNK_LIST' => 'Vezi procesele',
+    'LBL_SEARCH_FORM_TITLE' => 'Caută procese',
+    'LBL_NEW_FORM_TITLE' => 'Proces nou',
 
     // Rerun/dismiss confirmation messages (reference this module by name)
-    'LBL_RERUN_CONFIRMATION' => 'Are you sure you want to re-run this process from scratch? All existing items will be removed and the process will restart.',
-    'LBL_RERUN_SUCCESS' => 'Process has been re-queued and will restart from the beginning.',
-    'LBL_DISMISS_CONFIRMATION' => 'Are you sure you want to dismiss this process? This will remove it and all associated data.',
-    'LBL_DISMISS_SUCCESS' => 'Process dismissed successfully.',
+    'LBL_RERUN_CONFIRMATION' => 'Sigur doriți să reexecutați acest proces de la zero? Toate elementele existente vor fi eliminate și procesul va reporni.',
+    'LBL_RERUN_SUCCESS' => 'Procesul a fost reintrodus în coadă și va reporni de la început.',
+    'LBL_DISMISS_CONFIRMATION' => 'Sigur doriți să închideți acest proces? Aceasta va elimina procesul și toate datele asociate.',
+    'LBL_DISMISS_SUCCESS' => 'Procesul a fost închis cu succes.',
 
     // Type footnotes
-    'LBL_TYPE_BACKGROUND_HELP' => 'This process runs in the background via the message queue worker. It processes items in batches and does not block the UI.',
-    'LBL_TYPE_IMMEDIATE_HELP' => 'This process runs immediately when triggered. It processes all items in a single request and may take longer for large datasets.',
+    'LBL_TYPE_BACKGROUND_HELP' => 'Acest proces rulează în fundal prin procesul de lucru al cozii de mesaje. Procesează elementele în loturi și nu blochează interfața.',
+    'LBL_TYPE_IMMEDIATE_HELP' => 'Acest proces rulează imediat când este declanșat. Procesează toate elementele într-o singură cerere și poate dura mai mult pentru seturi mari de date.',
 ];
