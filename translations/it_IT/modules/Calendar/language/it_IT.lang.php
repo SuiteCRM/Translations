@@ -113,7 +113,7 @@ $mod_strings = array(
     'LBL_ERROR_LOADING' => 'Errore durante il caricamento',
     'LBL_GOTO_DATE' => 'Vai a data',
     'NOTICE_DURATION_TIME' => 'La durata deve essere superiore a 0',
-    'LBL_STYLE_BASIC' => 'BASIC', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
+    'LBL_STYLE_BASIC' => 'BASE', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
     'LBL_STYLE_ADVANCED' => 'Avanzate', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
 
     'LBL_NO_USER' => 'Nessuna corrispondenza per il campo: Assegnato a',
