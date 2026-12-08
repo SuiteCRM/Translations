@@ -2215,7 +2215,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Pokreće ga SuiteCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Ovaj program je besplatan; možete ga distribuirati i/ili modificirati pod uvjetima GNU Affero General Public License, inačice 3, koju je objavila Fondacija za slobodni softver, uključujući dodatnu dozvolu navedenu u zaglavlju izvornog koda.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Resetiraj lozinku',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Pošalji potvrdnu e-poštu za uključenje',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Potvrdi slanje e-pošte uključenja samo za tvrtke/kontakte/potencijalne klijente/potencijalne kupce',
