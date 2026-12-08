@@ -76,7 +76,7 @@ $mod_strings = [
     'LBL_TYPE' => 'Typ',
     'LBL_CONNECTOR' => 'Konektor',
     'LBL_REDIRECT_URI' => 'Przekieruj URI',
-    'LBL_REDIRECT_URI_TYPE' => 'Redirect URI Type',
+    'LBL_REDIRECT_URI_TYPE' => 'Typ URI przekierowania',
 
     'LBL_CLIENT_ID' => 'Identyfikator klienta',
     'LBL_CLIENT_SECRET' => 'Tajny klucz klienta',
@@ -101,7 +101,7 @@ $mod_strings = [
 
 
     'LNK_LIST_CREATE_NEW_PERSONAL' => 'Nowy osobisty dostawca OAuth',
-    'LNK_LIST_CREATE_NEW_GROUP' => 'New Group OAuth Provider',
+    'LNK_LIST_CREATE_NEW_GROUP' => 'Nowy grupowy dostawca OAuth',
     'LNK_LIST_INBOUND_EMAILS' => 'Konta e-mail poczty przychodzącej',
     'LNK_LIST_OUTBOUND_EMAILS' => 'Konta poczty wychodzącej',
     'LNK_LIST_EXTERNAL_OAUTH_CONNECTION' => 'Zewnętrzne połączenia OAuth',
