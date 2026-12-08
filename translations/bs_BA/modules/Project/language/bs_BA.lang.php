@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Popis resursa',
     'LBL_REMOVE' => 'Ukloni',
     'LBL_VIEW_DETAIL' => 'Pogledajte detalje',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Uzmite u obzir radne dane',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
 
     'LBL_IMPORT_PROJECTS' => 'Import Projects',
 
