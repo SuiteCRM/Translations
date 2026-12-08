@@ -127,9 +127,9 @@ $mod_strings = array(
     'LBL_DEFAULT' => 'Tutte le liste Obiettivi',
     'LBL_MESSAGE_QUEUE_TITLE' => 'Coda Messaggi',
 
-    'LBL_LOG_ENTRIES_TARGETED_TITLE' => 'Sent/Attempted',
+    'LBL_LOG_ENTRIES_TARGETED_TITLE' => 'Inviate/Tentate',
     'LBL_LOG_ENTRIES_SEND_ERROR_TITLE' => 'Messaggi non consegnati, Altro',
-    'LBL_LOG_ENTRIES_BOUNCED_TITLE' => 'Bounced Messages',
+    'LBL_LOG_ENTRIES_BOUNCED_TITLE' => 'Messaggi respinti',
     'LBL_LOG_ENTRIES_INVALID_EMAIL_TITLE' => 'Messaggi non consegnati, Indirizzo non valido',
     'LBL_LOG_ENTRIES_LINK_TITLE' => 'Click sui Link',
     'LBL_LOG_ENTRIES_VIEWED_TITLE' => 'Messaggio Letto',
@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_NEWSLETTERS' => 'Newsletters',
     'LBL_NEWSLETTER' => 'Newsletter',
     'LBL_SURVEY' => 'Sondaggio',
-    'LBL_NEWSLETTER_FORENTRY' => 'NewsLetter',
+    'LBL_NEWSLETTER_FORENTRY' => 'Newsletter',
     'LBL_CREATE_NEWSLETTER' => 'Crea nuova Newsletter',
     'LBL_LIST_NAME' => 'Nome Contatto',
     'LBL_INBOUND_EMAIL_SETTINGS' => 'Impostazioni Posta in Arrivo',
@@ -267,8 +267,8 @@ $mod_strings = array(
     //email setup wizard
     'LBL_WIZ_FROM_NAME' => 'Nome mittente:',
     'LBL_WIZ_FROM_ADDRESS' => 'Destinatario:',
-    'LBL_EMAILS_PER_RUN' => 'Number of emails processed/sent per batch:',
-    'LBL_CAMPAIGN_MARKETING_RECORDS_PER_RUN' => 'Number of emails marketing records to process per run:',
+    'LBL_EMAILS_PER_RUN' => 'Numero di email elaborate/inviate per batch:',
+    'LBL_CAMPAIGN_MARKETING_RECORDS_PER_RUN' => 'Numero di record di email marketing da elaborare per esecuzione:',
     'LBL_CUSTOM_LOCATION' => 'Specificato dall\'utente',
     'LBL_DEFAULT_LOCATION' => 'Predefinita',
     'ERR_INT_ONLY_EMAIL_PER_RUN' => 'Soltanto i valori di numero intero tengono conto del numero di email trasmesse per batch',
@@ -350,7 +350,7 @@ $mod_strings = array(
     //Campaign charts
     'LBL_CAMPAIGN_RETURN_ON_INVESTMENT' => 'Ritorno dell´investimento della campagna',
     'LBL_CAMPAIGN_RESPONSE_BY_RECIPIENT_ACTIVITY' => 'Risposta alla campagna in seguito ad attività svolta dai destinatari',
-    'LBL_LOG_ENTRIES_BLOCKED_TITLE' => 'Suppressed/Blocked',
+    'LBL_LOG_ENTRIES_BLOCKED_TITLE' => 'Soppresse/Bloccate',
 
     'LBL_AMOUNT_IN' => 'Importo in',
 
@@ -379,7 +379,7 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'Opportunità',
 
     'LBL_LEAD_FORM_WIZARD' => 'Lead Form guidata',
-    'LBL_CAMPAIGN_INFORMATION' => 'OVERVIEW', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
+    'LBL_CAMPAIGN_INFORMATION' => 'PANORAMICA', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
     'LBL_EDIT_BUTTON' => 'Guida',
     'LBL_YEAR' => "Anno",
     'LBL_DAY' => "Giorno",
@@ -470,16 +470,16 @@ $mod_strings = array(
     'LBL_EMAIL_MARKETING' => 'Email Marketing',
     'LBL_QUEUE_ITEMS' => 'Elementi in coda',
     'LBL_PROSPECT_LISTS' => 'Liste Obiettivi',
-    'LBL_SUPPRESSION_LISTS' => 'Suppression Lists',
-    'LBL_SUPPRESSION_LISTS_HELP' => 'Applied on all marketing records sent for this campaign.',
-    'LBL_SUPPRESSION_LISTS_UNSUBSCRIBED_HELP' => 'Unsubscriptions (opt-outs) will be added to one of the id suppression list.',
-    'LBL_SUPPRESSION_LISTS_UNSUBSCRIBED_AUTO_CREATE_HELP' => 'If no id suppression list is selected, the system will create a default suppression list for this campaign.',
-    'LBL_SUPPRESSION_LISTS_UNSUBSCRIBED_NONE_SELECTED_HELP' => 'If all id suppression lists are removed, upon unsubscription (opt-out) the email address will be globally opted-out.',
+    'LBL_SUPPRESSION_LISTS' => 'Liste di soppressione',
+    'LBL_SUPPRESSION_LISTS_HELP' => 'Applicate a tutti i record di marketing inviati per questa campagna.',
+    'LBL_SUPPRESSION_LISTS_UNSUBSCRIBED_HELP' => 'Le disiscrizioni (opt-out) verranno aggiunte a una delle liste di soppressione id.',
+    'LBL_SUPPRESSION_LISTS_UNSUBSCRIBED_AUTO_CREATE_HELP' => 'Se non viene selezionata nessuna lista di soppressione id, il sistema creerà una lista di soppressione predefinita per questa campagna.',
+    'LBL_SUPPRESSION_LISTS_UNSUBSCRIBED_NONE_SELECTED_HELP' => 'Se vengono rimosse tutte le liste di soppressione id, in caso di disiscrizione (opt-out) l\'indirizzo email verrà escluso globalmente.',
     'LBL_SURVEYRESPONSES_CAMPAIGNS_FROM_SURVEYRESPONSES_TITLE' => 'Risposte al sondaggio',
     'LBL_CAMPAIGN_SURVEY' => "Sondaggio",
-    'LBL_CAMPAIGN_ACTIONS' => 'Campaign Actions',
-    'LBL_NEW_EM_SURVEY' => 'Create Survey Email Marketing',
-    'LBL_TARGET_LISTS_HELP' => 'Target lists that are available on marketing records.',
-    'LBL_CAMPAIGN_START_DATE_HELP' => 'Reference date for the campaign to start.',
-    'LBL_CAMPAIGN_END_DATE_HELP' => 'Reference date for the campaign to end. Does not impact marketing send process.',
+    'LBL_CAMPAIGN_ACTIONS' => 'Azioni della campagna',
+    'LBL_NEW_EM_SURVEY' => 'Crea email marketing di sondaggio',
+    'LBL_TARGET_LISTS_HELP' => 'Liste di target disponibili nei record di marketing.',
+    'LBL_CAMPAIGN_START_DATE_HELP' => 'Data di riferimento per l\'inizio della campagna.',
+    'LBL_CAMPAIGN_END_DATE_HELP' => 'Data di riferimento per la fine della campagna. Non influisce sul processo di invio del marketing.',
 );
