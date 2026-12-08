@@ -4276,7 +4276,7 @@ $app_strings['LBL_HUGE'] = 'Mycket stor';
 $app_strings['LBL_DEFAULT'] = 'Standard';
 $app_strings['LBL_APPLY'] = 'Tillämpa';
 $app_strings['LBL_INSERT_LINK_URL_DESCRIPTION'] = 'Infoga URL eller e-postadress:';
-$app_strings['LBL_INSERT_LINK_PLACEHOLDER'] = 't.ex.: https://www.example.com';
+$app_strings['LBL_INSERT_LINK_PLACEHOLDER'] = 't.ex.: https://www.exempel.se';
 
 $app_strings['LBL_COLOR_BLACK'] = 'Svart';
 $app_strings['LBL_COLOR_FIREBRICK'] = 'Eldtegelröd';
