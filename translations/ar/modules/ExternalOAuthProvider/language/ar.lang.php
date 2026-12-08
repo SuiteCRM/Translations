@@ -76,7 +76,7 @@ $mod_strings = [
     'LBL_TYPE' => 'النوع',
     'LBL_CONNECTOR' => 'موصل',
     'LBL_REDIRECT_URI' => 'رابط إعادة التوجيه',
-    'LBL_REDIRECT_URI_TYPE' => 'Redirect URI Type',
+    'LBL_REDIRECT_URI_TYPE' => 'نوع عنوان إعادة التوجيه',
 
     'LBL_CLIENT_ID' => 'معرف العميل',
     'LBL_CLIENT_SECRET' => 'المفتاح السري للعميل',
@@ -100,8 +100,8 @@ $mod_strings = [
     'LBL_OTHER' => 'أخرى',
 
 
-    'LNK_LIST_CREATE_NEW_PERSONAL' => 'New Personal OAuth Provider',
-    'LNK_LIST_CREATE_NEW_GROUP' => 'New Group OAuth Provider',
+    'LNK_LIST_CREATE_NEW_PERSONAL' => 'مزود OAuth شخصي جديد',
+    'LNK_LIST_CREATE_NEW_GROUP' => 'مزود OAuth جماعي جديد',
     'LNK_LIST_INBOUND_EMAILS' => 'حسابات البريد الإلكتروني الوارد',
     'LNK_LIST_OUTBOUND_EMAILS' => 'حسابات البريد الإلكتروني الصادر',
     'LNK_LIST_EXTERNAL_OAUTH_CONNECTION' => 'اتصالات OAuth الخارجية',
