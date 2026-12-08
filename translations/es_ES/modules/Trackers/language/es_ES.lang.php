@@ -44,11 +44,11 @@ if (!defined('sugarEntry') || !sugarEntry) {
 
 $mod_strings = array(
     //Column header mapping
-    'action' => 'Action',
-    'date_modified' => 'Date of Last Action',
+    'action' => 'Acción',
+    'date_modified' => 'Fecha de última acción',
     'item_id' => 'ID',
     'item_summary' => 'Nombre',
-    'module_name' => 'Module Name',
+    'module_name' => 'Nombre del módulo',
     'users' => 'Usuarios',
 
     //Administration related labels
