@@ -164,6 +164,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'İmkanlar',
     'LBL_CASES_SUBPANEL_TITLE' => 'Mübahisələr',
     'LBL_BUGS_SUBPANEL_TITLE' => 'Boşluqlar',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Sənədlər',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'Rəhbərlər',
 
     'LBL_AOS_CONTRACTS' => 'Müqavilələr',
 );
