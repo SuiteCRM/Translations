@@ -42,10 +42,10 @@ if (!defined('sugarEntry') || !sugarEntry) {
     die('Not A Valid Entry Point');
 }
 
-$mod_strings['LBL_MAP'] = 'Map';
-$mod_strings['LBL_MODULE_NAME'] = 'Maps';
+$mod_strings['LBL_MAP'] = 'Carte';
+$mod_strings['LBL_MODULE_NAME'] = 'Cartes';
 $mod_strings['LBL_MODULE_TITLE'] = 'Cartes: Accueil';
-$mod_strings['LBL_MODULE_ID'] = 'Maps';
+$mod_strings['LBL_MODULE_ID'] = 'Cartes';
 $mod_strings['LBL_LIST_FORM_TITLE'] = 'Liste Cartes';
 $mod_strings['LBL_MAP_CUSTOM_MARKER'] = 'Marqueur Personnalisé';
 $mod_strings['LBL_MAP_CUSTOM_AREA'] = 'Zone Personnalisée';
@@ -59,7 +59,7 @@ $mod_strings['LBL_UNIT_TYPE'] = 'Type Unité:';
 $mod_strings['LBL_MAP_DISPLAY'] = 'Affichage Carte';
 $mod_strings['LBL_MAP_LEGEND'] = 'Légende:';
 $mod_strings['LBL_MAP_USER_GROUPS'] = 'Groupes:';
-$mod_strings['LBL_MAP_GROUP'] = 'Group';
+$mod_strings['LBL_MAP_GROUP'] = 'Groupe';
 $mod_strings['LBL_MAP_TYPE'] = 'Type';
 $mod_strings['LBL_MAP_ASSIGNED_TO'] = 'Assigné à:';
 $mod_strings['LBL_MAP_GET_DIRECTIONS'] = 'Obtenir Directions';
@@ -82,13 +82,13 @@ $mod_strings['LBL_MODULE_HEADING'] = 'Module';
 
 $mod_strings['LBL_N/A'] = 's.o.';
 $mod_strings['LBL_ZERO_RESULTS'] = 'Aucun résultat';
-$mod_strings['LBL_OK'] = 'Ok';
+$mod_strings['LBL_OK'] = 'OK';
 $mod_strings['LBL_INVALID_REQUEST'] = 'Demande non valide';
 $mod_strings['LBL_APPROXIMATE'] = 'Environ';
 $mod_strings['LBL_EMPTY'] = 'Vide';
 
 $mod_strings['LBL_MODULE_TOTAL_HEADING'] = 'Total';
-$mod_strings['LBL_MODULE_RESET_HEADING'] = 'Reset';
+$mod_strings['LBL_MODULE_RESET_HEADING'] = 'Réinitialiser';
 $mod_strings['LBL_GEOCODED_COUNTS_DESCRIPTION'] = 'Le tableau plus bas indique le nombre d’objets module géocodés, regroupés par réponse de géocodage. N’oubliez pas que la limite d’utilisation de Google Maps standard est de 2500 visites par jour. Ce module met en cache les informations de géocodage des adresses au cours du traitement afin de réduire le nombre total de demandes nécessaires.';
 
 $mod_strings['LBL_CRON_INSTRUCTIONS'] = 'Pour traiter les demandes de géocodage, il est recommandé de configurer une tâche Cron tous les soirs. Un point d’entrée personnalisé a été créé à cet effet et accessible sans authentification. L’URL ci-dessous est destinée à être utilisée avec une tâche administrative à la demande. Consultez la documentation pour plus d’informations.';
@@ -105,11 +105,11 @@ $mod_strings['LBL_BILLING_ADDRESS'] = 'Adresse Facturation';
 $mod_strings['LBL_SHIPPING_ADDRESS'] = 'Adresse Livraison';
 $mod_strings['LBL_PRIMARY_ADDRESS'] = 'Adresse Principale';
 $mod_strings['LBL_ALTERNATIVE_ADDRESS'] = 'Autre adresse';
-$mod_strings['LBL_ADDRESS_FLEX_RELATE'] = 'Flex Relate';
+$mod_strings['LBL_ADDRESS_FLEX_RELATE'] = 'Relation flexible';
 $mod_strings['LBL_ADDRESS_ADDRESS'] = 'Adresse (Simple, Utilisateurs)';
 $mod_strings['LBL_ADDRESS_CUSTOM'] = 'Personnalisé (Custom Controller Logic)';
-$mod_strings['LBL_ENABLED'] = 'Enabled';
-$mod_strings['LBL_DISABLED'] = 'Disabled';
+$mod_strings['LBL_ENABLED'] = 'Activé';
+$mod_strings['LBL_DISABLED'] = 'Désactivé';
 $mod_strings['LBL_DEFAULT'] = 'Défaut:';
 $mod_strings['LBL_CONFIG_DEFAULT'] = 'Défaut:';
 
@@ -182,7 +182,7 @@ $mod_strings['LBL_CONFIG_MAP_CLUSTER_GRID_SIZE_DESC'] = "« map_clusterer_grid_s
 $mod_strings['LBL_CONFIG_MAP_MARKERS_CLUSTERER_MAX_ZOOM_TITLE'] = "Marqueurs Clusterer Max Zoom:";
 $mod_strings['LBL_CONFIG_MAP_MARKERS_CLUSTERER_MAX_ZOOM_DESC'] = "« map_clusterer_max_zoom » est utilisée pour définir le niveau de zoom maximum  auquel le regroupement ne sera pas appliquée.";
 $mod_strings['LBL_CONFIG_CUSTOM_CONTROLLER_DESC'] = "Remarque importante: Tous les paramètres enregistrés peuvent être trouvés dans le tableau 'config' sous la catégorie 'jjwg'. Notez qu'un fichier controller.php personnalisé ne doit plus être utilisé pour remplacer les paramètres.";
-$mod_strings['LBL_JJWG_MAPS_JJWG_AREAS_FROM_JJWG_AREAS_TITLE'] = 'Areas';
+$mod_strings['LBL_JJWG_MAPS_JJWG_AREAS_FROM_JJWG_AREAS_TITLE'] = 'Zones';
 $mod_strings['LBL_JJWG_MAPS_JJWG_MARKERS_FROM_JJWG_MARKERS_TITLE'] = 'Marqueurs';
 $mod_strings['LBL_PARENT_ID'] = 'Parent (ID):';
 $mod_strings['LBL_JJWP_PARTNERS'] = 'Partenaires JJWP';
