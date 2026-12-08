@@ -2199,7 +2199,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Zasnovano na SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Ovaj program je besplatan softver; možete ga redistributirati i/ili modifikovati po pravilima GNU Affero Opšte javne licence verzije 3 koju je objavila Fondacija za besplatan softver (GNU Affero General Public License 3, Free Software Foundation), uključujući dodatna ovlaštenja data u zaglavlju otvorenog osnovnog koda.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Resetovanje Lozinke',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Send Confirm Opt In Email',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Confirm Opt In Email sending only for Accounts/Contacts/Leads/Prospects',
