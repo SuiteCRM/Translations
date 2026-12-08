@@ -83,7 +83,7 @@ $mod_strings = array(
 
     'LBL_LIST_NAME' => 'Nome Contatto',
     'LBL_LIST_PARENT_NAME' => 'Progetto',
-    'LBL_SEARCH_FORM_TITLE' => 'Project Task Search',
+    'LBL_SEARCH_FORM_TITLE' => 'Ricerca Attività di progetto',
     'LBL_LIST_PERCENT_COMPLETE' => 'Progresso (%)',
     'LBL_LIST_STATUS' => 'Stato',
     'LBL_LIST_ASSIGNED_USER_ID' => 'Assegnato A',
@@ -91,7 +91,7 @@ $mod_strings = array(
     'LBL_LIST_PRIORITY' => 'Priorità',
     'LBL_LIST_CLOSE' => 'Chiudi',
     'LBL_PROJECT_NAME' => 'Nome Progetto',
-    'LBL_LIST_FORM_TITLE' => 'Project Task List',
+    'LBL_LIST_FORM_TITLE' => 'Elenco Attività di progetto',
 
     'LNK_NEW_PROJECT' => 'Nuovo Progetto',
     'LNK_PROJECT_LIST' => 'Visualizza Progetti',
