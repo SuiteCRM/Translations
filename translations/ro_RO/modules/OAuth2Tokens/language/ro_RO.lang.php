@@ -55,14 +55,14 @@ $mod_strings = array(
     'LBL_GRANT_TYPE'=> 'Tip de autorizare',
     'LBL_SCOPES'=> 'Domenii',
     'LBL_REVOKE_TOKEN'=> 'Revocă Token-ul',
-    'LBL_REVOKE_TOKENS'=> 'Revoke Tokens',
+    'LBL_REVOKE_TOKENS'=> 'Revocă tokenurile',
     'LBL_CLIENT_NAME'=> 'Nume client',
     'LBL_USER' => 'Utilizator asociat',
     'LBL_IS_ACTIVE' => 'Doar Token-uri active',
 
     'LNK_OAUTH2_TOKEN_LIST'=> 'Listă Token-uri OAuth2',
     'LNK_OAUTH2_CLIENT_LIST' => 'Lista de clienți OAuth2',
-    'LNK_OAUTH2_AUTHCODE_LIST' => 'List OAuth2 Authorization Codes',
+    'LNK_OAUTH2_AUTHCODE_LIST' => 'Listă coduri de autorizare OAuth2',
     
     'LNK_NEW_OAUTH2_CLIENT' => 'Creare client OAuth2',
     'LNK_NEW_OAUTH2_PASSWORD_CLIENT' => 'Client parolă nouă',
@@ -72,6 +72,6 @@ $mod_strings = array(
 
     'LBL_ACCESS_TOKEN' => 'Token de acces',
     'LBL_REFRESH_TOKEN' => 'Reîmprospătare Token',
-    'LBL_DELETE_CONFIRMATION' => 'Are you sure you want to delete this record? The client will not be granted an authorization code any more.',
-    'LBL_REVOKE_AND_DELETE_BUTTON_LABEL' => 'Revoke and Delete',
+    'LBL_DELETE_CONFIRMATION' => 'Sigur doriți să ștergeți această înregistrare? Clientului nu i se va mai acorda un cod de autorizare.',
+    'LBL_REVOKE_AND_DELETE_BUTTON_LABEL' => 'Revocă și șterge',
 );
