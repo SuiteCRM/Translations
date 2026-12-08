@@ -36,22 +36,22 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = [
 
     // Module naming
-    'LBL_LIST_FORM_TITLE' => 'Processes List',
-    'LBL_MODULE_NAME' => 'Processes',
-    'LBL_MODULE_TITLE' => 'Processes',
-    'LBL_HOMEPAGE_TITLE' => 'My Processes',
-    'LNK_NEW_RECORD' => 'Create Process',
-    'LNK_LIST' => 'View Processes',
-    'LBL_SEARCH_FORM_TITLE' => 'Search Processes',
-    'LBL_NEW_FORM_TITLE' => 'New Process',
+    'LBL_LIST_FORM_TITLE' => 'Elenco processi',
+    'LBL_MODULE_NAME' => 'Processi',
+    'LBL_MODULE_TITLE' => 'Processi',
+    'LBL_HOMEPAGE_TITLE' => 'I miei processi',
+    'LNK_NEW_RECORD' => 'Crea processo',
+    'LNK_LIST' => 'Visualizza processi',
+    'LBL_SEARCH_FORM_TITLE' => 'Cerca processi',
+    'LBL_NEW_FORM_TITLE' => 'Nuovo processo',
 
     // Rerun/dismiss confirmation messages (reference this module by name)
-    'LBL_RERUN_CONFIRMATION' => 'Are you sure you want to re-run this process from scratch? All existing items will be removed and the process will restart.',
-    'LBL_RERUN_SUCCESS' => 'Process has been re-queued and will restart from the beginning.',
-    'LBL_DISMISS_CONFIRMATION' => 'Are you sure you want to dismiss this process? This will remove it and all associated data.',
-    'LBL_DISMISS_SUCCESS' => 'Process dismissed successfully.',
+    'LBL_RERUN_CONFIRMATION' => 'Vuoi davvero rieseguire questo processo da zero? Tutti gli elementi esistenti verranno rimossi e il processo ripartirà.',
+    'LBL_RERUN_SUCCESS' => 'Il processo è stato rimesso in coda e ripartirà dall\'inizio.',
+    'LBL_DISMISS_CONFIRMATION' => 'Vuoi davvero ignorare questo processo? Verranno rimossi il processo e tutti i dati associati.',
+    'LBL_DISMISS_SUCCESS' => 'Processo ignorato correttamente.',
 
     // Type footnotes
-    'LBL_TYPE_BACKGROUND_HELP' => 'This process runs in the background via the message queue worker. It processes items in batches and does not block the UI.',
-    'LBL_TYPE_IMMEDIATE_HELP' => 'This process runs immediately when triggered. It processes all items in a single request and may take longer for large datasets.',
+    'LBL_TYPE_BACKGROUND_HELP' => 'Questo processo viene eseguito in background tramite il worker della coda dei messaggi. Elabora gli elementi in batch e non blocca l\'interfaccia.',
+    'LBL_TYPE_IMMEDIATE_HELP' => 'Questo processo viene eseguito immediatamente quando viene avviato. Elabora tutti gli elementi in una singola richiesta e potrebbe richiedere più tempo per grandi quantità di dati.',
 ];
