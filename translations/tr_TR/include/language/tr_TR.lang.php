@@ -2215,7 +2215,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'SugarCRM tarafından sunuluyor',
     'LBL_SUITE_DESC1' => 'SuiteCRM <a href="https://suitecrm.com/">SuiteCRM Ltd</a> tarafından geliştirilmiş ve bir araya getirilmiştir. Bu program herhangi bir garanti verilmeden OLDUĞU GİBİ sunulmaktadır. AGPLv3 koşulları altında lisanslanmıştır.',
     'LBL_SUITE_DESC2' => 'Bu program özgür ve ücretsiz bir yazılımdır. Yeniden dağıtılabilir ve Özgür Yazılım Vakfı tarafından yayınlanan GNU Affero Genel Kamu Lisansı sürüm 3 koşulları altında, kaynak kodu üst bilgisinde belirtilen ek izin ile birlikte değiştirilebilir.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM, SuiteCRM Ltd kuruluşunun ticari markasıdır. Diğer tüm kuruluş ve ürün adları ilgili kuruluşların ticari markaları olabilir.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Parolayı sıfırla',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Abone olma onayı e-postası gönderildi',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Abone olma onayı e-postası yalnızca Hesaplar/İlgililer/Potansiyeller/Adaylara gönderilsin',
