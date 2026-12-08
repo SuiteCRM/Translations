@@ -118,7 +118,7 @@ $mod_strings = array(
     'LBL_OWNER' => 'Właściciel',
     'LBL_OWNER_NAME' => 'Właściciel',
     'LBL_IS_DEFAULT' => 'Domyślny',
-    'LBL_IS_PERSONAL' => 'Is Personal',
+    'LBL_IS_PERSONAL' => 'Jest osobiste',
     'LBL_SET_AS_DEFAULT_BUTTON' => 'Ustaw jako domyślny',
 
     'LBL_AUTH_TYPE' => 'Typ uwierzytelniania',
@@ -128,7 +128,7 @@ $mod_strings = array(
     'LBL_EXTERNAL_OAUTH_CONNECTION_NAME' => 'Połączenie zewnętrzne OAuth',
     'LNK_EXTERNAL_OAUTH_CONNECTIONS' => 'Zewnętrzne połączenia OAuth',
 
-    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_EXISTS' => 'System Outbound Email Account already exists. Please remove it before creating a new one.',
-    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_IS_NOT_GROUP' => 'When configuring the System Outbound account using OAuth, you must select a Group-Type External Oauth Connection',
-    'LBL_ERROR_OUTBOUND_EMAIL_CONNECTION_TYPE_MISMATCH' => 'When configuring the Outbound account using OAuth, you must select a External Oauth Connection the same type as the Outbound Email Account (Group or Personal)',
+    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_EXISTS' => 'Systemowe konto poczty wychodzącej już istnieje. Usuń je przed utworzeniem nowego.',
+    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_IS_NOT_GROUP' => 'Podczas konfigurowania systemowego konta wychodzącego z użyciem OAuth należy wybrać zewnętrzne połączenie OAuth typu grupowego',
+    'LBL_ERROR_OUTBOUND_EMAIL_CONNECTION_TYPE_MISMATCH' => 'Podczas konfigurowania konta wychodzącego z użyciem OAuth należy wybrać zewnętrzne połączenie OAuth tego samego typu co konto poczty wychodzącej (grupowe lub osobiste)',
 );
