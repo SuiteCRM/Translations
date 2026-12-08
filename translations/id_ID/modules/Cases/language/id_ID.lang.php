@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Lampiran:',
 
     'LBL_AOP_CASE_EVENTS' => 'Kasus Peristiwa',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Hal Lampiran:',
     'LBL_ADD_CASE_FILE' => 'Tambahkan file',
     'LBL_REMOVE_CASE_FILE' => 'Menghapus file',
     'LBL_SELECT_CASE_DOCUMENT' => 'Pilih dokumen',
