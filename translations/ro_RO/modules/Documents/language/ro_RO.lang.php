@@ -49,8 +49,8 @@ $mod_strings = array(
     'LNK_NEW_DOCUMENT' => 'Creează document',
     'LNK_DOCUMENT_LIST' => 'Vezi documente',
     'LBL_DOC_REV_HEADER' => 'Revizii document',
-    'LBL_NEW_REVISION' => 'Add Revision',
-    'LBL_FILENAME_REVISION_HINT' => 'Remove and replace this file to create a new revision.',
+    'LBL_NEW_REVISION' => 'Adaugă revizie',
+    'LBL_FILENAME_REVISION_HINT' => 'Elimină și înlocuiește acest fișier pentru a crea o revizie nouă.',
     'LBL_SEARCH_FORM_TITLE' => 'Căutare document',
     //vardef labels
     'LBL_NAME' => 'Nume document',
