@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => 'Department:',
     'LBL_DESCRIPTION' => 'Опис: ',
     'LBL_DO_NOT_CALL' => 'Do Not Call:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Documents',
     'LBL_DUPLICATE' => 'Можливо, дублюючий попередній контакт',
     'LBL_EMAIL_ADDRESS' => 'Адреса електронної пошти:',
     'LBL_EMAIL_OPT_OUT' => 'Відмова від маркетингового листування:',
