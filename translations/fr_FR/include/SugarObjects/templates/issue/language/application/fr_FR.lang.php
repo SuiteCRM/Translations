@@ -67,7 +67,7 @@ $app_list_strings = array(
         '' => '',
         'Accepted' => 'Accepté',
         'Duplicate' => 'Doublon',
-        'Closed' => 'Closed',
+        'Closed' => 'Clôturé',
         'Out of Date' => 'Périmé',
         'Invalid' => 'Invalide',
     ),
