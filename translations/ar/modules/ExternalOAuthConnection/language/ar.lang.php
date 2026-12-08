@@ -90,8 +90,8 @@ $mod_strings = [
     'LBL_EXTERNAL_OAUTH_PROVIDER_NAME' => 'مزود',
     'LBL_EXTERNAL_OAUTH_PROVIDER_ID' => 'معرف المزود',
 
-    'LNK_LIST_CREATE_NEW_PERSONAL' => 'New Personal OAuth Connection',
-    'LNK_LIST_CREATE_NEW_GROUP' => 'New Group OAuth Connection',
+    'LNK_LIST_CREATE_NEW_PERSONAL' => 'اتصال OAuth شخصي جديد',
+    'LNK_LIST_CREATE_NEW_GROUP' => 'اتصال OAuth جماعي جديد',
     'LNK_LIST_INBOUND_EMAILS' => 'حسابات البريد الإلكتروني الوارد',
     'LNK_LIST_OUTBOUND_EMAILS' => 'حسابات البريد الإلكتروني الصادر',
     'LNK_LIST_EXTERNAL_OAUTH_PROVIDERS' => 'مزودو OAuth الخارجيين',
