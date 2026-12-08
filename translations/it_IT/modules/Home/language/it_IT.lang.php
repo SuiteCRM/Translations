@@ -105,10 +105,10 @@ $mod_strings = array(
         'Tools' => 'Strumenti',
         'Miscellaneous' => 'Varie'
     ),
-    'LBL_ADDING_DASHLET' => 'Adding SuiteCRM Dashlet...',
+    'LBL_ADDING_DASHLET' => 'Aggiunta del Dashlet di SuiteCRM...',
     'LBL_ADDED_DASHLET' => 'Dashlet di SuiteCRM Aggiunta',
     'LBL_REMOVE_DASHLET_CONFIRM' => 'Sei sicuro di voler eliminare la Dashlet di SuiteCRM?',
-    'LBL_REMOVING_DASHLET' => 'Removing SuiteCRM Dashlet...',
+    'LBL_REMOVING_DASHLET' => 'Rimozione del Dashlet di SuiteCRM...',
     'LBL_REMOVED_DASHLET' => 'Dashlet di SuiteCRM eliminata',
     'LBL_DASHLET_CONFIGURE_GENERAL' => 'Generale',
     'LBL_DASHLET_CONFIGURE_FILTERS' => 'Filtri',
@@ -183,12 +183,12 @@ $mod_strings = array(
     'LBL_REMOVE_ALL_RECURRENCES' => 'Cancella tutte le ricorrenze',
     'LBL_CONFIRM_REMOVE' => 'Sei sicuro di voler eliminare il record?',
     
-    'LBL_MAINTAINER_SUITECRM' => 'SuiteCRM is written and maintained by SuiteCRM Ltd',
+    'LBL_MAINTAINER_SUITECRM' => 'SuiteCRM è scritto e mantenuto da SuiteCRM Ltd',
     'LBL_CONTRIBUTOR_SUITECRM' => 'SuiteCRM - CRM open source per il mondo',
     'LBL_CONTRIBUTOR_SECURITY_SUITE' => 'SecuritySuite di Jason Eggers',
     'LBL_CONTRIBUTOR_JJW_GMAPS' => 'JJWDesign Google Maps di Jeffrey J. Walters',
-    'LBL_CONTRIBUTOR_CONSCIOUS' => 'SuiteCRM Logo Design contributed by Conscious Solutions',
-    'LBL_CONTRIBUTOR_RESPONSETAP' => 'Contribution to SuiteCRM by ResponseTap',
+    'LBL_CONTRIBUTOR_CONSCIOUS' => 'Il logo di SuiteCRM è stato progettato da Conscious Solutions',
+    'LBL_CONTRIBUTOR_RESPONSETAP' => 'Contributo a SuiteCRM di ResponseTap',
     'LBL_CONTRIBUTOR_GMBH' => 'I campi calcolati del Flusso di lavoro hanno il contribuito di diligent technology & business consulting GmbH',
 
     'LBL_LANGUAGE_ABOUT' => 'Riguardo le traduzioni di SuiteCRM',
