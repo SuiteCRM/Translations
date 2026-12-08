@@ -60,8 +60,8 @@ $mod_strings = array(
     'LBL_EDIT_BUTTON' => 'Editar',
     'LBL_REMOVE' => 'Remover',
     'LBL_LIST_FORM_TITLE' => 'Lista de locais',
-    'LBL_MODULE_NAME' => 'Locations',
-    'LBL_MODULE_TITLE' => 'Locations',
+    'LBL_MODULE_NAME' => 'Localizações',
+    'LBL_MODULE_TITLE' => 'Localizações',
     'LBL_HOMEPAGE_TITLE' => 'Meus locais',
     'LNK_NEW_RECORD' => 'Criar locais',
     'LNK_LIST' => 'Ver locais',
@@ -76,5 +76,5 @@ $mod_strings = array(
     'LBL_ADDRESS_STATE' => 'Concelho',
     'LBL_CAPACITY' => 'Capacidade',
     'LBL_EDITVIEW_PANEL1' => 'Endereço',
-    'LBL_FP_EVENT_LOCATIONS_FP_EVENTS_1_FROM_FP_EVENTS_TITLE' => 'Events',
+    'LBL_FP_EVENT_LOCATIONS_FP_EVENTS_1_FROM_FP_EVENTS_TITLE' => 'Eventos',
 );
