@@ -99,6 +99,6 @@ $mod_strings = array(
     'LBL_LIST_ASSIGNED_TO_NAME' => 'Utente Assegnato',
     'LBL_ASSIGNED_TO_NAME' => 'Assegnato a:',
 
-    'LBL_BUG_INFORMATION' => 'OVERVIEW', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
+    'LBL_BUG_INFORMATION' => 'PANORAMICA', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
 
 );
