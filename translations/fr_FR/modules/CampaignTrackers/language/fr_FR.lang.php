@@ -48,7 +48,7 @@ $mod_strings = array(
     'LBL_TRACKER_URL' => 'URL du Tracker',
     'LBL_TRACKER_NAME' => 'Nom du Tracker',
     'LBL_CAMPAIGN_ID' => 'Campagne (ID)',
-    'LBL_DATE_ENTERED' => 'Date Entered',
+    'LBL_DATE_ENTERED' => 'Date de saisie',
     'LBL_DATE_MODIFIED' => 'Date de modification',
     'LBL_MODIFIED_USER_ID' => 'Modifié par (ID)',
     'LBL_CREATED_BY' => 'Créé par',
@@ -63,7 +63,7 @@ $mod_strings = array(
 
     'LBL_SUBPANEL_TRACKER_NAME' => 'Nom',
     'LBL_SUBPANEL_TRACKER_URL' => 'URL',
-    'LBL_SUBPANEL_TRACKER_KEY' => 'Key',
+    'LBL_SUBPANEL_TRACKER_KEY' => 'Clé',
     'LBL_EDIT_MESSAGE_URL' => 'URL dans le message de la Campagne :',
     'LBL_EDIT_TRACKER_KEY' => 'Clé du Tracker :',
     'LBL_EDIT_OPT_OUT' => 'Lien de désinscription ?',
