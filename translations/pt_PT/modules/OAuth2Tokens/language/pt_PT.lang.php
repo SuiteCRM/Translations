@@ -62,7 +62,7 @@ $mod_strings = array(
 
     'LNK_OAUTH2_TOKEN_LIST'=> 'Listar chaves OAuth2',
     'LNK_OAUTH2_CLIENT_LIST' => 'Listar clientes OAuth2',
-    'LNK_OAUTH2_AUTHCODE_LIST' => 'List OAuth2 Authorization Codes',
+    'LNK_OAUTH2_AUTHCODE_LIST' => 'Listar códigos de autorização OAuth2',
     
     'LNK_NEW_OAUTH2_CLIENT' => 'Criar cliente OAuth2',
     'LNK_NEW_OAUTH2_PASSWORD_CLIENT' => 'Nova senha de cliente',
@@ -72,6 +72,6 @@ $mod_strings = array(
 
     'LBL_ACCESS_TOKEN' => 'Chave de acesso',
     'LBL_REFRESH_TOKEN' => 'Chave de renovação',
-    'LBL_DELETE_CONFIRMATION' => 'Are you sure you want to delete this record? The client will not be granted an authorization code any more.',
-    'LBL_REVOKE_AND_DELETE_BUTTON_LABEL' => 'Revoke and Delete',
+    'LBL_DELETE_CONFIRMATION' => 'Tem a certeza de que pretende eliminar este registo? Ao cliente deixará de ser concedido um código de autorização.',
+    'LBL_REVOKE_AND_DELETE_BUTTON_LABEL' => 'Revogar e eliminar',
 );
