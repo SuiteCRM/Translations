@@ -65,8 +65,8 @@ $mod_strings = array(
     'LBL_HOMEPAGE_TITLE' => 'Conturile mele de e-mail de ieșire',
     'LNK_NEW_RECORD' => 'Creează conturi de e-mail de ieșire',
 
-    'LNK_LIST_CREATE_NEW_PERSONAL' => 'New Personal Outbound Email Account',
-    'LNK_LIST_CREATE_NEW_GROUP' => 'New Group Outbound Email Account',
+    'LNK_LIST_CREATE_NEW_PERSONAL' => 'Cont personal nou de e-mail trimis',
+    'LNK_LIST_CREATE_NEW_GROUP' => 'Cont de grup nou de e-mail trimis',
     'LNK_LIST_CREATE_SYSTEM_OVERRIDE_GROUP' => 'Noul sistem suprascrie contul de email de ieșire',
 
     'LNK_LIST' => 'Conturi de e-mail de ieșire',
@@ -125,7 +125,7 @@ $mod_strings = array(
     'LBL_EXTERNAL_OAUTH_CONNECTION_NAME' => 'Conexiune exterioară OAuth',
     'LNK_EXTERNAL_OAUTH_CONNECTIONS' => 'Conexiuni OAuth externe',
 
-    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_EXISTS' => 'System Outbound Email Account already exists. Please remove it before creating a new one.',
-    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_IS_NOT_GROUP' => 'When configuring the System Outbound account using OAuth, you must select a Group-Type External Oauth Connection',
-    'LBL_ERROR_OUTBOUND_EMAIL_CONNECTION_TYPE_MISMATCH' => 'When configuring the Outbound account using OAuth, you must select a External Oauth Connection the same type as the Outbound Email Account (Group or Personal)',
+    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_EXISTS' => 'Contul de e-mail trimis al sistemului există deja. Vă rugăm să îl eliminați înainte de a crea unul nou.',
+    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_IS_NOT_GROUP' => 'La configurarea contului de e-mail trimis al sistemului prin OAuth, trebuie să selectați o conexiune OAuth externă de tip Grup',
+    'LBL_ERROR_OUTBOUND_EMAIL_CONNECTION_TYPE_MISMATCH' => 'La configurarea contului de e-mail trimis prin OAuth, trebuie să selectați o conexiune OAuth externă de același tip cu contul de e-mail trimis (Grup sau Personal)',
 );
