@@ -51,12 +51,12 @@ $mod_strings = array(
     'LBL_SAVE_BUTTON_TITLE' => 'Zapisz bieżący filtr wyszukiwania',
     'LBL_LIST_NAME' => 'Nazwa dokument',
     'LBL_LIST_MODULE' => 'Moduł',
-    'LBL_ORDER_BY_COLUMNS' => 'Order by column:',
-    'LBL_DIRECTION' => 'Direction:',
+    'LBL_ORDER_BY_COLUMNS' => 'Sortuj według kolumny:',
+    'LBL_DIRECTION' => 'Kierunek:',
     'LBL_SAVE_SEARCH_AS' => 'Zapisz filtr jako:',
     'LBL_ASCENDING' => 'Rosnąco',
     'LBL_DESCENDING' => 'Malejąco',
-    'LBL_MODIFY_CURRENT_FILTER' => 'Modify current filter',
+    'LBL_MODIFY_CURRENT_FILTER' => 'Zmodyfikuj bieżący filtr',
 
     'LBL_CREATED_BY' => 'Utworzone przez',
 
