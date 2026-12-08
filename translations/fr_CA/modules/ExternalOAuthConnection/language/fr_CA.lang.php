@@ -96,5 +96,5 @@ $mod_strings = [
     'LNK_LIST_OUTBOUND_EMAILS' => 'Comptes Email Sortants',
     'LNK_LIST_EXTERNAL_OAUTH_PROVIDERS' => 'Fournisseurs OAuth Externes',
 
-    'LBL_OWNER' => 'Owner',
+    'LBL_OWNER' => 'Propriétaire',
 ];
