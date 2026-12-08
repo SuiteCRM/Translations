@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => '附件:',
 
     'LBL_AOP_CASE_EVENTS' => 'Case Events',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => '案件附件:',
     'LBL_ADD_CASE_FILE' => '新增檔案',
     'LBL_REMOVE_CASE_FILE' => '移除檔案',
     'LBL_SELECT_CASE_DOCUMENT' => '選擇文件',
