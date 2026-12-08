@@ -50,29 +50,29 @@ $mod_strings = array(
     'LNK_DOCUMENT_LIST' => 'Liste des documents',
 
     //vardef labels
-    'LBL_REVISION_NAME' => 'Revision Number',
-    'LBL_FILENAME' => 'File:',
-    'LBL_MIME' => 'Mime Type',
-    'LBL_REVISION' => 'Revision',
-    'LBL_DOCUMENT' => 'Related Document',
-    'LBL_LATEST_REVISION' => 'Latest Revision',
+    'LBL_REVISION_NAME' => 'Numéro de révision',
+    'LBL_FILENAME' => 'Fichier :',
+    'LBL_MIME' => 'Type MIME',
+    'LBL_REVISION' => 'Révision',
+    'LBL_DOCUMENT' => 'Document associé',
+    'LBL_LATEST_REVISION' => 'Dernière révision',
     'LBL_CHANGE_LOG' => 'Journal des modifications',
-    'LBL_ACTIVE_DATE' => 'Publish Date',
-    'LBL_EXPIRATION_DATE' => 'Expiration Date',
-    'LBL_FILE_EXTENSION' => 'File Extension',
+    'LBL_ACTIVE_DATE' => 'Date de publication',
+    'LBL_EXPIRATION_DATE' => 'Date d\'expiration',
+    'LBL_FILE_EXTENSION' => 'Extension du fichier',
 
     'LBL_DOC_NAME' => 'Nom du document :',
-    'LBL_DOC_VERSION' => 'Revision:',
+    'LBL_DOC_VERSION' => 'Révision :',
 
     //document revisions.
-    'LBL_REV_LIST_REVISION' => 'Revision',
+    'LBL_REV_LIST_REVISION' => 'Révision',
     'LBL_REV_LIST_ENTERED' => 'Date de création',
-    'LBL_REV_LIST_CREATED' => 'Created by',
+    'LBL_REV_LIST_CREATED' => 'Créé par',
     'LBL_REV_LIST_LOG' => 'Journal des modifications',
-    'LBL_REV_LIST_FILENAME' => 'File',
+    'LBL_REV_LIST_FILENAME' => 'Fichier',
 
     'LBL_CURRENT_DOC_VERSION' => 'Derniére version :',
-    'LBL_SEARCH_FORM_TITLE' => 'Document Search',
+    'LBL_SEARCH_FORM_TITLE' => 'Recherche de documents',
     'LBL_REVISIONS' => 'Révisions',
 
     //error messages
