@@ -67,7 +67,7 @@ $mod_strings = array(
     //document revisions.
     'LBL_REV_LIST_REVISION' => 'مراجعة',
     'LBL_REV_LIST_ENTERED' => 'تاريخ الإنشاء',
-    'LBL_REV_LIST_CREATED' => 'Created by',
+    'LBL_REV_LIST_CREATED' => 'أنشئ بواسطة',
     'LBL_REV_LIST_LOG' => 'سجل التغييرات',
     'LBL_REV_LIST_FILENAME' => 'الملف',
 
