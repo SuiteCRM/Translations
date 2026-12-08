@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'قائمة الموارد',
     'LBL_REMOVE' => 'إزالة',
     'LBL_VIEW_DETAIL' => 'عرض التفاصيل',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'فكر بمقدار أيام العمل',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
 
     'LBL_IMPORT_PROJECTS' => 'استيراد المشاريع',
 
@@ -175,7 +175,7 @@ $mod_strings = array(
     'LBL_PROJECT_CONTACTS_1_FROM_CONTACTS_TITLE' => 'جهات اتصال المشروع من عنوان جهات الاتصال',
     'LBL_AM_PROJECTTEMPLATES_PROJECT_1_FROM_PROJECT_TITLE' => 'قوالب المشروع: المشروع من عنوان المشروع',
     'LBL_AOS_QUOTES_PROJECT' => 'عروض الأسعار: المشروع',
-    'LBL_TASKS_NOT_FOUND' => 'There are no Tasks to build the Gantt Table',
+    'LBL_TASKS_NOT_FOUND' => 'لا توجد مهام لإنشاء جدول جانت',
 
 
     'LBL_ASCENDING' => 'تصاعدي',
