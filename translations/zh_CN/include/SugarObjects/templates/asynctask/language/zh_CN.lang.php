@@ -63,46 +63,46 @@ $mod_strings = [
     // Async task field labels
     'LBL_DATA' => '数据',
     'LBL_TYPE' => '类型',
-    'LBL_ESTIMATED_RUN_TIME' => 'Run time estimate',
+    'LBL_ESTIMATED_RUN_TIME' => '预计运行时间',
     'LBL_STATUS' => '状态',
-    'LBL_SERVICE_KEY' => 'Service Key',
-    'LBL_LAST_RUN_DATETIME' => 'Last Run',
+    'LBL_SERVICE_KEY' => '服务密钥',
+    'LBL_LAST_RUN_DATETIME' => '上次运行',
     'LBL_ATTACHMENTS' => '备忘录',
-    'LBL_PHASE' => 'Phase',
+    'LBL_PHASE' => '阶段',
     'LBL_OWNER' => '负责人',
 
     // Progress field labels
-    'LBL_PROGRESS' => 'Progress',
-    'LBL_PROGRESS_PERCENT' => 'Percent',
+    'LBL_PROGRESS' => '进度',
+    'LBL_PROGRESS_PERCENT' => '百分比',
     'LBL_PROGRESS_COMPLETED' => '已完成',
     'LBL_PROGRESS_FAILED' => '失败',
     'LBL_PROGRESS_PERCENT_TPL' => '{{fields.progress.attributes.percent|default:-}}% ({{fields.progress.attributes.completed|default:-}} successful, {{fields.progress.attributes.failed|default:-}} failed / {{fields.progress.attributes.total|default:-}} total)',
-    'LBL_PROGRESS_NOT_STARTED' => 'Not started',
-    'LBL_PROGRESS_QUEUING_TPL' => 'Queueing: {{fields.progress.attributes.total|default:0}} items enqueued',
+    'LBL_PROGRESS_NOT_STARTED' => '未开始',
+    'LBL_PROGRESS_QUEUING_TPL' => '排队中：{{fields.progress.attributes.total|default:0}} 个项目已入队',
 
     // Action labels — button text (shared across modules)
-    'LBL_RETRY' => 'Retry',
-    'LBL_RERUN' => 'Re-run',
+    'LBL_RETRY' => '重试',
+    'LBL_RERUN' => '重新运行',
     'LBL_DISMISS' => '关闭',
     'LBL_DELETE' => '删除',
-    'LBL_DELETE_COMPLETED_CONFIRMATION' => 'Are you sure you want to delete this completed task?',
-    'LBL_DELETE_COMPLETED_WITH_FAILURES_CONFIRMATION' => 'This task completed with failures. Deleting it will remove all task data including failed item details. Are you sure you want to proceed?',
-    'LBL_DELETE_FAILED_CONFIRMATION' => 'This task has failed. Deleting it will remove all task data including error details. Are you sure you want to proceed?',
+    'LBL_DELETE_COMPLETED_CONFIRMATION' => '确定要删除此已完成的任务吗？',
+    'LBL_DELETE_COMPLETED_WITH_FAILURES_CONFIRMATION' => '此任务已完成但有失败项。删除它将移除所有任务数据，包括失败项详情。确定要继续吗？',
+    'LBL_DELETE_FAILED_CONFIRMATION' => '此任务已失败。删除它将移除所有任务数据，包括错误详情。确定要继续吗？',
 
     // Retry action messages (shared — generic phrasing)
-    'LBL_RETRY_CONFIRMATION' => 'Are you sure you want to retry? This will re-queue all failed items for processing.',
-    'LBL_RETRY_SUCCESS' => 'Failed items have been re-queued for processing.',
+    'LBL_RETRY_CONFIRMATION' => '确定要重试吗？这将把所有失败项重新排队处理。',
+    'LBL_RETRY_SUCCESS' => '失败项已重新排队处理。',
 
     // Retry-failed action messages (shared)
-    'LBL_RETRY_FAILED' => 'Retry Failed',
-    'LBL_RETRY_FAILED_CONFIRMATION' => 'Are you sure you want to retry? This will re-queue all failed items for processing.',
-    'LBL_RETRY_FAILED_SUCCESS' => 'Failed items have been re-queued for processing.',
+    'LBL_RETRY_FAILED' => '重试失败',
+    'LBL_RETRY_FAILED_CONFIRMATION' => '确定要重试吗？这将把所有失败项重新排队处理。',
+    'LBL_RETRY_FAILED_SUCCESS' => '失败项已重新排队处理。',
 
     // Capability flag field labels
-    'LBL_ALLOW_FAILURE_RETRY_ACTION' => 'Allow Failure Retry Action',
-    'LBL_ALLOW_FAILURE_RERUN_ACTION' => 'Allow Failure Rerun Action',
+    'LBL_ALLOW_FAILURE_RETRY_ACTION' => '允许失败重试操作',
+    'LBL_ALLOW_FAILURE_RERUN_ACTION' => '允许失败重新运行操作',
 
     // Subpanel
-    'LBL_FAILED_ITEMS' => 'Failed Items',
-    'LBL_COMPLETED_ITEMS' => 'Completed Items',
+    'LBL_FAILED_ITEMS' => '失败项',
+    'LBL_COMPLETED_ITEMS' => '已完成项',
 ];
