@@ -105,5 +105,5 @@ $mod_strings = array(
     'LBL_SUBMIT' => 'Trimiteți',
     'LBL_STARS' => 'Stele',
     'LBL_SURVEY_CLOSE_RESPONSE' => 'Vă mulțumim pentru interes, dar acest sondaj a fost închis.',
-    'LBL_SURVEY_THANKS' => 'Thanks for completing this survey.',
+    'LBL_SURVEY_THANKS' => 'Vă mulțumim că ați completat acest sondaj.',
 );
