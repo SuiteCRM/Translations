@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Elenco Risorse',
     'LBL_REMOVE' => 'Cancella',
     'LBL_VIEW_DETAIL' => 'Mostra Dettagli',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Considerare i giorni lavorativi',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
 
     'LBL_IMPORT_PROJECTS' => 'Importa Progetti',
 
@@ -175,7 +175,7 @@ $mod_strings = array(
     'LBL_PROJECT_CONTACTS_1_FROM_CONTACTS_TITLE' => 'Contatti del Progetto dal Titolo dei Contatti',
     'LBL_AM_PROJECTTEMPLATES_PROJECT_1_FROM_PROJECT_TITLE' => 'Modello di progetto: progetto dal titolo del progetto',
     'LBL_AOS_QUOTES_PROJECT' => 'Preventivi: progetto',
-    'LBL_TASKS_NOT_FOUND' => 'There are no Tasks to build the Gantt Table',
+    'LBL_TASKS_NOT_FOUND' => 'Non ci sono Attività per costruire la tabella di Gantt',
 
 
     'LBL_ASCENDING' => 'Crescente',
