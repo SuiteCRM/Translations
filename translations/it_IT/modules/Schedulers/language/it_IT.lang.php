@@ -59,7 +59,7 @@ $mod_strings = array(
     'LBL_OOTB_REMOVE_DOCUMENTS_FROM_FS' => 'Rimozione documenti dal filesystem',
     'LBL_OOTB_GOOGLE_CAL_SYNC' => 'Google Calendar Sync',
     'LBL_OOTB_ELASTIC_INDEX' => 'Esegui indicizzazione Elasticsearch',
-    'LBL_OOTB_CAL_ACC_SYNC' => 'Calendar Accounts Sync',
+    'LBL_OOTB_CAL_ACC_SYNC' => 'Sincronizzazione Account calendario',
 
 // List Labels
     'LBL_LIST_JOB_INTERVAL' => 'Intervallo:',
@@ -161,7 +161,7 @@ $mod_strings = array(
     'LBL_PROCESSAOW_WORKFLOW' => 'Processa AOW Workflow',
 
     'LBL_RUNELASTICSEARCHINDEXERSCHEDULER' => 'Motore di ricerca elastica',
-    'LBL_CALENDARSYNCJOB' => 'Sync Calendar Accounts',
+    'LBL_CALENDARSYNCJOB' => 'Sincronizza Account calendario',
 
     'LBL_SCHEDULER_TIMES' => 'Orari Schedulatore',
     'LBL_SYNCGOOGLECALENDAR' => 'Sincronizzare i calendari di Google',
