@@ -63,46 +63,46 @@ $mod_strings = [
     // Async task field labels
     'LBL_DATA' => 'Date',
     'LBL_TYPE' => 'Tip',
-    'LBL_ESTIMATED_RUN_TIME' => 'Run time estimate',
+    'LBL_ESTIMATED_RUN_TIME' => 'Durată estimată de execuție',
     'LBL_STATUS' => 'Status',
-    'LBL_SERVICE_KEY' => 'Service Key',
-    'LBL_LAST_RUN_DATETIME' => 'Last Run',
+    'LBL_SERVICE_KEY' => 'Cheie serviciu',
+    'LBL_LAST_RUN_DATETIME' => 'Ultima rulare',
     'LBL_ATTACHMENTS' => 'Atașamente',
-    'LBL_PHASE' => 'Phase',
+    'LBL_PHASE' => 'Fază',
     'LBL_OWNER' => 'Propietar',
 
     // Progress field labels
-    'LBL_PROGRESS' => 'Progress',
-    'LBL_PROGRESS_PERCENT' => 'Percent',
+    'LBL_PROGRESS' => 'Progres',
+    'LBL_PROGRESS_PERCENT' => 'Procent',
     'LBL_PROGRESS_COMPLETED' => 'Finalizat',
     'LBL_PROGRESS_FAILED' => 'Eșuat',
     'LBL_PROGRESS_PERCENT_TPL' => '{{fields.progress.attributes.percent|default:-}}% ({{fields.progress.attributes.completed|default:-}} successful, {{fields.progress.attributes.failed|default:-}} failed / {{fields.progress.attributes.total|default:-}} total)',
-    'LBL_PROGRESS_NOT_STARTED' => 'Not started',
-    'LBL_PROGRESS_QUEUING_TPL' => 'Queueing: {{fields.progress.attributes.total|default:0}} items enqueued',
+    'LBL_PROGRESS_NOT_STARTED' => 'Neînceput',
+    'LBL_PROGRESS_QUEUING_TPL' => 'Punere în coadă: {{fields.progress.attributes.total|default:0}} elemente în coadă',
 
     // Action labels — button text (shared across modules)
-    'LBL_RETRY' => 'Retry',
-    'LBL_RERUN' => 'Re-run',
+    'LBL_RETRY' => 'Reîncearcă',
+    'LBL_RERUN' => 'Re-rulează',
     'LBL_DISMISS' => 'Renunță',
     'LBL_DELETE' => 'Ștergeți',
-    'LBL_DELETE_COMPLETED_CONFIRMATION' => 'Are you sure you want to delete this completed task?',
-    'LBL_DELETE_COMPLETED_WITH_FAILURES_CONFIRMATION' => 'This task completed with failures. Deleting it will remove all task data including failed item details. Are you sure you want to proceed?',
-    'LBL_DELETE_FAILED_CONFIRMATION' => 'This task has failed. Deleting it will remove all task data including error details. Are you sure you want to proceed?',
+    'LBL_DELETE_COMPLETED_CONFIRMATION' => 'Sigur doriți să ștergeți această sarcină finalizată?',
+    'LBL_DELETE_COMPLETED_WITH_FAILURES_CONFIRMATION' => 'Această sarcină s-a finalizat cu erori. Ștergerea ei va elimina toate datele sarcinii, inclusiv detaliile elementelor eșuate. Sigur doriți să continuați?',
+    'LBL_DELETE_FAILED_CONFIRMATION' => 'Această sarcină a eșuat. Ștergerea ei va elimina toate datele sarcinii, inclusiv detaliile erorilor. Sigur doriți să continuați?',
 
     // Retry action messages (shared — generic phrasing)
-    'LBL_RETRY_CONFIRMATION' => 'Are you sure you want to retry? This will re-queue all failed items for processing.',
-    'LBL_RETRY_SUCCESS' => 'Failed items have been re-queued for processing.',
+    'LBL_RETRY_CONFIRMATION' => 'Sigur doriți să reîncercați? Toate elementele eșuate vor fi repuse în coadă pentru procesare.',
+    'LBL_RETRY_SUCCESS' => 'Elementele eșuate au fost repuse în coadă pentru procesare.',
 
     // Retry-failed action messages (shared)
-    'LBL_RETRY_FAILED' => 'Retry Failed',
-    'LBL_RETRY_FAILED_CONFIRMATION' => 'Are you sure you want to retry? This will re-queue all failed items for processing.',
-    'LBL_RETRY_FAILED_SUCCESS' => 'Failed items have been re-queued for processing.',
+    'LBL_RETRY_FAILED' => 'Reîncercare eșuată',
+    'LBL_RETRY_FAILED_CONFIRMATION' => 'Sigur doriți să reîncercați? Toate elementele eșuate vor fi repuse în coadă pentru procesare.',
+    'LBL_RETRY_FAILED_SUCCESS' => 'Elementele eșuate au fost repuse în coadă pentru procesare.',
 
     // Capability flag field labels
-    'LBL_ALLOW_FAILURE_RETRY_ACTION' => 'Allow Failure Retry Action',
-    'LBL_ALLOW_FAILURE_RERUN_ACTION' => 'Allow Failure Rerun Action',
+    'LBL_ALLOW_FAILURE_RETRY_ACTION' => 'Permite acțiunea de reîncercare după eșec',
+    'LBL_ALLOW_FAILURE_RERUN_ACTION' => 'Permite acțiunea de re-rulare după eșec',
 
     // Subpanel
-    'LBL_FAILED_ITEMS' => 'Failed Items',
-    'LBL_COMPLETED_ITEMS' => 'Completed Items',
+    'LBL_FAILED_ITEMS' => 'Elemente eșuate',
+    'LBL_COMPLETED_ITEMS' => 'Elemente finalizate',
 ];
