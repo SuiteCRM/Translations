@@ -91,7 +91,7 @@ $mod_strings = array(
     'LBL_CREATE_CASE_REPLY_TEMPLATE' => 'قالب الرد التلقائي على القضايا الجديدة',
     'LBL_CREATE_CASE_REPLY_TEMPLATE_HELP' => 'اختر ردًا تلقائيًا لإشعار مرسلي البريد الإلكتروني بأنه قد تم إنشاء قضية. ويحتوي البريد الإلكتروني على رقم القضية في خانة الموضوع الذي يتقيد بإعدادات ماكرو القضية. يتم إرسال هذا الرد فقط عند تلقي أول بريد إلكتروني من المستلم.',
     'LBL_MAILBOX' => 'المجلدات المراقبة',
-    'LBL_PRIMARY_FOLDER' => 'Primary Folder',
+    'LBL_PRIMARY_FOLDER' => 'المجلد الرئيسي',
     'LBL_TRASH_FOLDER' => 'مجلد سلة المهملات',
     'LBL_SENT_FOLDER' => 'مجلد المرسل',
     'LBL_SELECT' => 'اختر',
@@ -141,10 +141,10 @@ $mod_strings = array(
     'LBL_WARN_IMAP' => 'التحذيرات:',
     'LBL_WARN_NO_IMAP' => '<b>لا يمكن</b> للبريد الإلكتروني الوارد أن يعمل بدون مكتبات c-client IMAP المجمعة والمفعلة مع وحدة PHP. الرجاء الاتصال بمدير النظام الخاص بك لحل هذه المشكلة.',
 
-    'LNK_LIST_CREATE_NEW_PERSONAL' => 'New Personal Inbound Email Account',
-    'LNK_LIST_CREATE_NEW_GROUP' => 'New Group Inbound Email Account',
-    'LNK_LIST_CREATE_NEW_CASES_TYPE' => 'New Case Handling Email Account',
-    'LNK_LIST_CREATE_NEW_BOUNCE' => 'New Bounce Handling Email Account',
+    'LNK_LIST_CREATE_NEW_PERSONAL' => 'حساب بريد وارد شخصي جديد',
+    'LNK_LIST_CREATE_NEW_GROUP' => 'حساب بريد وارد جماعي جديد',
+    'LNK_LIST_CREATE_NEW_CASES_TYPE' => 'حساب بريد جديد لمعالجة الحالات',
+    'LNK_LIST_CREATE_NEW_BOUNCE' => 'حساب بريد جديد لمعالجة الرسائل المرتدة',
     'LNK_LIST_MAILBOXES' => 'حسابات البريد الإلكتروني الوارد',
     'LNK_LIST_OUTBOUND_EMAILS' => 'حسابات البريد الإلكتروني الصادر',
     'LNK_LIST_SCHEDULER' => 'مُجدول المهام آلياً',
@@ -170,7 +170,7 @@ $mod_strings = array(
     'LNK_QUICK_REPLY' => 'الردّ',
     'LNK_SENT_EMAIL_LIST' => 'البريد المرسل',
     'LBL_EDIT_LAYOUT' => 'تحرير التصميم' /*for 508 compliance fix*/,
-    'LBL_TYPE_DIFFERENT' => 'External OAuth Connection type must be the SAME as the Inbound Email Account type',
+    'LBL_TYPE_DIFFERENT' => 'يجب أن يكون نوع اتصال OAuth الخارجي مطابقًا لنوع حساب البريد الوارد',
 
     'LBL_MODIFIED_BY' => 'عُدل بواسطة',
     'LBL_SERVICE' => 'الخدمة',
@@ -222,9 +222,9 @@ $mod_strings = array(
     'LBL_SET_AS_DEFAULT_BUTTON' => 'تعيين كافتراضي',
 
     'LBL_MOVE_MESSAGES_TO_TRASH_AFTER_IMPORT' => 'نقل الرسائل إلى سلة المهملات بعد الاستيراد؟',
-    'LBL_LAST_IMPORT_RUN_DATETIME' => 'Last Import Run Date/Time',
-    'LBL_MAILBOX_LAST_IMPORTED_DAYS' => 'Last Imported Date Per Mailbox',
-    'LBL_EMAIL_IMPORT_PER_RUN_THRESHOLD' => 'Emails to Import Per Run',
-    'LBL_EMAIL_IMPORT_TIMEFRAME_START' => 'Import Timeframe Start',
-    'LBL_EMAIL_IMPORT_UNREAD_ONLY' => 'Import Unread Emails Only'
+    'LBL_LAST_IMPORT_RUN_DATETIME' => 'تاريخ/وقت آخر تشغيل للاستيراد',
+    'LBL_MAILBOX_LAST_IMPORTED_DAYS' => 'تاريخ آخر استيراد لكل صندوق بريد',
+    'LBL_EMAIL_IMPORT_PER_RUN_THRESHOLD' => 'عدد الرسائل المستوردة في كل تشغيل',
+    'LBL_EMAIL_IMPORT_TIMEFRAME_START' => 'بداية الفترة الزمنية للاستيراد',
+    'LBL_EMAIL_IMPORT_UNREAD_ONLY' => 'استيراد الرسائل غير المقروءة فقط'
 );
