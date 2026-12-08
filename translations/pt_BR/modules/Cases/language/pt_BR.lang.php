@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Anexos:',
 
     'LBL_AOP_CASE_EVENTS' => 'Eventos da Ocorrência',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Ocorrência - Anexos:',
     'LBL_ADD_CASE_FILE' => 'Adicionar arquivo',
     'LBL_REMOVE_CASE_FILE' => 'Remover arquivo',
     'LBL_SELECT_CASE_DOCUMENT' => 'Selecione o documento',
