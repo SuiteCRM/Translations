@@ -66,7 +66,7 @@ $mod_strings = [
 
     'LNK_OAUTH2_TOKEN_LIST'=> 'إدراج رموز OAuth2 المميزة',
     'LNK_OAUTH2_CLIENT_LIST' => 'إدراج تطبيقات OAuth2',
-    'LNK_OAUTH2_AUTHCODE_LIST' => 'List OAuth2 Authorization Codes',
+    'LNK_OAUTH2_AUTHCODE_LIST' => 'قائمة رموز تفويض OAuth2',
 
     'LNK_NEW_OAUTH2_CLIENT' => 'إنشاء تطبيق OAuth2',
     'LNK_NEW_OAUTH2_PASSWORD_CLIENT' => 'تطبيق كلمة المرور الجديدة',
