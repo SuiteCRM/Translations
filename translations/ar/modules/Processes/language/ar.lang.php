@@ -36,22 +36,22 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = [
 
     // Module naming
-    'LBL_LIST_FORM_TITLE' => 'Processes List',
-    'LBL_MODULE_NAME' => 'Processes',
-    'LBL_MODULE_TITLE' => 'Processes',
-    'LBL_HOMEPAGE_TITLE' => 'My Processes',
-    'LNK_NEW_RECORD' => 'Create Process',
-    'LNK_LIST' => 'View Processes',
-    'LBL_SEARCH_FORM_TITLE' => 'Search Processes',
-    'LBL_NEW_FORM_TITLE' => 'New Process',
+    'LBL_LIST_FORM_TITLE' => 'قائمة العمليات',
+    'LBL_MODULE_NAME' => 'العمليات',
+    'LBL_MODULE_TITLE' => 'العمليات',
+    'LBL_HOMEPAGE_TITLE' => 'عملياتي',
+    'LNK_NEW_RECORD' => 'إنشاء عملية',
+    'LNK_LIST' => 'عرض العمليات',
+    'LBL_SEARCH_FORM_TITLE' => 'بحث في العمليات',
+    'LBL_NEW_FORM_TITLE' => 'عملية جديدة',
 
     // Rerun/dismiss confirmation messages (reference this module by name)
-    'LBL_RERUN_CONFIRMATION' => 'Are you sure you want to re-run this process from scratch? All existing items will be removed and the process will restart.',
-    'LBL_RERUN_SUCCESS' => 'Process has been re-queued and will restart from the beginning.',
-    'LBL_DISMISS_CONFIRMATION' => 'Are you sure you want to dismiss this process? This will remove it and all associated data.',
-    'LBL_DISMISS_SUCCESS' => 'Process dismissed successfully.',
+    'LBL_RERUN_CONFIRMATION' => 'هل أنت متأكد من أنك تريد إعادة تشغيل هذه العملية من البداية؟ ستتم إزالة جميع العناصر الحالية وستُعاد العملية من جديد.',
+    'LBL_RERUN_SUCCESS' => 'أُعيد وضع العملية في قائمة الانتظار وستبدأ من البداية.',
+    'LBL_DISMISS_CONFIRMATION' => 'هل أنت متأكد من أنك تريد تجاهل هذه العملية؟ سيؤدي ذلك إلى إزالتها وإزالة جميع البيانات المرتبطة بها.',
+    'LBL_DISMISS_SUCCESS' => 'تم تجاهل العملية بنجاح.',
 
     // Type footnotes
-    'LBL_TYPE_BACKGROUND_HELP' => 'This process runs in the background via the message queue worker. It processes items in batches and does not block the UI.',
-    'LBL_TYPE_IMMEDIATE_HELP' => 'This process runs immediately when triggered. It processes all items in a single request and may take longer for large datasets.',
+    'LBL_TYPE_BACKGROUND_HELP' => 'تعمل هذه العملية في الخلفية عبر عامل قائمة الرسائل. تعالج العناصر على دفعات ولا تحجب واجهة المستخدم.',
+    'LBL_TYPE_IMMEDIATE_HELP' => 'تعمل هذه العملية فور تشغيلها. تعالج جميع العناصر في طلب واحد وقد تستغرق وقتاً أطول مع مجموعات البيانات الكبيرة.',
 ];
