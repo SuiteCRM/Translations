@@ -56,8 +56,8 @@ $mod_strings = array(
     'LBL_SEARCH_FORM_TITLE' => 'Szukaj',
     'LBL_CREATE_ROLE' => 'Utwórz Profil uprawnień',
     'LBL_EDIT_VIEW_DIRECTIONS' => 'Dwukrotnie kliknij na polu, aby zmienić wartość.',
-    'LBL_ACCESS_DEFAULT' => 'Not Set',
-    'LBL_ACTION_ADMIN' => 'Access Type',
+    'LBL_ACCESS_DEFAULT' => 'Nie ustawiono',
+    'LBL_ACTION_ADMIN' => 'Typ dostępu',
     'LBL_ALL' => 'Wszystkie',
     'LBL_DUPLICATE_OF' => 'Duplikat ',
 
