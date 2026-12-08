@@ -56,7 +56,7 @@ $mod_strings = array(
     'LBL_SAVE_SEARCH_AS' => 'Salvare il filtro come:',
     'LBL_ASCENDING' => 'Crescente',
     'LBL_DESCENDING' => 'Decrescente',
-    'LBL_MODIFY_CURRENT_FILTER' => 'Modify current filter',
+    'LBL_MODIFY_CURRENT_FILTER' => 'Modifica il filtro corrente',
 
     'LBL_CREATED_BY' => 'Creato da',
 
