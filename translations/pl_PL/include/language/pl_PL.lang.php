@@ -78,7 +78,7 @@ $app_list_strings = array(
         'ProjectTask' => 'Zadania projektu',
         'Campaigns' => 'Kampanie reklamowe',
         'CampaignLog' => 'Kampania Log',
-        'Documents' => 'Documents',
+        'Documents' => 'Dokumenty',
         'DocumentRevisions' => 'Liczba wersji dokumentu',
         'Connectors' => 'Zewnętrzne API',
         'Roles' => 'Profile uprawnień',
@@ -109,7 +109,7 @@ $app_list_strings = array(
         'OAuthTokens' => 'Tokeny OAuth',
         'OAuth2Clients' => 'Klienci OAuth',
         'OAuth2Tokens' => 'Tokeny OAuth',
-        'OAuth2AuthCodes' => 'OAuth Authorization Codes',
+        'OAuth2AuthCodes' => 'Kody autoryzacji OAuth',
     ),
 
     'moduleListSingular' => array(
@@ -131,7 +131,7 @@ $app_list_strings = array(
         'Bugs' => 'Błąd',
         'KBDocuments' => 'Baza Wiedzy',
         'Feeds' => 'RSS',
-        'iFrames' => 'My Sites',
+        'iFrames' => 'Moje witryny',
         'TimePeriods' => 'Przedział  Czasu',
         'Project' => 'Projekty',
         'ProjectTask' => 'Zadania Projektowe',
@@ -140,7 +140,7 @@ $app_list_strings = array(
         'Documents' => 'Dokument',
         'Sync' => 'Synchronizuj',
         'Users' => 'Przydzielony do',
-        'SugarFavorites' => 'SuiteCRM Favorites',
+        'SugarFavorites' => 'Ulubione SuiteCRM',
 
     ),
 
@@ -203,7 +203,7 @@ $app_list_strings = array(
         '' => '',
         'Cold Call' => 'Telemarketing',
         'Existing Customer' => 'Istniejący Klient',
-        'Self Generated' => 'Self Generated',
+        'Self Generated' => 'Pozyskany samodzielnie',
         'Employee' => 'Pracownicy',
         'Partner' => 'Partner',
         'Public Relations' => 'Public Relations',
@@ -247,7 +247,7 @@ $app_list_strings = array(
     'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
-        'Primary Contact' => 'Primary Contact',
+        'Primary Contact' => 'Kontakt główny',
         'Alternate Contact' => 'Alternatywny Kontakt',
     ),
     'payment_terms' => array(
@@ -299,8 +299,8 @@ $app_list_strings = array(
     ),
 
     'redirect_uri_type_dom' => [
-        'pretty_url' => 'Pretty URL (/ep/)',
-        'query_string' => 'Query String (index.php?entryPoint=)'
+        'pretty_url' => 'Przyjazny adres URL (/ep/)',
+        'query_string' => 'Ciąg zapytania (index.php?entryPoint=)'
     ],
 
     //time is in seconds; the greater the time the longer it takes;
@@ -396,16 +396,16 @@ $app_list_strings = array(
     'project_task_priority_options' => array(
         'High' => 'Wysoki',
         'Medium' => 'Średni',
-        'Low' => 'Low',
+        'Low' => 'Niski',
     ),
     'project_task_priority_default' => 'Średni',
 
     'project_task_status_options' => array(
         'Not Started' => 'Nie rozpoczęta',
         'In Progress' => 'W realizacji',
-        'Completed' => 'Completed',
+        'Completed' => 'Zakończone',
         'Pending Input' => 'Oczekująca na informacje',
-        'Deferred' => 'Deferred',
+        'Deferred' => 'Odroczone',
     ),
     'project_task_utilization_options' => array(
         '0' => 'brak',
@@ -420,7 +420,7 @@ $app_list_strings = array(
         'In Review' => 'Rozpatrywane',
         'Underway' => 'W trakcie',
         'On_Hold' => 'Wstrzymane',
-        'Completed' => 'Completed',
+        'Completed' => 'Zakończone',
     ),
     'project_status_default' => 'Wersja robocza',
 
@@ -450,7 +450,7 @@ $app_list_strings = array(
         'Project' => 'Projekty',
 
         'Prospects' => 'Docelowy odbiorca',
-        'ProjectTask' => 'Project Task',
+        'ProjectTask' => 'Zadanie projektu',
 
         'Tasks' => 'Zadania',
 
@@ -471,7 +471,7 @@ $app_list_strings = array(
 
         'Bugs' => 'Błąd',
         'Project' => 'Projekty',
-        'ProjectTask' => 'Project Task',
+        'ProjectTask' => 'Zadanie projektu',
         'Prospects' => 'Docelowy odbiorca',
         'Cases' => 'Sprawa',
         'Leads' => 'Potencjalny klient',
@@ -496,7 +496,7 @@ $app_list_strings = array(
         'Leads' => 'Potencjalny klient',
 
         'Project' => 'Projekty',
-        'ProjectTask' => 'Project Task',
+        'ProjectTask' => 'Zadanie projektu',
 
         'Prospects' => 'Docelowy odbiorca',
 
@@ -539,7 +539,7 @@ $app_list_strings = array(
 
     'bug_priority_default_key' => 'Średni',
     'bug_priority_dom' => array(
-        'Urgent' => 'Urgent',
+        'Urgent' => 'Pilny',
         'High' => 'Wysoki',
         'Medium' => 'Średni',
         'Low' => 'Niski',
@@ -590,12 +590,12 @@ $app_list_strings = array(
         'Bugs' => 'Śledzenie błędów',
         'Calendar' => 'Kalendarz',
         'Calls' => 'Połączenia telefoniczne',
-        'Campaigns' => 'Campaigns',
+        'Campaigns' => 'Kampanie',
         'Cases' => 'Sprawy',
         'Contacts' => 'Kontakty',
-        'Currencies' => 'Currencies',
+        'Currencies' => 'Waluty',
         'Dashboard' => 'Pulpit',
-        'Documents' => 'Documents',
+        'Documents' => 'Dokumenty',
         'Emails' => 'Wiadomości e-mail',
         'Feeds' => 'Kanały',
         'Forecasts' => 'Prognozy',
@@ -719,7 +719,7 @@ $app_list_strings = array(
     ],
 
     'dom_outbound_email_auth_types' => [
-        'no_auth' => 'No Auth',
+        'no_auth' => 'Brak uwierzytelniania',
         'basic' => 'Podstawowa autoryzacja',
         'oauth' => 'OAuth',
     ],
@@ -764,7 +764,7 @@ $app_list_strings = array(
         'draft' => 'W Roboczych',
         'read' => 'Przeczytane',
         'replied' => 'Odpowiedziano',
-        'sent' => 'Sent',
+        'sent' => 'Wysłane',
         'send_error' => 'Błąd wysyłania',
         'unread' => 'Nieprzeczytane',
     ),
@@ -827,7 +827,7 @@ $app_list_strings = array(
         'ready' => 'Gotowy',
         'in progress' => 'W realizacji',
         'failed' => 'Nieudany',
-        'completed' => 'Completed',
+        'completed' => 'Zakończone',
         'no curl' => 'Nie można uruchomić: Niedostępny cURL',
     ),
 
@@ -883,7 +883,7 @@ $app_list_strings = array(
     'dom_meeting_accept_status' => array(
         'accept' => 'Zaakceptowano',
         'decline' => 'Odrzucony',
-        'tentative' => 'Tentative',
+        'tentative' => 'Wstępnie przyjęte',
         'none' => 'Brak',
     ),
     'duration_intervals' => array(
@@ -996,7 +996,7 @@ $app_list_strings = array(
     'projects_status_options' => array(
         'notstarted' => 'Nie rozpoczęta',
         'inprogress' => 'W realizacji',
-        'completed' => 'Completed',
+        'completed' => 'Zakończone',
     ),
     // strings to pass to Flash charts
     'chart_strings' => array(
@@ -1011,7 +1011,7 @@ $app_list_strings = array(
         'horizontalbarchart' => 'Wykres słupkowy poziomy',
         'linechart' => 'Wykres liniowy',
         'noData' => 'Dane nie są dostępne',
-        'print' => 'Print',
+        'print' => 'Drukuj',
         'pieWedgeName' => 'sekcje',
     ),
     'release_status_dom' => array(
@@ -1036,7 +1036,7 @@ $app_list_strings = array(
         '.' => '.',
         ':' => ':',
         '|' => '|',
-        'other' => 'Other:',
+        'other' => 'Inne:',
     ),
     'link_target_dom' => array(
         '_blank' => 'Nowe okno',
@@ -1052,11 +1052,11 @@ $app_list_strings = array(
     ),
     'dashlet_auto_refresh_options_admin' => array(
         '-1' => 'Nigdy',
-        '30' => 'Every 30 seconds',
-        '60' => 'Every 1 minute',
-        '180' => 'Every 3 minutes',
-        '300' => 'Every 5 minutes',
-        '600' => 'Every 10 minutes',
+        '30' => 'Co 30 sekund',
+        '60' => 'Co 1 minutę',
+        '180' => 'Co 3 minuty',
+        '300' => 'Co 5 minut',
+        '600' => 'Co 10 minut',
     ),
     'date_range_search_dom' => array(
         '=' => 'równe',
@@ -1076,13 +1076,13 @@ $app_list_strings = array(
         'between' => 'pomiędzy',
     ),
     'numeric_range_search_dom' => array(
-        '=' => 'Equals',
+        '=' => 'Równa się',
         'not_equal' => 'nie jest równe',
         'greater_than' => 'Większe niż',
         'greater_than_equals' => 'większe lub równe',
         'less_than' => 'Mniejsze niż',
         'less_than_equals' => 'mniejsze lub równe',
-        'between' => 'Is Between',
+        'between' => 'Jest pomiędzy',
     ),
     'lead_conv_activity_opt' => array(
         'copy' => 'Kopiuj',
@@ -1124,8 +1124,8 @@ $app_strings = array(
     'LBL_CLOSEINLINE' => 'Zamknij',
     'LBL_VIEWINLINE' => 'Podgląd',
     'LBL_INFOINLINE' => 'Informacja',
-    'LBL_PRINT' => 'Print',
-    'LBL_HELP' => 'Help',
+    'LBL_PRINT' => 'Drukuj',
+    'LBL_HELP' => 'Pomoc',
     'LBL_ID_FF_SELECT' => 'Wybierz',
     'DEFAULT' => 'Podstawowy',
     'LBL_SORT' => 'Sortuj',
@@ -1177,7 +1177,7 @@ $app_strings = array(
     'LBL_EMAIL_ARCHIVE_TO_SUITE' => 'Importuj do SuiteCRM',
     'LBL_EMAIL_ASSIGNMENT' => 'Przydzielenie',
     'LBL_EMAIL_ATTACH_FILE_TO_EMAIL' => 'Załącz',
-    'LBL_EMAIL_ATTACHMENT' => 'Attach',
+    'LBL_EMAIL_ATTACHMENT' => 'Załącz',
     'LBL_EMAIL_ATTACHMENTS' => 'Z lokalnego systemu',
     'LBL_EMAIL_ATTACHMENTS2' => 'Z Dokumentów SuiteCRM',
     'LBL_EMAIL_ATTACHMENTS3' => 'Wzór załącznika',
@@ -1310,7 +1310,7 @@ $app_strings = array(
     'LBL_EMAIL_MENU_SYNCHRONIZE' => 'Synchronizuj',
     'LBL_EMAIL_MENU_CLEAR_CACHE' => 'Usuń pliki tymczasowe',
     'LBL_EMAIL_MENU_REMOVE' => 'Usuń',
-    'LBL_EMAIL_MENU_RENAME_FOLDER' => 'Rename Folder',
+    'LBL_EMAIL_MENU_RENAME_FOLDER' => 'Zmień nazwę folderu',
     'LBL_EMAIL_MENU_RENAMING_FOLDER' => 'Zmienianie nazwy folderu',
     'LBL_EMAIL_MENU_MAKE_SELECTION' => 'Proszę dokonać wyboru przed próbą wykonania tej operacji',
 
@@ -1341,7 +1341,7 @@ $app_strings = array(
     'LBL_EMAIL_OPT_OUT_AND_INVALID' => 'Brak zgody na przetwarzanie danych osobowych i niepoprawny adres',
     'LBL_EMAIL_PERFORMING_TASK' => 'Przeprowadzam zadanie',
     'LBL_EMAIL_PRIMARY' => 'Pierwszy',
-    'LBL_EMAIL_PRINT' => 'Print',
+    'LBL_EMAIL_PRINT' => 'Drukuj',
 
     'LBL_EMAIL_QC_BUGS' => 'Błąd',
     'LBL_EMAIL_QC_CASES' => 'Sprawa',
@@ -1405,7 +1405,7 @@ $app_strings = array(
     'LBL_EMAIL_SETTINGS_CHECK_INTERVAL' => 'Sprawdź, czy jest nowa poczta',
     'LBL_EMAIL_SETTINGS_FROM_ADDR' => 'Adres Od',
     'LBL_EMAIL_SETTINGS_FROM_TO_EMAIL_ADDR' => 'Adres e-mail dla powiadomieć testowych:',
-    'LBL_EMAIL_SETTINGS_FROM_ADDR_NOT_SET' => 'From address and/or From name not set',
+    'LBL_EMAIL_SETTINGS_FROM_ADDR_NOT_SET' => 'Nie ustawiono adresu nadawcy i/lub nazwy nadawcy',
     'LBL_EMAIL_SETTINGS_FROM_NAME' => 'Nazwa nadawcy',
     'LBL_EMAIL_SETTINGS_REPLY_TO_ADDR' => 'Odpowiedz na adres',
     'LBL_EMAIL_SETTINGS_FULL_SYNC' => 'Synchronizuj wszystkie konta pocztowe',
@@ -1511,7 +1511,7 @@ $app_strings = array(
     'LBL_ARCHIVE' => 'Archiwum',
     'LBL_ASSIGNED_TO_USER' => 'Przypisano do użytkownika',
     'LBL_ASSIGNED_TO' => 'Przydzielony do:',
-    'LBL_BACK' => 'Back',
+    'LBL_BACK' => 'Wstecz',
     'LBL_BILLING_ADDRESS' => 'Adres do fakturowania',
     'LBL_QUICK_CREATE' => 'Utwórz ',
     'LBL_BROWSER_TITLE' => 'SuiteCRM - Otwarty CRM',
@@ -1525,7 +1525,7 @@ $app_strings = array(
     'LBL_CHANGE_PASSWORD' => 'Zmiana hasła',
     'LBL_CHARSET' => 'UTF-8',
     'LBL_CHECKALL' => 'Sprawdź wszystko',
-    'LBL_CITY' => 'City',
+    'LBL_CITY' => 'Miasto',
     'LBL_CLEAR_BUTTON_LABEL' => 'Wyczyść',
     'LBL_CLEAR_BUTTON_TITLE' => 'Wyczyść',
     'LBL_CLEARALL' => 'Usuń Wszystkie',
@@ -1533,7 +1533,7 @@ $app_strings = array(
     'LBL_CLOSE_AND_CREATE_BUTTON_LABEL' => 'Zamknij i Utwórz Nowe',
     'LBL_CLOSE_AND_CREATE_BUTTON_TITLE' => 'Zamknij i utwórz nowe',
     'LBL_CLOSE_AND_CREATE_BUTTON_KEY' => 'C',
-    'LBL_OPEN_ITEMS' => 'Open Items:',
+    'LBL_OPEN_ITEMS' => 'Otwarte pozycje:',
     'LBL_COMPOSE_EMAIL_BUTTON_KEY' => 'L',
     'LBL_COMPOSE_EMAIL_BUTTON_LABEL' => 'Napisz e-mail',
     'LBL_COMPOSE_EMAIL_BUTTON_TITLE' => 'Napisz e-mail',
@@ -1549,9 +1549,9 @@ $app_strings = array(
     'LBL_CREATED_BY_USER' => 'Utworzony przez Użytkownika',
     'LBL_CREATED_USER' => 'Utworzony przez Użytkownika',
     'LBL_CREATED' => 'Utworzone przez',
-    'LBL_CURRENT_USER_FILTER' => 'My Items:',
-    'LBL_CURRENCY' => 'Currency:',
-    'LBL_DOCUMENTS' => 'Documents',
+    'LBL_CURRENT_USER_FILTER' => 'Moje pozycje:',
+    'LBL_CURRENCY' => 'Waluta:',
+    'LBL_DOCUMENTS' => 'Dokumenty',
     'LBL_DATE_ENTERED' => 'Data utworzenia:',
     'LBL_DATE_MODIFIED' => 'Data modyfikacji:',
     'LBL_EDIT_BUTTON' => 'Edytuj',
@@ -1570,15 +1570,15 @@ $app_strings = array(
     'LBL_VCARD_ERROR_DEFAULT' => 'Wystąpił błąd podczas przesyłania pliku vCard. Zajrzyj do suitecrm.log po szczegóły.',
     'LBL_IMPORT_VCARD' => 'Importuj vCard:',
     'LBL_IMPORT_VCARD_BUTTON_LABEL' => 'Importuj vCard',
-    'LBL_IMPORT_VCARD_BUTTON_TITLE' => 'Import vCard',
+    'LBL_IMPORT_VCARD_BUTTON_TITLE' => 'Importuj vCard',
     'LBL_VIEW_BUTTON' => 'Podgląd',
     'LBL_EMAIL_PDF_BUTTON_LABEL' => 'Wyślj w Formacie PDF',
     'LBL_EMAIL_PDF_BUTTON_TITLE' => 'Wyślj w formacie PDF',
     'LBL_EMAILS' => 'Wiadomości e-mail',
-    'LBL_EMPLOYEES' => 'Employees',
+    'LBL_EMPLOYEES' => 'Pracownicy',
     'LBL_ENTER_DATE' => 'Wprowadź datę',
     'LBL_EXPORT' => 'Eksport',
-    'LBL_FAVORITES_FILTER' => 'My Favorites:',
+    'LBL_FAVORITES_FILTER' => 'Moje ulubione:',
     'LBL_GO_BUTTON_LABEL' => 'Dalej',
     'LBL_HIDE' => 'Ukryj',
     'LBL_ID' => 'ID',
@@ -1587,10 +1587,10 @@ $app_strings = array(
     'LBL_LAST_VIEWED' => 'Ostatnio Przeglądane',
     'LBL_LEADS' => 'Potencjalni klienci',
     'LBL_LESS' => 'mniej',
-    'LBL_CAMPAIGN' => 'Campaign:',
-    'LBL_CAMPAIGNS' => 'Campaigns',
+    'LBL_CAMPAIGN' => 'Kampania:',
+    'LBL_CAMPAIGNS' => 'Kampanie',
     'LBL_CAMPAIGNLOG' => 'Kampania Log',
-    'LBL_CAMPAIGN_CONTACT' => 'Campaigns',
+    'LBL_CAMPAIGN_CONTACT' => 'Kampanie',
     'LBL_CAMPAIGN_ID' => 'campaign_id',
     'LBL_CAMPAIGN_NONE' => 'Brak',
     'LBL_THEME' => 'Szablon:',
@@ -1614,7 +1614,7 @@ $app_strings = array(
 
     'LBL_LOCALE_NAME_EXAMPLE_FIRST' => 'Jan',
     'LBL_LOCALE_NAME_EXAMPLE_LAST' => 'Kowalski',
-    'LBL_LOCALE_NAME_EXAMPLE_SALUTATION' => 'Dr.',
+    'LBL_LOCALE_NAME_EXAMPLE_SALUTATION' => 'Dr',
     'LBL_LOCALE_NAME_EXAMPLE_TITLE' => 'Młodszy klepacz kodu',
     'LBL_CANCEL' => 'Anuluj',
     'LBL_VERIFY' => 'Weryfikuj',
@@ -1651,13 +1651,13 @@ $app_strings = array(
     'LBL_PANEL_ADVANCED' => 'WIĘCEJ INFORMACJI',
     'LBL_PARENT_TYPE' => 'Typ Macierzysty',
     'LBL_PERCENTAGE_SYMBOL' => '%',
-    'LBL_POSTAL_CODE' => 'Postal Code:',
+    'LBL_POSTAL_CODE' => 'Kod pocztowy:',
     'LBL_PRIMARY_ADDRESS_CITY' => 'Miasto główne:',
-    'LBL_PRIMARY_ADDRESS_COUNTRY' => 'Primary Address Country:',
+    'LBL_PRIMARY_ADDRESS_COUNTRY' => 'Kraj adresu podstawowego:',
     'LBL_PRIMARY_ADDRESS_POSTALCODE' => 'Kod pocztowy główny:',
     'LBL_PRIMARY_ADDRESS_STATE' => 'Województwo główne:',
-    'LBL_PRIMARY_ADDRESS_STREET_2' => 'Primary Address Street 2:',
-    'LBL_PRIMARY_ADDRESS_STREET_3' => 'Primary Address Street 3:',
+    'LBL_PRIMARY_ADDRESS_STREET_2' => 'Adres podstawowy - ulica 2:',
+    'LBL_PRIMARY_ADDRESS_STREET_3' => 'Adres podstawowy - ulica 3:',
     'LBL_PRIMARY_ADDRESS_STREET' => 'Adres główny:',
     'LBL_PRIMARY_ADDRESS' => 'Adres główny:',
 
@@ -1678,7 +1678,7 @@ $app_strings = array(
     'LBL_FULL_FORM_BUTTON_LABEL' => 'Pełny formularz',
     'LBL_FULL_FORM_BUTTON_TITLE' => 'Pełny formularz',
     'LBL_SAVE_NEW_BUTTON_LABEL' => 'Zapisz & Utwórz Nowe',
-    'LBL_SAVE_NEW_BUTTON_TITLE' => 'Save & Create New',
+    'LBL_SAVE_NEW_BUTTON_TITLE' => 'Zapisz i utwórz nowy',
     'LBL_SAVE_OBJECT' => 'Zapisz {0}',
     'LBL_SEARCH_BUTTON_KEY' => 'Q',
     'LBL_SEARCH_BUTTON_LABEL' => 'Szukaj',
@@ -1692,7 +1692,7 @@ $app_strings = array(
     'LBL_SELECT_BUTTON_LABEL' => 'Wybierz',
     'LBL_SELECT_BUTTON_TITLE' => 'Wybierz',
     'LBL_BROWSE_DOCUMENTS_BUTTON_LABEL' => 'Przeglądaj dokumenty',
-    'LBL_BROWSE_DOCUMENTS_BUTTON_TITLE' => 'Browse Documents',
+    'LBL_BROWSE_DOCUMENTS_BUTTON_TITLE' => 'Przeglądaj dokumenty',
     'LBL_SELECT_CONTACT_BUTTON_KEY' => 'T',
     'LBL_SELECT_CONTACT_BUTTON_LABEL' => 'Wybierz Kontakt',
     'LBL_SELECT_CONTACT_BUTTON_TITLE' => 'Wybierz kontakt',
@@ -1720,7 +1720,7 @@ $app_strings = array(
     'LBL_ACCESSKEY_SELECT_USERS_LABEL' => 'Wybierz użytkownika',
     'LBL_ACCESSKEY_CLEAR_USERS_KEY' => ' ',
     'LBL_ACCESSKEY_CLEAR_USERS_TITLE' => 'Wyczyść użytkownika',
-    'LBL_ACCESSKEY_CLEAR_USERS_LABEL' => 'Clear User',
+    'LBL_ACCESSKEY_CLEAR_USERS_LABEL' => 'Wyczyść użytkownika',
     'LBL_ACCESSKEY_SELECT_ACCOUNTS_KEY' => 'A',
     'LBL_ACCESSKEY_SELECT_ACCOUNTS_TITLE' => 'Wybierz kontrahenta',
     'LBL_ACCESSKEY_SELECT_ACCOUNTS_LABEL' => 'Wybierz kontrahenta',
@@ -1811,7 +1811,7 @@ $app_strings = array(
     'LNK_EDIT' => 'Edytuj',
     'LNK_GET_LATEST' => 'Pobierz co najmniej',
     'LNK_GET_LATEST_TOOLTIP' => 'Zamień z ostatnią wersją',
-    'LNK_HELP' => 'Help',
+    'LNK_HELP' => 'Pomoc',
     'LNK_CREATE' => 'Utwórz',
     'LNK_LIST_END' => 'Zakończ',
     'LNK_LIST_NEXT' => 'Dalej',
@@ -1820,7 +1820,7 @@ $app_strings = array(
     'LNK_LIST_START' => 'Rozpocznij',
     'LNK_LOAD_SIGNED' => 'Znak',
     'LNK_LOAD_SIGNED_TOOLTIP' => 'Zamień z podpisanym dokumentem',
-    'LNK_PRINT' => 'Print',
+    'LNK_PRINT' => 'Drukuj',
     'LNK_BACKTOTOP' => 'Na górę',
     'LNK_REMOVE' => 'Usuń',
     'LNK_RESUME' => 'Wznów',
@@ -1838,7 +1838,7 @@ $app_strings = array(
     'NTC_LOGIN_MESSAGE' => 'Proszę wprowadzić nazwę użytkownika i hasło.',
     'NTC_NO_ITEMS_DISPLAY' => 'brak',
     'NTC_REMOVE_CONFIRMATION' => 'Jesteś pewny że chcesz usunąć to powiązanie?',
-    'NTC_REQUIRED' => 'Indicates required field',
+    'NTC_REQUIRED' => 'Oznacza pole wymagane',
     'NTC_TIME_FORMAT' => '(24:00)',
     'NTC_WELCOME' => 'Witaj',
     'NTC_YEAR_FORMAT' => '(rrrr)',
@@ -1872,7 +1872,7 @@ $app_strings = array(
     'LBL_LISTVIEW' => 'Widok listy',
     'LBL_EDITVIEW' => 'Widok edycji',
     'LBL_BILLING_STREET' => 'Ulica:',
-    'LBL_SHIPPING_STREET' => 'Street:',
+    'LBL_SHIPPING_STREET' => 'Ulica:',
     'LBL_SEARCHFORM' => 'Formularz Wyszukiwania',
     'LBL_SAVED_SEARCH_ERROR' => 'Wprowadź nazwę dla widoku.',
     'LBL_DISPLAY_LOG' => 'Wyświetl Log',
@@ -1888,8 +1888,8 @@ $app_strings = array(
     'MSG_JS_ALERT_MTG_REMINDER_DESC' => 'Opis:',
     'MSG_JS_ALERT_MTG_REMINDER_STATUS' => 'Status: ',
     'MSG_JS_ALERT_MTG_REMINDER_RELATED_TO' => 'Powiązany z:',
-    'MSG_JS_ALERT_MTG_REMINDER_CALL_MSG' => "\nClick OK to view this call or click Cancel to dismiss this message.",
-    'MSG_JS_ALERT_MTG_REMINDER_MEETING_MSG' => "\nClick OK to view this meeting or click Cancel to dismiss this message.",
+    'MSG_JS_ALERT_MTG_REMINDER_CALL_MSG' => "\nKliknij OK, aby wyświetlić to połączenie, lub Anuluj, aby zamknąć tę wiadomość.",
+    'MSG_JS_ALERT_MTG_REMINDER_MEETING_MSG' => "\nKliknij OK, aby wyświetlić to spotkanie, lub Anuluj, aby zamknąć tę wiadomość.",
     'MSG_JS_ALERT_MTG_REMINDER_NO_EVENT_NAME' => 'Zdarzenie',
     'MSG_JS_ALERT_MTG_REMINDER_NO_DESCRIPTION' => 'Zdarzenie nie zostało ustawione.',
     'MSG_JS_ALERT_MTG_REMINDER_NO_LOCATION' => 'Lokalizacja nie jest ustawiona.',
@@ -1926,7 +1926,7 @@ $app_strings = array(
     'LBL_REMOVE_ALL_LEAD_FIELDS' => 'Usuń Wszystkie Pola',
     'LBL_NEXT_BTN' => 'Dalej',
     'LBL_ONLY_IMAGE_ATTACHMENT' => 'Akceptowane są tylko załączniki obrazkowe',
-    'LBL_TRAINING' => 'Support Forum',
+    'LBL_TRAINING' => 'Forum wsparcia',
     'ERR_MSSQL_DB_CONTEXT' => 'Zmieniony kontekst bazy danych na',
     'ERR_MSSQL_WARNING' => 'Ostrzeżenie:',
 
@@ -1950,8 +1950,8 @@ $app_strings = array(
     'LBL_REMOVE_DASHLET_CONFIRM' => 'Czy potwierdzasz usunięcie widżetu SuiteCRM?',
     'LBL_REMOVING_DASHLET' => 'Usuwanie widżetu SuiteCRM...',
     'LBL_REMOVED_DASHLET' => 'Widżet SuiteCRM została usunięty',
-    'LBL_MAX_DASHLET_COLUMNS' => "Maximum of %s columns can be displayed.",
-    'LBL_RETRIEVING_XML_DATA' => "There was a problem retrieving the XML data:\n",
+    'LBL_MAX_DASHLET_COLUMNS' => "Można wyświetlić maksymalnie %s kolumn.",
+    'LBL_RETRIEVING_XML_DATA' => "Wystąpił problem podczas pobierania danych XML:\n",
 
     // MySugar Menu Options
 
@@ -1960,13 +1960,13 @@ $app_strings = array(
     'LBL_RELOAD_PAGE' => '<a href="javascript: window.location.reload()">Przeładuj okno </a> w celu użycia widżetu SuiteCRM.',
     'LBL_ADD_DASHLETS' => 'Dodaj widżety',
     'LBL_CLOSE_DASHLETS' => 'Zamknij',
-    'LBL_OPTIONS' => 'Options',
+    'LBL_OPTIONS' => 'Opcje',
     'LBL_1_COLUMN' => '1 kolumna',
     'LBL_2_COLUMN' => '2 kolumny',
     'LBL_3_COLUMN' => '3 kolumny',
     'LBL_PAGE_NAME' => 'Nazwa strony',
 
-    'LBL_SEARCH_RESULTS' => 'Search Results',
+    'LBL_SEARCH_RESULTS' => 'Wyniki wyszukiwania',
     'LBL_SEARCH_MODULES' => 'Moduły',
     'LBL_SEARCH_TOOLS' => 'Narzędzia',
     'LBL_SEARCH_HELP_TITLE' => 'Praca z wielokrotnym wyborem i zapisywaniem widoków wyszukiwania',
@@ -2105,7 +2105,7 @@ $app_strings = array(
     'LBL_NOTIFICATIONS_NONE' => 'Nie ma bieżących powiadomień',
     'LBL_ALT_SORT_DESC' => 'Posortowane Malejąco',
     'LBL_ALT_SORT_ASC' => 'Posortowane Rosnąco',
-    'LBL_ALT_SORT' => 'Sort',
+    'LBL_ALT_SORT' => 'Sortuj',
     'LBL_ALT_SHOW_OPTIONS' => 'Pokaż Opcje',
     'LBL_ALT_HIDE_OPTIONS' => 'Ukryj opcje',
     'LBL_ALT_MOVE_COLUMN_LEFT' => 'Przenieś wybrany wpis na listę z lewej strony',
@@ -2139,7 +2139,7 @@ $app_strings = array(
     'LBL_DELETE_BUTTON_KEY' => 'd',
     'LBL_DELETE_BUTTON_LABEL' => 'Usuń',
     'LBL_DELETE_BUTTON_TITLE' => 'Usuń',
-    'LBL_BULK_ACTION_BUTTON_LABEL' => 'BULK ACTION',
+    'LBL_BULK_ACTION_BUTTON_LABEL' => 'AKCJA MASOWA',
     'LBL_BULK_ACTION_BUTTON_LABEL_MOBILE' => 'Działanie',
     'LBL_SAVE_BUTTON_KEY' => 'a',
     'LBL_SAVE_BUTTON_LABEL' => 'Zapisz',
@@ -2158,7 +2158,7 @@ $app_strings = array(
     'LBL_ACCOUNT_PRODUCT_SALE_PRICE' => 'Cena jednostkowa netto',
     'LBL_EMAIL_CHECK_INTERVAL_DOM' => array(
         '-1' => 'Ręcznie',
-        '5' => 'Every 5 minutes',
+        '5' => 'Co 5 minut',
         '15' => 'Co 15 minut',
         '30' => 'Co 30 minut',
         '60' => 'Co godzinę',
@@ -2213,9 +2213,9 @@ $app_strings = array(
     'LBL_SUITE_TOP' => 'Na górę',
     'LBL_SUITE_SUPERCHARGED' => 'Udoskonalony przez SuiteCRM',
     'LBL_SUITE_POWERED_BY' => 'Wspierany przez SugarCRM',
-    'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
+    'LBL_SUITE_DESC1' => 'SuiteCRM został napisany i opracowany przez <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. Program jest dostarczany w stanie, w jakim jest (AS IS), bez gwarancji. Licencja AGPLv3.',
     'LBL_SUITE_DESC2' => 'Ten program jest wolnym oprogramowaniem; można go rozpowszechniać i/lub modyfikować zgodnie z warunkami GNU Affero General Public License w wersji 3, opublikowanej przez Free Software Foundation, włączając w to dodatkowe pozwolenia określone w nagłówku kodu źródłowego.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Resetuj Hasło',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Wyślij email potwierdzenia zgody na przetwarzanie danych osobowych',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Wysyłka wiadomości email z potwierdzeniem zgody na przetwarzanie danych wyłącznie dla kontrahentów, kontaktów, potencjalnych klientów, perspektyw',
@@ -2978,7 +2978,7 @@ $app_strings['LBL_LISTVIEW_OPTION_ENTIRE'] = 'Cała lista';
 $app_strings['LBL_LISTVIEW_NONE'] = 'Odznacz wszystko';
 
 //aod
-$app_list_strings['moduleList']['AOD_IndexEvent'] = 'Index Event';
+$app_list_strings['moduleList']['AOD_IndexEvent'] = 'Zdarzenie indeksu';
 $app_list_strings['moduleList']['AOD_Index'] = 'Indeks';
 
 $app_list_strings['moduleList']['AOP_Case_Events'] = 'Wydarzenia związane ze Sprawą';
@@ -3012,7 +3012,7 @@ $app_list_strings['dom_email_distribution_for_auto_create'] = array(
     'AOPDefault' => 'Domyślne ustawienia',
     'singleUser' => 'Pojedynczy użytkownik',
     'roundRobin' => 'Algorytm karuzelowy (Round-Robin)',
-    'leastBusy' => 'Least-Busy',
+    'leastBusy' => 'Najmniej zajęty',
     'random' => 'Dowolny',
 );
 
@@ -3616,7 +3616,7 @@ $app_list_strings['spots_areas'] = array(
     'getLeadsSpotsData' => 'Potencjalni klienci',
     'getServiceSpotsData' => 'Usługa',
     'getMarketingSpotsData' => 'Marketing',
-    'getMarketingActivitySpotsData' => 'Marketing Activity',
+    'getMarketingActivitySpotsData' => 'Aktywność marketingowa',
     'getActivitiesSpotsData' => 'Wydarzenia',
     'getQuotesSpotsData' => 'Oferty'
 );
@@ -3673,7 +3673,7 @@ $app_list_strings['survey_status_list']['Closed'] = 'Zamknięte';
 $app_list_strings['surveys_question_type']['Text'] = 'Tekst';
 $app_list_strings['surveys_question_type']['Textbox'] = 'Pole tekstowe';
 $app_list_strings['surveys_question_type']['Checkbox'] = 'Pole wyboru (prawda/fałsz)';
-$app_list_strings['surveys_question_type']['Radio'] = 'Radio';
+$app_list_strings['surveys_question_type']['Radio'] = 'Przycisk opcji';
 $app_list_strings['surveys_question_type']['Dropdown'] = 'Menu rozwijane';
 $app_list_strings['surveys_question_type']['Multiselect'] = 'Pole wielokrotnego wyboru';
 $app_list_strings['surveys_question_type']['Matrix'] = 'Macierz';
@@ -3685,7 +3685,7 @@ $app_list_strings['surveys_matrix_options'][0] = 'Zadowolony/a';
 $app_list_strings['surveys_matrix_options'][1] = 'Ani zadowolony/a, ani niezadowolony/a';
 $app_list_strings['surveys_matrix_options'][2] = 'Niezadowolony/a';
 
-$app_list_strings['moduleList']['CalendarAccount'] = 'Calendar Accounts';
+$app_list_strings['moduleList']['CalendarAccount'] = 'Konta kalendarza';
 
 $app_strings['LBL_OPT_IN_PENDING_EMAIL_NOT_SENT'] = 'Oczekuje na potwierdzenie zgody na przetwarzanie danych osobowych, potwierdzenie nie wysłane';
 $app_strings['LBL_OPT_IN_PENDING_EMAIL_FAILED'] = 'Niepowodzenie wysyłki emaila potwierdzającego zgodę na przetwarzanie danych osobowych';
@@ -3750,7 +3750,7 @@ $app_list_strings['calendar_account_types'] = [
 
 // Calendar Connection Status dropdown
 $app_list_strings['calendar_connection_status_list'] = [
-    'never_tested' => 'Never Tested',
+    'never_tested' => 'Nigdy nie testowano',
     'success' => 'Podłączony',
     'failed' => 'Nieudany',
 ];
@@ -3766,11 +3766,11 @@ $app_list_strings['sync_attempt_status_list'] = [
 
 $app_list_strings['sync_attempt_message_list'] = [
     '' => '',
-    'sync_complete' => 'All meetings synced.',
-    'up_to_date' => 'No new meetings to sync.',
-    'meetings_failed' => 'Some meetings failed to sync. Check logs.',
-    'sync_partial' => 'Some meetings synced. More pending due to limits.',
-    'sync_failed' => 'No meetings synced. Check logs.',
+    'sync_complete' => 'Zsynchronizowano wszystkie spotkania.',
+    'up_to_date' => 'Brak nowych spotkań do synchronizacji.',
+    'meetings_failed' => 'Nie udało się zsynchronizować niektórych spotkań. Sprawdź logi.',
+    'sync_partial' => 'Zsynchronizowano część spotkań. Pozostałe oczekują z powodu limitów.',
+    'sync_failed' => 'Nie zsynchronizowano żadnych spotkań. Sprawdź logi.',
 ];
 
 $app_strings['LBL_DEFAULT_API_ERROR_TITLE'] = 'Błąd JSON API';
@@ -3805,7 +3805,7 @@ $app_strings['LBL_SEARCH_TEXT_FIELD_TITLE_ATTR']   = 'Wprowadź kryteria wyszuki
 $app_strings['LBL_SEARCH_SUBMIT_FIELD_TITLE_ATTR'] = 'Szukaj';
 $app_strings['LBL_SEARCH_SUBMIT_FIELD_VALUE']      = 'Szukaj';
 $app_strings['LBL_SEARCH_QUERY']                   = 'Szukane wyrażenie: ';
-$app_strings['LBL_SEARCH_RESULTS_PER_PAGE']        = 'Results per module: ';
+$app_strings['LBL_SEARCH_RESULTS_PER_PAGE']        = 'Wyników na moduł: ';
 $app_strings['LBL_SEARCH_ENGINE']                  = 'Silnik wyszukiwania: ';
 $app_strings['LBL_SEARCH_TOTAL'] = 'Wszystkich wyników: ';
 $app_strings['LBL_SEARCH_PREV'] = 'Poprzednie';
@@ -3830,7 +3830,7 @@ $app_strings['LBL_VALUE_SET_PLACEHOLDER'] = 'Wartość ustawiona. Wprowadź now�
 $app_strings['ERR_IMAP_OAUTH_CONNECTION_ERROR'] = 'Nie można połączyć się za pomocą logowania OAuth z serwerem poczty przychodzącej. Dla połączenia: ';
 $app_strings['WARN_OAUTH_TOKEN_SESSION_EXPIRED'] = 'Twoja sesja IMAP OAuth wygasła, zaloguj się ponownie w połączeniu: ';
 
-$app_strings['ERR_OAUTH_CONNECTION_ERROR'] = 'Not able to connect using OAuth login. For connection: ';
+$app_strings['ERR_OAUTH_CONNECTION_ERROR'] = 'Nie można połączyć się przy użyciu logowania OAuth. Dla połączenia: ';
 
 $app_strings['LBL_KEY'] = 'Klucz';
 $app_strings['LBL_VALUE'] = 'Wartość';
@@ -3843,12 +3843,12 @@ $app_strings['LBL_FROM_SYSTEM'] = 'Wyślij z systemu';
 $app_strings['LBL_SIGNATURE'] = 'Podpis';
 
 $app_list_strings['email_import_timeframe_start_dom'] = [
-    '-1 year' => '1 Year',
-    '-6 months' => '6 Months',
-    '-3 months' => '3 Months',
-    '-30 days' => '30 Days',
-    '-15 days' => '15 Days',
-    '-5 days' => '5 Days',
-    '-1 days' => '1 Day',
-    '0 days' => '0 Days',
+    '-1 year' => '1 rok',
+    '-6 months' => '6 miesięcy',
+    '-3 months' => '3 miesiące',
+    '-30 days' => '30 dni',
+    '-15 days' => '15 dni',
+    '-5 days' => '5 dni',
+    '-1 days' => '1 dzień',
+    '0 days' => '0 dni',
 ];
