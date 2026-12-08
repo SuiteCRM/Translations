@@ -45,33 +45,33 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = array(
     //module
     'LBL_MODULE_NAME' => 'Revisão do documento',
-    'LBL_NEW_REVISION' => 'Add Revision',
+    'LBL_NEW_REVISION' => 'Adicionar revisão',
 
-    'LNK_NEW_DOCUMENT' => 'Create Document',
+    'LNK_NEW_DOCUMENT' => 'Criar documento',
     'LNK_DOCUMENT_LIST' => 'Ver documentos',
 
-    'LBL_OVERVIEW' => 'Overview',
+    'LBL_OVERVIEW' => 'Visão geral',
     'LBL_OTHER' => 'Outro',
 
     //vardef labels
-    'LBL_REVISION_NAME' => 'Revision Number',
+    'LBL_REVISION_NAME' => 'Número da revisão',
     'LBL_FILENAME' => 'Ficheiro:',
-    'LBL_MIME' => 'Mime Type',
+    'LBL_MIME' => 'Tipo de ficheiro (Mime Type)',
     'LBL_REVISION' => 'Revisão',
     'LBL_DOCUMENT' => 'Documento relacionado',
-    'LBL_LATEST_REVISION' => 'Latest Revision',
+    'LBL_LATEST_REVISION' => 'Última revisão',
     'LBL_CHANGE_LOG' => 'Historial de alterações',
     'LBL_ACTIVE_DATE' => 'Data de publicação',
     'LBL_EXPIRATION_DATE' => 'Data de validade',
     'LBL_FILE_EXTENSION' => 'Extensão de ficheiro',
 
-    'LBL_DOC_NAME' => 'Document Name:',
-    'LBL_DOC_VERSION' => 'Revision:',
+    'LBL_DOC_NAME' => 'Nome do documento:',
+    'LBL_DOC_VERSION' => 'Revisão:',
 
     //document revisions.
     'LBL_REV_LIST_REVISION' => 'Revisão',
     'LBL_REV_LIST_ENTERED' => 'Data de criação',
-    'LBL_REV_LIST_CREATED' => 'Created by',
+    'LBL_REV_LIST_CREATED' => 'Criado por',
     'LBL_REV_LIST_LOG' => 'Historial de alterações',
     'LBL_REV_LIST_FILENAME' => 'Nome do ficheiro',
 
