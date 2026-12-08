@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => 'Department:',
     'LBL_DESCRIPTION' => '說明:',
     'LBL_DO_NOT_CALL' => '不推薦電話:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Documents',
     'LBL_DUPLICATE' => '可能有重覆的潛在客戶',
     'LBL_EMAIL_ADDRESS' => '電子郵件:',
     'LBL_EMAIL_OPT_OUT' => 'Email Opt Out:',
