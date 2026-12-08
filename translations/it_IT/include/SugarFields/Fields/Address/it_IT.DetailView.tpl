@@ -33,9 +33,9 @@
  *
  * In accordo con la Sezione 7(b) della GNU Affero General Public License versione 3,
  * queste Note Legali comprendono la visualizzazione del logo "Basato su
- * SugarCRM" e dal logo "Potenziato da SuiteCRM". If the display of the logos is not
- * reasonably feasible for technical reasons, the Appropriate Legal Notices must
- * display the words "Powered by SugarCRM" and "Supercharged by SuiteCRM".
+ * SugarCRM" e dal logo "Potenziato da SuiteCRM". Se la visualizzazione dei loghi non è
+ * ragionevolmente fattibile per motivi tecnici, le Note Legali appropriate devono
+ * visualizzare le parole "Basato su SugarCRM" e "Potenziato da SuiteCRM".
  */
 *}
 <table border='0' cellpadding='0' cellspacing='0' width='100%'>
@@ -50,7 +50,7 @@
             <input type="hidden" class="sugar_field" id="{{$displayParams.key}}_address_country"
                    value="{$fields.{{$displayParams.key}}_address_country.value|escape:'html_entity_decode'|escape:'html'|url2html|nl2br}">
             <input type="hidden" class="sugar_field" id="{{$displayParams.key}}_address_postalcode"
-                   value="{$fields.{{$displayParams.key}}_address_postalcode.value|escape:'html_entity_decode'|escape:'html'|url2html|nl2br}">
+                   value="{$fields.{{$displayParams.key}}_address_state.value|escape:'html_entity_decode'|escape:'html'|url2html|nl2br}">
             {$fields.{{$displayParams.key}}_address_street.value|escape:'html_entity_decode'|escape:'html'|url2html|nl2br}
             <br>
             {$fields.{{$displayParams.key}}_address_city.value|escape:'html_entity_decode'|escape:'html'|url2html|nl2br} {$fields.{{$displayParams.key}}_address_state.value|escape:'html_entity_decode'|strip_tags|url2html|nl2br}
@@ -65,8 +65,8 @@
         {{/if}}
         <td class='dataField' width='1%'>
             {{*
-            This is custom code that you may set to show on the second column of the address
-            table.  An example would be the "Copy" button present from the Accounts detailview.
+            Questo è il codice personalizzato che potresti aver impostato per essere visualizzato nella seconda colonna dell'indirizzo
+            tabella.  Un esempio potrebbe essere il pulsante "Duplica" presente nella maschera di dettaglio del modulo Aziende
             See modules/Accounts/views/view.detail.php to see the value being set
             *}}
             {$custom_code_{{$displayParams.key}}}
