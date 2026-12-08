@@ -43,7 +43,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_LOADING' => 'Loading' /*for 508 compliance fix*/,
+    'LBL_LOADING' => 'Chargement' /*for 508 compliance fix*/,
     'LBL_HIDEOPTIONS' => 'Masquer Options' /*for 508 compliance fix*/,
     'LBL_DELETE' => 'Supprimer' /*for 508 compliance fix*/,
     'help' => array(
@@ -111,7 +111,7 @@ $mod_strings = array(
         'listViewEditor' => array(
             'modify' => 'Tout les champs qui peuvent être affiché dans la <b>Vue Liste</b> apparaissent ici.<br><br>La colonne <b>par Défaut</b> contient les champs qui sont affichés dans la Vue Liste par Défaut.<br/><br/>La colonne <b>Disponible</b> contient des champs qu\'un utilisateur peut sélectionner dans la Recherche pour créer une Vue Liste personnalisée<br/><br/>La colonne <b>Cachée</b> contient des champs qui peuvent être ajoutés à la colonne Disponible ou par Défaut'
         ,
-            'savebtn' => 'Click <b>Save & Deploy</b> to save changes you made and to make them active within the module.',
+            'savebtn' => 'Cliquez sur <b>Enregistrer et déployer</b> pour enregistrer vos modifications et les activer dans le module.',
             'historyBtn' => 'Cliquez <b>Voir Historique</b> pour voir et restaurer de l\'historique une mise en page sauvegardé précédemment <br><br><b>Restaurer</b> de <b>Voir Historique</b> restaure l\'emplacement du champ dans la mise en page précédemment sauvegardé. Pour modifier le libellé du champ, cliquez l\'icone Modifier à coté du champ concerné.',
             'historyDefault' => 'Cliquez <b>Restaurer Défaut</b> pour restaurer le visuel sur la mise en page originale.<br><br><b>Restaurer Défaut</b> ne restaure que l\'emplacement du champ dans la mise en page originale. Pour modifier les libellés, cliquez l\'icone Modifier à coté du champ concerné.',
             'Hidden' => 'Les champs <b>Cachés</b> ne sont pas accessibles aux usagers dans la liste des vues.',
@@ -121,19 +121,19 @@ $mod_strings = array(
         'popupListViewEditor' => array(
             'modify' => 'Tous les champs qui peuvent être affichés dans la <b>Vue Liste</b> apparaissent ici.<br><br>La colonne <b>par Défaut</b> contient les champs qui sont affichés dans la Vue Liste par défaut.<br/><br/>LA colonne <b>Cachée</b> contient des champs qui peuvent être ajoutés à la colonne Disponible ou par Défaut.'
         ,
-            'savebtn' => 'Click <b>Save & Deploy</b> to save changes you made and to make them active within the module.',
-            'historyBtn' => 'Click <b>View History</b> to view and restore a previously saved layout from the history.<br><br><b>Restore</b> within <b>View History</b> restores the field placement within previously saved layouts. To change field labels, click the Edit icon next to each field.',
-            'historyDefault' => 'Click <b>Restore Default</b> to restore a view to its original layout.<br><br><b>Restore Default</b> only restores the field placement within the original layout. To change field labels, click the Edit icon next to each field.',
-            'Hidden' => '<b>Hidden</b> fields not currently available for users to see in ListViews.',
-            'Default' => '<b>Default</b> fields appear in ListViews that are not customized by users.'
+            'savebtn' => 'Cliquez sur <b>Enregistrer et déployer</b> pour enregistrer vos modifications et les activer dans le module.',
+            'historyBtn' => 'Cliquez sur <b>Afficher l\'historique</b> pour afficher et restaurer une disposition précédemment enregistrée depuis l\'historique.<br><br><b>Restaurer</b> dans <b>Afficher l\'historique</b> restaure uniquement la position des champs dans les dispositions précédemment enregistrées. Pour modifier les libellés des champs, cliquez sur l\'icône Modifier à côté de chaque champ.',
+            'historyDefault' => 'Cliquez sur <b>Restaurer par défaut</b> pour rétablir une vue dans sa disposition d\'origine.<br><br><b>Restaurer par défaut</b> restaure uniquement la position des champs dans la disposition d\'origine. Pour modifier les libellés des champs, cliquez sur l\'icône Modifier à côté de chaque champ.',
+            'Hidden' => 'Les champs <b>Masqués</b> ne sont actuellement pas visibles par les utilisateurs dans les vues liste.',
+            'Default' => 'Les champs <b>Par défaut</b> apparaissent dans les vues liste qui ne sont pas personnalisées par les utilisateurs.'
         ),
         'searchViewEditor' => array(
             'modify' => 'Tous les champs qui peuvent être affichées sous la forme de <b>filtre</b> s’affichent ici. <br><br>La colonne <b>par défaut</b> contient les champs qui seront afficherés dans le formulaire de recherche. <br/> <br/> La colonne <b>masquée</b> contient les champs disponibles pour vous en tant qu’ administrateur pour ajout au formulaire de recherche.'
         ,
             'savebtn' => 'Cliquez sur <b>Sauvegarder & Déployer</b> pour sauvegarder tous les changements effectués et les rendre actifs dans le module.',
             'Hidden' => 'Les champs <b>Cachés</b> n\'apparaissent pas dans la recherche.',
-            'historyBtn' => 'Click <b>View History</b> to view and restore a previously saved layout from the history.<br><br><b>Restore</b> within <b>View History</b> restores the field placement within previously saved layouts. To change field labels, click the Edit icon next to each field.',
-            'historyDefault' => 'Click <b>Restore Default</b> to restore a view to its original layout.<br><br><b>Restore Default</b> only restores the field placement within the original layout. To change field labels, click the Edit icon next to each field.',
+            'historyBtn' => 'Cliquez sur <b>Afficher l\'historique</b> pour afficher et restaurer une disposition précédemment enregistrée depuis l\'historique.<br><br><b>Restaurer</b> dans <b>Afficher l\'historique</b> restaure uniquement la position des champs dans les dispositions précédemment enregistrées. Pour modifier les libellés des champs, cliquez sur l\'icône Modifier à côté de chaque champ.',
+            'historyDefault' => 'Cliquez sur <b>Restaurer par défaut</b> pour rétablir une vue dans sa disposition d\'origine.<br><br><b>Restaurer par défaut</b> restaure uniquement la position des champs dans la disposition d\'origine. Pour modifier les libellés des champs, cliquez sur l\'icône Modifier à côté de chaque champ.',
             'Default' => 'Les champs <b>par Défaut</b> apparaissent dans la Recherche.'
         ),
         'layoutEditor' => array(
@@ -142,8 +142,8 @@ $mod_strings = array(
             //this default will be used for edit view
             'default' => 'La zone de <b>Mise en page</b> contient tous les champs qui sont affichés dans le menu d\'<b>Édition de Vue</b>.<br><br>La <b>Boîte à outils</b> contient la <b>Corbeille</b> ainsi que tous les éléments qui peuvent être ajoutés dans la mise en page.<br><br>Pour faire des changements, utiliser le Glisser/Déposer sur les éléments désirés entre la <b>Boîte à outils</b> et la zone de <b>Mise en page</b> où vous souhaitez voir apparaître le champ.<br><br>Pour supprimer un champ, utiliser le Glisser/Déposer sur les éléments désirés entre la zone de <b>Mise en page</b> et la <b>Corbeille</b>. Les champs ainsi supprimés apparaîtront alors dans la liste des champs disponible au sein de la boîte à outils afin de pouvoir les remettre en page ultérieurement si besoin.',
             'saveBtn' => 'Cliquez sur ce bouton sauvegarde la mise en page et vous permet ainsi de conserver vos changements. Quand vous retournez sur ce module vous pourrez commencer à changer cette mise en page. Votre mise en page ne sera pas visible par les utilisateurs tant que vous n\'avez pas cliqué sur le bouton "Sauvegarder et Publier".',
-            'historyBtn' => 'Click <b>View History</b> to view and restore a previously saved layout from the history.<br><br><b>Restore</b> within <b>View History</b> restores the field placement within previously saved layouts. To change field labels, click the Edit icon next to each field.',
-            'historyDefault' => 'Click <b>Restore Default</b> to restore a view to its original layout.<br><br><b>Restore Default</b> only restores the field placement within the original layout. To change field labels, click the Edit icon next to each field.',
+            'historyBtn' => 'Cliquez sur <b>Afficher l\'historique</b> pour afficher et restaurer une disposition précédemment enregistrée depuis l\'historique.<br><br><b>Restaurer</b> dans <b>Afficher l\'historique</b> restaure uniquement la position des champs dans les dispositions précédemment enregistrées. Pour modifier les libellés des champs, cliquez sur l\'icône Modifier à côté de chaque champ.',
+            'historyDefault' => 'Cliquez sur <b>Restaurer par défaut</b> pour rétablir une vue dans sa disposition d\'origine.<br><br><b>Restaurer par défaut</b> restaure uniquement la position des champs dans la disposition d\'origine. Pour modifier les libellés des champs, cliquez sur l\'icône Modifier à côté de chaque champ.',
             'publishBtn' => 'Cliquez sur ce bouton pour publier la mise en page. Cela rendra cette mise en page immédiatement visible par les utilisateurs de ce module.',
             'toolbox' => 'La boîte à outils contient une variété de fonctions utiles pour éditer la mise en page, y compris une zone poubelle, un ensemble d\'éléments supplémentaires et un ensemble de champ disponibles. Chacun de ces éléments peut être utilisé dans la mise en place via un glisser/déposer.',
             'panels' => 'Cette zone affiche ce que votre mise en page montrera aux utilisateurs de ce module quand il sera publié.<br /><br /> Vous pouvez re-positionner les éléments comme les champs, les lignes et les panels via un glisser/déposer; supprimer des éléments en les déplaçant dans la zone poubelle de la boite à outils, ou ajouter des nouveaux éléments en les faisant glisser depuis la boite à outils vers l\'endroit souhaité dans votre mise en page.',
@@ -163,7 +163,7 @@ $mod_strings = array(
             'exportCustomBtn' => 'Cliquez sur <b>Export</b> pour créer un fichier .zip du package qui contient les personnalisations que vous désirez exporter.',
             'name' => 'Ceci est le <b>Nom</b> du package qui sera affichée durant l\'installation.',
             'author' => 'Ceci est le nom de l\'<b>auteur</b> qui est affiché durant l\'installation comme le nom de l\'entité qui à créé ce package. L\'auteur peut être une entité physique ou compagnie.',
-            'description' => 'This is the <b>Description</b> of the package that is displayed during installation.',
+            'description' => 'Il s\'agit de la <b>Description</b> du paquet affichée lors de l\'installation.',
         ),
         'studioWizard' => array(
             'mainHelp' => 'Bienvenue dans <b>La boite à outils des développeurs</b>. <br /><br />Utiliser les outils qui sont ici pour créer, gérer et personnaliser vos modules et vos champs.',
@@ -283,13 +283,13 @@ $mod_strings = array(
             'panels' => 'Cette zone montre comment votre mise en page se présentera aux utilisateurs de ce module quand il est déployé <br/> Vous pouvez repositionner des éléments tels que des champs, des lignes et des panneaux par glisser-déposer. supprimer des éléments par glisser-déposer sur la zone poubelle de la boîte à outils, ou ajouter de nouveaux éléments en les faisant glisser à partir de la boîte à outils et en les déposant sur la mise en page dans la position souhaitée.'
         ),
         'dropdownEditor' => array(
-            'default' => 'There are two columns displayed to the left. The right-hand column, labeled Current Layout or Layout Preview, is where you change the module layout. The left-hand column, entitled Toolbox, contains useful elements and tools for use when editing the layout. <br/><br/>If the layout area is titled Current Layout then you are working on a copy of the layout currently used by the module for display.<br/><br/>If it is titled Layout Preview then you are working on a copy created earlier by a click on the Save button, that might have already been changed from the version seen by users of this module.',
+            'default' => 'Deux colonnes sont affichées à gauche. La colonne de droite, intitulée Disposition actuelle ou Aperçu de la disposition, est celle où vous modifiez la disposition du module. La colonne de gauche, intitulée Boîte à outils, contient des éléments et des outils utiles pour modifier la disposition. <br/><br/>Si la zone de disposition est intitulée Disposition actuelle, vous travaillez sur une copie de la disposition actuellement utilisée par le module pour l\'affichage.<br/><br/>Si elle est intitulée Aperçu de la disposition, vous travaillez sur une copie créée précédemment en cliquant sur le bouton Enregistrer, qui a peut-être déjà été modifiée par rapport à la version vue par les utilisateurs de ce module.',
             'dropdownaddbtn' => 'Cliquez sur ce bouton pour ajouter un nouvel élément à la liste déroulante.',
 
         ),
         'exportcustom' => array(
             'exportHelp' => 'Les personnalisations effectuées dans Studio au sein de cette instance peuvent être packagées et déployées dans une autre instance. <br> Spécifiez un <b> Nom du package </ b>. Vous pouvez aussi renseigner un <b> Auteur </ b> et une <b> Description </ b> pour le paquet. <br> Sélectionnez le ou les modules qui contiennent les personnalisations à exporter. (Seuls les modules contenant des personnalisations apparaîtront en sélection.) <br> Cliquez sur <b> Exporter </ b> pour créer un fichier .zip du paquet contenant les personnalisations. Le fichier .zip peut être téléchargé dans une autre instance à travers le <b> Module Loader </ b>.',
-            'exportCustomBtn' => 'Click <b>Export</b> to create a .zip file for the package containing the customizations that you wish to export.',
+            'exportCustomBtn' => 'Cliquez sur <b>Exporter</b> pour créer un fichier .zip du paquet contenant les personnalisations que vous souhaitez exporter.',
             'name' => 'Le <b> Nom </ b> du paquet sera affiché dans le module Loader après que le paquet soit téléchargé pour installation dans Studio.',
             'author' => 'L\' <b> Auteur </ b> est le nom de l\'entité qui a créé le package. L\'auteur peut être un individu ou une entreprise. <br> L\'auteur sera affiché dans le module Loader après que le paquet soit téléchargé pour installation dans Studio.',
             'description' => 'La <b> Description </ b> du paquet sera affiché dans le module Loader après que le paquet soit téléchargé pour installation dans Studio.',
@@ -297,11 +297,11 @@ $mod_strings = array(
         'studioWizard' => array(
             'mainHelp' => 'Bienvenue sur la <b>Zone Outils de développement</b>. <br/><br/>Utiliser les outils dans cette zone pour créer, gérer des modules et des champs standard ou personnalisés.',
             'studioBtn' => 'Utilisez <b> Studio </ b> pour personnaliser les modules installés en changeant la disposition des champs, sélectionner les champs disponibles ou créer des champs personnalisés.',
-            'mbBtn' => 'Use <b>Module Builder</b> to create new modules.',
+            'mbBtn' => 'Utilisez le <b>Générateur de modules</b> pour créer de nouveaux modules.',
             'appBtn' => 'Utilisez le mode d\'application pour personnaliser diverses propriétés du programme, tels que le nombre de rapports de TPS affichés sur la page d\'accueil',
-            'backBtn' => 'Return to the previous step.',
+            'backBtn' => 'Retourner à l\'étape précédente.',
             'studioHelp' => 'Utilisez <b>Studio</b> pour personnaliser les modules installés.',
-            'moduleBtn' => 'Click to edit this module.',
+            'moduleBtn' => 'Cliquez pour modifier ce module.',
             'moduleHelp' => 'Sélectionnez le module que vous souhaitez modifier.',
             'fieldsBtn' => 'Modifier les informations stockées dans le module en contrôlant  <b> Les champs </ b> du module. <br/> Vous pouvez modifier et créer des champs personnalisés ici.',
             'labelsBtn' => 'Cliquer sur <b>Sauvegarder</b> pour enregistrer vos descriptions personnalisées.',
@@ -310,7 +310,7 @@ $mod_strings = array(
             'layoutsHelp' => 'Sélectionnez <b> Mise en page à modifier </b>.<br/><br/>Pour changer la mise en page qui contient les champs pour la saisie des données, cliquez sur <b> Modifier la vue </b>.<br/><br/> Pour modifier la mise en page qui affiche les données saisies dans les champs de la vue Edition, cliquez sur <b> Détail Voir </b>.<br/><br/>Pour modifier les colonnes qui apparaissent dans la liste par défaut, cliquez sur <b> Vue Liste </b>.<br/><br/>Pour modifier les mises en pages des vue Recherche simple et recherche avançée, cliquez sur <b> Recherche </b>.',
             'subpanelHelp' => 'Selectionnez le <b>sous-panneau</b> à editer',
             'searchHelp' => 'Selectionner une mise en page <b>Recherche</b> à editer.',
-            'newPackage' => 'Click <b>New Package</b> to create a new package.',
+            'newPackage' => 'Cliquez sur <b>Nouveau paquet</b> pour créer un nouveau paquet.',
             'mbHelp' => '<b> Bienvenue dans le Module Builder. </ b> <br/> Utilisez <b> Module Builder </ b> pour créer des packages contenant des modules personnalisés basés sur des objets standard ou personnalisés. <br/> Pour commencer, cliquez sur <b> Nouveau package </ b> pour créer un nouveau package, ou choisir un package à modifier. <br/> Un <b> package </ b > agit comme un conteneur pour les modules personnalisés, qui font tous partie d\'un projet. Le package peut contenir un ou plusieurs modules personnalisés qui peuvent être liés les uns aux autres ou à des modules de l\'application. <br/> Exemple : Vous voudrez peut-être créer un package contenant un module personnalisé qui est lié au module Comptes standard. Ou, vous pouvez créer un paquet contenant plusieurs nouveaux modules qui travaillent ensemble comme un projet et qui sont liés les uns aux autres et à des modules de l\'application.',
             'exportBtn' => 'Cliquez sur <b> Exporter les personnalisations </ b> pour créer un package contenant les personnalisations effectuées dans Studio pour des modules spécifiques.',
         ),
@@ -318,13 +318,13 @@ $mod_strings = array(
 
     ),
 //HOME
-    'LBL_HOME_EDIT_DROPDOWNS' => 'Dropdown Editor',
+    'LBL_HOME_EDIT_DROPDOWNS' => 'Éditeur de listes déroulantes',
 
 //STUDIO2
     'LBL_MODULEBUILDER' => 'Générateur de Module',
     'LBL_STUDIO' => 'Studio',
-    'LBL_DROPDOWNEDITOR' => 'Dropdown Editor',
-    'LBL_DEVELOPER_TOOLS' => 'Developer Tools',
+    'LBL_DROPDOWNEDITOR' => 'Éditeur de listes déroulantes',
+    'LBL_DEVELOPER_TOOLS' => 'Outils de développement',
     'LBL_SUITEPORTAL' => 'Éditeur Portail',
     'LBL_PACKAGE_LIST' => 'Liste des Packages',
     'LBL_HOME' => 'Accueil',
@@ -344,14 +344,14 @@ $mod_strings = array(
     'LBL_POPUPLISTVIEW' => 'Vue Liste de la Popup',
     'LBL_POPUPSEARCH' => 'Vue Recherche de la Popup',
     'LBL_DASHLETSEARCHVIEW' => 'Recherche Dashlet',
-    'LBL_DETAILVIEW' => 'Detail View',
-    'LBL_DROP_HERE' => '[Drop Here]',
+    'LBL_DETAILVIEW' => 'Vue détail',
+    'LBL_DROP_HERE' => '[Déposez ici]',
     'LBL_EDIT' => 'Modifier',
     'LBL_EDIT_LAYOUT' => 'Modifier Mise en Page',
     'LBL_EDIT_FIELDS' => 'Modifier Champs',
-    'LBL_EDITVIEW' => 'Edit View',
+    'LBL_EDITVIEW' => 'Vue édition',
     'LBL_FILLER' => '(remplissage)',
-    'LBL_FIELDS' => 'Fields',
+    'LBL_FIELDS' => 'Champs',
     'LBL_FAILED_TO_SAVE' => 'Echec de la sauvegarde',
     'LBL_FAILED_PUBLISHED' => 'Echec de la publication',
     'LBL_HOMEPAGE_PREFIX' => 'Mes',
@@ -365,15 +365,15 @@ $mod_strings = array(
     'LBL_NEW_ROW' => 'Nouvelle ligne',
     'LBL_PACKAGE_DELETED' => 'Package supprimé',
     'LBL_PUBLISHING' => 'Publication ...',
-    'LBL_PUBLISHED' => 'Published',
+    'LBL_PUBLISHED' => 'Publié',
     'LBL_SELECT_FILE' => 'Selectionner Fichier',
     'LBL_SUBPANELS' => 'Sous-panels',
     'LBL_SUBPANEL' => 'Sous-panel',
     'LBL_SUBPANEL_TITLE' => 'Titre :',
-    'LBL_SEARCH_FORMS' => 'Filter',
+    'LBL_SEARCH_FORMS' => 'Filtre',
     'LBL_SEARCH' => 'Recherche',
     'LBL_SEARCH_BUTTON' => 'Recherche',
-    'LBL_FILTER' => 'Filter',
+    'LBL_FILTER' => 'Filtre',
     'LBL_TOOLBOX' => 'Boite à outils',
     'LBL_QUICKCREATE' => 'Création Rapide',
     'LBL_EDIT_DROPDOWNS' => 'Modifier une liste déroulante globale',
@@ -388,7 +388,7 @@ $mod_strings = array(
     'LBL_TABDEF_COLLAPSE' => 'Rétracter',
     'LBL_TABDEF_COLLAPSE_HELP' => 'Sélectionnez pour rétracter par défaut ce panel.',
     'LBL_DROPDOWN_TITLE_NAME' => 'Nom',
-    'LBL_DROPDOWN_LANGUAGE' => 'Language',
+    'LBL_DROPDOWN_LANGUAGE' => 'Langue',
     'LBL_DROPDOWN_ITEMS' => '<u>Eléments de la liste déroulante</u>',
     'LBL_DROPDOWN_ITEM_NAME' => 'Clé',
     'LBL_DROPDOWN_ITEM_LABEL' => 'Étiquette Affichage',
@@ -463,8 +463,8 @@ $mod_strings = array(
 
 //LIST VIEW EDITOR
     'LBL_DEFAULT' => 'Défaut',
-    'LBL_HIDDEN' => 'Hidden',
-    'LBL_AVAILABLE' => 'Available',
+    'LBL_HIDDEN' => 'Masqué',
+    'LBL_AVAILABLE' => 'Disponible',
     'LBL_LISTVIEW_DESCRIPTION' => 'Il y a trois colonnes affichées ci-dessous. La colonne <b>Par défaut</b> contient des champs qui sont affichés dans une liste par défaut. La colonne <b>Additionnel</b> contient des champs que l\'utilisateur peut choisir d\'utiliser pour créer un affichage personnalisé. La colonne <b>Disponible</b> affiche les champs disponibles pour vous comme admin à ajouter à la valeur par défaut ou des colonnes supplémentaires pour l\'utilisation par les utilisateurs.',
     'LBL_LISTVIEW_EDIT' => 'Editeur de liste',
 
@@ -490,15 +490,15 @@ $mod_strings = array(
     'LBL_BTN_ADDDROPDOWN' => 'Ajouter une liste déroulante',
     'LBL_BTN_SORT_ASCENDING' => 'Tri Ascendant',
     'LBL_BTN_SORT_DESCENDING' => 'Tri Descendant',
-    'LBL_BTN_EDLABELS' => 'Edit Labels',
+    'LBL_BTN_EDLABELS' => 'Modifier les libellés',
     'LBL_BTN_UNDO' => 'Annuler',
     'LBL_BTN_REDO' => 'Réappliquer',
     'LBL_BTN_ADDCUSTOMFIELD' => 'Ajouter des champs personnalisés',
     'LBL_BTN_EXPORT' => 'Exporter les personnalisations',
     'LBL_BTN_DUPLICATE' => 'Dupliquer',
     'LBL_BTN_PUBLISH' => 'Mettre en ligne',
-    'LBL_BTN_DEPLOY' => 'Deploy',
-    'LBL_BTN_EXP' => 'Export',
+    'LBL_BTN_DEPLOY' => 'Déployer',
+    'LBL_BTN_EXP' => 'Exporter',
     'LBL_BTN_DELETE' => 'Supprimer',
     'LBL_BTN_VIEW_LAYOUTS' => 'Voir les mises en page',
     'LBL_BTN_VIEW_FIELDS' => 'Voir Champs',
@@ -553,16 +553,16 @@ $mod_strings = array(
     'LBL_PACKAGE_WAS_DELETED' => '[[package]] a été supprimé',
 
 //EXPORT CUSTOMS
-    'LBL_EC_TITLE' => 'Export Customizations',
+    'LBL_EC_TITLE' => 'Exporter les personnalisations',
     'LBL_EC_NAME' => 'Nom du package :',
-    'LBL_EC_AUTHOR' => 'Author:',
+    'LBL_EC_AUTHOR' => 'Auteur :',
     'LBL_EC_DESCRIPTION' => 'Déscription :',
     'LBL_EC_CHECKERROR' => 'Vous devez sélectionnez au moins un module',
     'LBL_EC_CUSTOMFIELD' => 'Champ(s) personnalisé(s)',
     'LBL_EC_CUSTOMLAYOUT' => 'Mise(s) en page personnalisée(s)',
     'LBL_EC_NOCUSTOM' => 'Aucun module personnalisé',
     'LBL_EC_EMPTYCUSTOM' => 'n\'est pas personnalisé.',
-    'LBL_EC_EXPORTBTN' => 'Export',
+    'LBL_EC_EXPORTBTN' => 'Exporter',
     'LBL_MODULE_DEPLOYED' => 'Le module a été déployé.',
     'LBL_UNDEFINED' => 'non défini',
     'LBL_EC_VIEWS' => 'vues personnalisées',
@@ -581,7 +581,7 @@ $mod_strings = array(
     'LBL_AJAX_BUILDPROGRESS' => 'Construction en cours...',
     'LBL_AJAX_DEPLOYPROGRESS' => 'Déploiement en cours...',
 
-    'LBL_AJAX_RESPONSE_TITLE' => 'Result',
+    'LBL_AJAX_RESPONSE_TITLE' => 'Résultat',
     'LBL_AJAX_RESPONSE_MESSAGE' => 'Cette opération c\'est terminée avec succès',
     'LBL_AJAX_LOADING_TITLE' => 'En cours...',
     'LBL_AJAX_LOADING_MESSAGE' => 'Veuillez patienter, chargement...',
@@ -638,7 +638,7 @@ $mod_strings = array(
         'phone' => 'Téléphone',
         'currency' => 'Devise',
         'html' => 'HTML',
-        'radioenum' => 'Radio',
+        'radioenum' => 'Bouton radio',
         'relate' => 'Se rapporte',
         'address' => 'Adresse',
         'text' => 'Mémo',
@@ -658,6 +658,6 @@ $mod_strings = array(
 
     'LBL_CONFIRM_SAVE_DROPDOWN' => "Vous avez sélectionné un élément de la liste déroulante à supprimer. Tous les champs de type liste déroulante utilisant cette liste ne vont plus afficher cette valeur, et elle ne pourra plus être sélectionnée dans la liste déroulante de ces champs. Etes-vous sûr de vouloir continuer ?",
 
-    'LBL_ALL_MODULES' => 'All Modules',
+    'LBL_ALL_MODULES' => 'Tous les modules',
     'LBL_RELATED_FIELD_ID_NAME_LABEL' => '{0} (ID lié {1})',
 );
