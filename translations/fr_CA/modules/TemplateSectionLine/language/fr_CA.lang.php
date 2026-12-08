@@ -47,8 +47,8 @@ $mod_strings = array(
     'LBL_NAME' => 'Nom',
     'LBL_LIST_NAME' => 'Nom',
     'LBL_EDIT_BUTTON' => 'Modifer',
-    'LBL_REMOVE' => 'Remove',
-    'LBL_GRP' => 'Group',
+    'LBL_REMOVE' => 'Supprimer',
+    'LBL_GRP' => 'Groupe',
     'LBL_ORD' => 'Tri',
     'LBL_THUMBNAIL' => 'Vignette',
 );
