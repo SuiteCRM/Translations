@@ -46,41 +46,41 @@ $mod_strings = array(
     //module
     'LBL_MODULE_NAME' => 'Dokumentversion',
 
-    'LNK_NEW_DOCUMENT' => 'Create Document',
+    'LNK_NEW_DOCUMENT' => 'Dokument erstellen',
     'LNK_DOCUMENT_LIST' => 'Dokumente anzeigen',
 
     //vardef labels
-    'LBL_REVISION_NAME' => 'Revision Number',
+    'LBL_REVISION_NAME' => 'Revisionsnummer',
     'LBL_FILENAME' => 'Datei:',
-    'LBL_MIME' => 'Mime Type',
+    'LBL_MIME' => 'MIME-Typ',
     'LBL_REVISION' => 'Revision',
-    'LBL_DOCUMENT' => 'Related Document',
-    'LBL_LATEST_REVISION' => 'Latest Revision',
+    'LBL_DOCUMENT' => 'Zugehöriges Dokument',
+    'LBL_LATEST_REVISION' => 'Neueste Revision',
     'LBL_CHANGE_LOG' => 'Änderungs-Log:',
-    'LBL_ACTIVE_DATE' => 'Publish Date',
-    'LBL_EXPIRATION_DATE' => 'Expiration Date',
-    'LBL_FILE_EXTENSION' => 'File Extension',
+    'LBL_ACTIVE_DATE' => 'Veröffentlichungsdatum',
+    'LBL_EXPIRATION_DATE' => 'Ablaufdatum',
+    'LBL_FILE_EXTENSION' => 'Dateierweiterung',
 
-    'LBL_DOC_NAME' => 'Document Name:',
+    'LBL_DOC_NAME' => 'Dokumentname:',
     'LBL_DOC_VERSION' => 'Revision:',
 
     //document revisions.
     'LBL_REV_LIST_REVISION' => 'Revision',
     'LBL_REV_LIST_ENTERED' => 'Erstellt am',
-    'LBL_REV_LIST_CREATED' => 'Created by',
+    'LBL_REV_LIST_CREATED' => 'Erstellt von',
     'LBL_REV_LIST_LOG' => 'Änderungs-Log:',
     'LBL_REV_LIST_FILENAME' => 'Datei',
 
     'LBL_CURRENT_DOC_VERSION' => 'Letzte Version:',
-    'LBL_SEARCH_FORM_TITLE' => 'Document Search',
+    'LBL_SEARCH_FORM_TITLE' => 'Dokumentensuche',
     'LBL_REVISIONS' => 'Versionen',
 
     //error messages
-    'ERR_FILENAME' => 'File Name',
+    'ERR_FILENAME' => 'Dateiname',
     'ERR_DOC_VERSION' => 'Dokumentversion',
     'ERR_DELETE_CONFIRM' => 'Möchten Sie diese Dokumentversion löschen?',
     'ERR_DELETE_LATEST_VERSION' => 'Die letzte Version eines Dokuments kann nicht gelöscht werden.',
-    'LNK_NEW_MAIL_MERGE' => 'Mail Merge',
+    'LNK_NEW_MAIL_MERGE' => 'Serienbrief',
     'LBL_DOC_ID' => 'ID Dokument Quelle',
     'LBL_DOC_TYPE' => 'Quelle',
     'LBL_DOC_URL' => 'URL Dokument Quelle',
