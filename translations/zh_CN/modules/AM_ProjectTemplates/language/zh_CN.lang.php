@@ -110,8 +110,8 @@ $mod_strings = array(
     'LBL_TASK_NAME' => '名称',
     'LBL_DURATION' => '期限',
     'LBL_ACTUAL_DURATION' => '实际期限',
-    'LBL_START' => 'Start',
-    'LBL_FINISH' => 'Finish',
+    'LBL_START' => '开始',
+    'LBL_FINISH' => '完成',
     'LBL_PREDECESSORS' => '前置任务',
     'LBL_PERCENT_COMPLETE' => '% 已完成',
     'LBL_EDIT_TASK_PROPERTIES' => '编辑任务属性',
@@ -122,11 +122,11 @@ $mod_strings = array(
     'LBL_TOOLTIP_TITLE' => '提示',
     'LBL_TOOLTIP_TEXT' => '复制所有任务及其负责人',
 
-    'LBL_EMAIL' => 'Email',
+    'LBL_EMAIL' => '邮件',
     'LBL_PHONE' => '办公电话',
     'LBL_ADD_BUTTON' => '添加',
     'LBL_ADD_INVITEE' => '添加资源',
-    'LBL_FIRST_NAME' => 'First Name',
+    'LBL_FIRST_NAME' => '名',
     'LBL_LAST_NAME' => '姓氏',
     'LBL_SEARCH_BUTTON' => '搜索',
     'LBL_EMPTY_SEARCH_RESULT' => '对不起，未找到任何结果。请创建一个受邀者。',
@@ -137,7 +137,7 @@ $mod_strings = array(
     'LBL_NO_ACCESS' => '您没有权限创建 $module',
     'LBL_SCHEDULING_FORM_TITLE' => '计划安排列表',
     'LBL_NONE' => '-无-',
-    'LBL_TASKS_NOT_FOUND' => 'There are no Tasks to build the Gantt Table',
+    'LBL_TASKS_NOT_FOUND' => '没有可用于生成甘特图的任务',
 
     'LBL_AM_PROJECTTEMPLATES_PROJECT_1_FROM_PROJECT_TITLE' => '项目',
 
