@@ -65,8 +65,8 @@ $mod_strings = array(
     'LBL_HOMEPAGE_TITLE' => 'Mes Comptes Email Sortants',
     'LNK_NEW_RECORD' => 'Créer Comptes Email Sortants',
 
-    'LNK_LIST_CREATE_NEW_PERSONAL' => 'New Personal Outbound Email Account',
-    'LNK_LIST_CREATE_NEW_GROUP' => 'New Group Outbound Email Account',
+    'LNK_LIST_CREATE_NEW_PERSONAL' => 'Nouveau compte de courriel sortant personnel',
+    'LNK_LIST_CREATE_NEW_GROUP' => 'Nouveau compte de courriel sortant de groupe',
     'LNK_LIST_CREATE_SYSTEM_OVERRIDE_GROUP' => 'Nouveau compte e-mail système sortant de remplacement',
 
     'LNK_LIST' => 'Comptes Email Sortants',
@@ -115,8 +115,8 @@ $mod_strings = array(
 
     'LBL_SECURITYGROUPS_SUBPANEL_TITLE' => 'Groupe de Sécurité',
 
-    'LBL_OWNER' => 'Owner',
-    'LBL_OWNER_NAME' => 'Owner',
+    'LBL_OWNER' => 'Propriétaire',
+    'LBL_OWNER_NAME' => 'Propriétaire',
 
     'LBL_AUTH_TYPE' => 'Type d\'authentification',
 
@@ -125,7 +125,7 @@ $mod_strings = array(
     'LBL_EXTERNAL_OAUTH_CONNECTION_NAME' => 'Connexion OAuth Externe',
     'LNK_EXTERNAL_OAUTH_CONNECTIONS' => 'Connexions OAuth Externe',
 
-    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_EXISTS' => 'System Outbound Email Account already exists. Please remove it before creating a new one.',
-    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_IS_NOT_GROUP' => 'When configuring the System Outbound account using OAuth, you must select a Group-Type External Oauth Connection',
-    'LBL_ERROR_OUTBOUND_EMAIL_CONNECTION_TYPE_MISMATCH' => 'When configuring the Outbound account using OAuth, you must select a External Oauth Connection the same type as the Outbound Email Account (Group or Personal)',
+    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_EXISTS' => 'Le compte de courriel sortant du système existe déjà. Veuillez le supprimer avant d\'en créer un nouveau.',
+    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_IS_NOT_GROUP' => 'Lorsque vous configurez le compte sortant du système avec OAuth, vous devez sélectionner une connexion OAuth externe de type Groupe',
+    'LBL_ERROR_OUTBOUND_EMAIL_CONNECTION_TYPE_MISMATCH' => 'Lorsque vous configurez le compte sortant avec OAuth, vous devez sélectionner une connexion OAuth externe du même type que le compte de courriel sortant (Groupe ou Personnel)',
 );
