@@ -69,4 +69,4 @@ $mod_strings['LBL_NEW_FORM_TITLE'] = '新建';
 $mod_strings['LBL_LAT'] = '纬度';
 $mod_strings['LBL_LNG'] = '经度';
 $mod_strings['LBL_CURRENT_USER_FILTER'] = '我的条目';
-$mod_strings['LBL_ASSIGNED_TO'] = 'Assigned User';
+$mod_strings['LBL_ASSIGNED_TO'] = '负责人';
