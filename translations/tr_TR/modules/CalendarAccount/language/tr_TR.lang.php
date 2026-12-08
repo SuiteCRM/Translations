@@ -152,6 +152,7 @@ $mod_strings = [
     'LBL_NO_ACCESS' => 'Bu işlemi yapma izniniz yok.',
     'LBL_ALREADY_HAS_PERSONAL_ACCOUNT' => 'Bu kullanıcının zaten bir kişisel takvim hesabı var.',
     'LBL_ADMIN_ONLY_GROUP_ACCOUNT' => 'Grup takvimi hesaplarını yalnızca yöneticiler ekleyebilir.',
+    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => 'Only administrators can create or edit calendar accounts for other users.',
 
     // Authentication validation messages
     'LBL_OAUTH_CONNECTION_REQUIRED' => 'Lütfen önce bir OAuth bağlantısı seçin.',
