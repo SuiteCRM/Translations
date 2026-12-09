@@ -125,7 +125,7 @@ $mod_strings = array(
             'historyBtn' => 'Click <b>View History</b> to view and restore a previously saved layout from the history.<br><br><b>Restore</b> within <b>View History</b> restores the field placement within previously saved layouts. To change field labels, click the Edit icon next to each field.',
             'historyDefault' => 'Click <b>Restore Default</b> to restore a view to its original layout.<br><br><b>Restore Default</b> only restores the field placement within the original layout. To change field labels, click the Edit icon next to each field.',
             'Hidden' => '<b>Hidden</b> fields not currently available for users to see in ListViews.',
-            'Default' => '<b>Default</b> fields appear in ListViews that are not customized by users.'
+            'Default' => '<b>Default</b> fields appear in ListViews that are not customised by users.'
         ),
         'searchViewEditor' => array(
             'modify' => 'All of the fields that can be displayed in the <b>Filter</b> form appear here.<br><br>The <b>Default</b> column contains the fields that will be displayed in the Search form.<br/><br/>The <b>Hidden</b> column contains fields available for you as an admin to add to the Search form.'
@@ -295,7 +295,7 @@ $mod_strings = array(
         ),
         'exportcustom' => array(
             'exportHelp' => 'Customizations made in Studio within this instance can be packaged and deployed in another instance. <br><br>Provide a <b>Package Name</b>. You can provide <b>Author</b> and <b>Description</b> information for package.<br><br>Select the module(s) that contain the customizations to export. (Only modules containing customizations will appear for you to select.)<br><br>Click <b>Export</b> to create a .zip file for the package containing the customizations. The .zip file can be uploaded in another instance through <b>Module Loader</b>.',
-            'exportCustomBtn' => 'Click <b>Export</b> to create a .zip file for the package containing the customizations that you wish to export.',
+            'exportCustomBtn' => 'Click <b>Export</b> to create a .zip file for the package containing the customisations that you wish to export.',
             'name' => 'The <b>Name</b> of the package will be displayed in Module Loader after the package is uploaded for installation in Studio.',
             'author' => 'The <b>Author</b> is the name of the entity that created the package. The Author can be either an individual or a company.<br><br>The Author will be displayed in Module Loader after the package is uploaded for installation in Studio.',
             'description' => 'The <b>Description</b> of the package will be displayed in Module Loader after the package is uploaded for installation in Studio.',
@@ -559,7 +559,7 @@ $mod_strings = array(
     'LBL_PACKAGE_WAS_DELETED' => '[[package]] was deleted',
 
 //EXPORT CUSTOMS
-    'LBL_EC_TITLE' => 'Export Customizations',
+    'LBL_EC_TITLE' => 'Export Customisations',
     'LBL_EC_NAME' => 'Package Name:',
     'LBL_EC_AUTHOR' => 'Author:',
     'LBL_EC_DESCRIPTION' => 'Description:',

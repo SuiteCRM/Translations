@@ -42,48 +42,48 @@
 <p>عرض السعر - {QUOTE_SUBJECT}</p>
 <!-- END: Quote_Subject -->
 <!-- BEGIN: Quote -->
-<p><b>{ASSIGNER}</b> has assigned a Quote to <b>{ASSIGNED_USER}</b>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد عرض سعر إلى <b>{ASSIGNED_USER}</b>.</p>
 <p>
 الموضوع: {QUOTE_SUBJECT}<br/>
 الحالة: {QUOTE_STATUS}<br/>
 تاريخ الإغلاق المتوقع: {QUOTE_CLOSEDATE}<br/>
 الوصف: {QUOTE_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Quote</a>.</p>
+<p>يمكنك <a href={URL}>مراجعة عرض السعر</a>.</p>
 <!-- END: Quote -->
 
 <!-- BEGIN: Account_Subject -->
 <p>الحساب - {ACCOUNT_NAME}</p>
 <!-- END: Account_Subject -->
 <!-- BEGIN: Account -->
-<p><b>{ASSIGNER}</b> has assigned an Account to <b>{ASSIGNED_USER}</b>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد حساب إلى <b>{ASSIGNED_USER}</b>.</p>
 <p>
 الاسم: {ACCOUNT_NAME}<br/>
 النوع: {ACCOUNT_TYPE}<br/>
 الوصف: {ACCOUNT_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Account</a>.</p>
+<p>يمكنك <a href={URL}>مراجعة الحساب</a>.</p>
 <!-- END: Account -->
 
 <!-- BEGIN: Case_Subject -->
 <p>القضية - {CASE_SUBJECT}</p>
 <!-- END: Case_Subject -->
 <!-- BEGIN: Case -->
-<p><b>{ASSIGNER}</b> has assigned a Case to <b>{ASSIGNED_USER}</b>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد حالة إلى <b>{ASSIGNED_USER}</b>.</p>
 <p>
 الموضوع: {CASE_SUBJECT}<br/>
 الأولوية: {CASE_PRIORITY}<br/>
 الحالة: {CASE_STATUS}<br/>
 الوصف: {CASE_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Case</a>.</p>
+<p>يمكنك <a href={URL}>مراجعة الحالة</a>.</p>
 <!-- END: Case -->
 
 <!-- BEGIN: Task_Subject -->
 <p>المهمة - {TASK_SUBJECT}</p>
 <!-- END: Task_Subject -->
 <!-- BEGIN: Task -->
-<p><b>{ASSIGNER}</b> has assigned a Task to <b>{ASSIGNED_USER}</b>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد مهمة إلى <b>{ASSIGNED_USER}</b>.</p>
 <p>
 الموضوع: {TASK_SUBJECT}<br/>
 الأولوية: {TASK_PRIORITY}<br/>
@@ -91,7 +91,7 @@
 الحالة: {TASK_STATUS}<br/>
 الوصف: {TASK_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Task</a>.</p>
+<p>يمكنك <a href={URL}>مراجعة المهمة</a>.</p>
 <!-- END: Task -->
 
 <!-- BEGIN: Meeting_Subject -->
@@ -115,9 +115,9 @@
 </p>
 <!-- BEGIN: Meeting_Links -->
 <p>---</p>
-<p><a href={ACCEPT_URL}&accept_status=accept>Accept this meeting</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=tentative>Tentatively Accept this meeting</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=decline>Decline this meeting</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=accept&token={ACCEPT_TOKEN_ACCEPT}>Accept this meeting</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=tentative&token={ACCEPT_TOKEN_TENTATIVE}>Tentatively Accept this meeting</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=decline&token={ACCEPT_TOKEN_DECLINE}>Decline this meeting</a>.</p>
 <!-- END: Meeting_Links -->
 <!-- END: Meeting -->
 
@@ -125,7 +125,7 @@
 <p>الاجتماع - {MEETING_SUBJECT}</p>
 <!-- END: MeetingSpecial_Subject -->
 <!-- BEGIN: MeetingSpecial -->
-<p><b>{ASSIGNER}</b> has assigned a Meeting to <b>{ASSIGNED_USER}</b>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد اجتماع إلى <b>{ASSIGNED_USER}</b>.</p>
 <p>
 الموضوع: {MEETING_SUBJECT}<br/>
 الموقع: {MEETING_LOCATION}<br/>
@@ -134,7 +134,7 @@
 تاريخ الانتهاء: {MEETING_ENDDATE}<br/>
 الوصف: {MEETING_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Meeting</a>.</p>
+<p>يمكنك <a href={URL}>مراجعة الاجتماع</a>.</p>
 <!-- END: MeetingSpecial -->
 
 <!-- BEGIN: MeetingReminder_Subject -->
@@ -153,45 +153,45 @@
 <p>البريد الإلكتروني - {EMAIL_SUBJECT}</p>
 <!-- END: Email_Subject -->
 <!-- BEGIN: Email -->
-<p><b>{ASSIGNER}</b> has assigned an Email to <b>{ASSIGNED_USER}</b>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد بريد إلكتروني إلى <b>{ASSIGNED_USER}</b>.</p>
 <p>
 الموضوع: {EMAIL_SUBJECT}<br/>
 تاريخ الإرسال: {EMAIL_DATESENT}
 </p>
-<p>You may <a href={URL}>review this Email</a>.</p>
+<p>يمكنك <a href={URL}>مراجعة البريد الإلكتروني</a>.</p>
 <!-- END: Email -->
 
 <!-- BEGIN: Contact_Subject -->
 <p>جهة الاتصال - {CONTACT_NAME}</p>
 <!-- END: Contact_Subject -->
 <!-- BEGIN: Contact -->
-<p><b>{ASSIGNER}</b> has assigned a Contact to <b>{ASSIGNED_USER}</b>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد جهة اتصال إلى <b>{ASSIGNED_USER}</b>.</p>
 <p>
 الاسم: {CONTACT_NAME}<br/>
 الوصف: {CONTACT_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Contact</a>.</p>
+<p>يمكنك <a href={URL}>مراجعة جهة الاتصال</a>.</p>
 <!-- END: Contact -->
 
 <!-- BEGIN: Lead_Subject -->
 <p>العملاء المحتملون - {LEAD_NAME}</p>
 <!-- END: Lead_Subject -->
 <!-- BEGIN: Lead -->
-<p><b>{ASSIGNER}</b> has assigned a Lead to <b>{ASSIGNED_USER}</b>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد عميل محتمل إلى <b>{ASSIGNED_USER}</b>.</p>
 <p>
 الاسم: {LEAD_NAME}<br/>
 مصدر العملاء المحتملين: {LEAD_SOURCE}<br/>
 الحالة: {LEAD_STATUS}<br/>
 الوصف: {LEAD_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Lead</a>.</p>
+<p>يمكنك <a href={URL}>مراجعة العميل المحتمل</a>.</p>
 <!-- END: Lead -->
 
 <!-- BEGIN: Opportunity_Subject -->
 <p>الفرصة - {OPPORTUNITY_NAME}</p>
 <!-- END: Opportunity_Subject -->
 <!-- BEGIN: Opportunity -->
-<p><b>{ASSIGNER}</b> has assigned an Opportunity to <b>{ASSIGNED_USER}</b>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد فرصة إلى <b>{ASSIGNED_USER}</b>.</p>
 <p>
 الاسم: {OPPORTUNITY_NAME}<br/>
 المبلغ: {OPPORTUNITY_AMOUNT}<br/>
@@ -199,14 +199,14 @@
 مرحلة المبيعات: {OPPORTUNITY_STAGE}<br/>
 الوصف: {OPPORTUNITY_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Opportunity</a>.</p>
+<p>يمكنك <a href={URL}>مراجعة الفرصة</a>.</p>
 <!-- END: Opportunity -->
 
 <!-- BEGIN: Bug_Subject -->
 <p>خطأ برمجي - {BUG_SUBJECT}</p>
 <!-- END: Bug_Subject -->
 <!-- BEGIN: Bug -->
-<p><b>{ASSIGNER}</b> has assigned a Bug to <b>{ASSIGNED_USER}</b>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد خطأ إلى <b>{ASSIGNED_USER}</b>.</p>
 <p>
 رقم الخطأ: {BUG_BUG_NUMBER}<br/>
 الموضوع: {BUG_SUBJECT}<br/>
@@ -218,15 +218,15 @@
 الوصف: {BUG_DESCRIPTION}<br/>
 سجل العمل: {BUG_WORK_LOG}
 </p>
-<p>You may <a href={URL}>review this Bug</a>.</p>
+<p>يمكنك <a href={URL}>مراجعة الخطأ</a>.</p>
 <!-- END: Bug -->
 
 <!-- BEGIN: Default_Subject -->
 <p>تعيين {OBJECT}</p>
 <!-- END: Default_Subject -->
 <!-- BEGIN: Default -->
-<p><b>{ASSIGNER}</b> has assigned a(n) {OBJECT} to <b>{ASSIGNED_USER}</b>.</p>
-<p>You may <a href={URL}>review this {OBJECT}</a>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد {OBJECT} إلى <b>{ASSIGNED_USER}</b>.</p>
+<p>يمكنك <a href={URL}>مراجعة {OBJECT}</a>.</p>
 <!-- END: Default -->
 
 <!-- BEGIN: Call_Subject -->
@@ -244,9 +244,9 @@
 </p>
 <!-- BEGIN: Call_Links -->
 <p>---</p>
-<p><a href={ACCEPT_URL}&accept_status=accept>Accept this call</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=tentative>Tentatively Accept this call</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=decline>Decline this call</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=accept&token={ACCEPT_TOKEN_ACCEPT}>Accept this call</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=tentative&token={ACCEPT_TOKEN_TENTATIVE}>Tentatively Accept this call</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=decline&token={ACCEPT_TOKEN_DECLINE}>Decline this call</a>.</p>
 <!-- END: Call_Links -->
 <!-- END: Call -->
 
@@ -254,7 +254,7 @@
 <p>الاتصال - {CALL_SUBJECT}</p>
 <!-- END: CallSpecial_Subject -->
 <!-- BEGIN: CallSpecial -->
-<p><b>{ASSIGNER}</b> has assigned a Call to <b>{ASSIGNED_USER}</b>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد مكالمة إلى <b>{ASSIGNED_USER}</b>.</p>
 <p>
 الموضوع: {CALL_SUBJECT}<br/>
 الحالة: {CALL_STATUS}<br/>
@@ -262,7 +262,7 @@
 المدة: {CALL_HOURS} ساعة، {CALL_MINUTES} دقيقة<br/>
 الوصف: {CALL_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Call</a>.</p>
+<p>يمكنك <a href={URL}>مراجعة المكالمة</a>.</p>
 <!-- END: CallSpecial -->
 
 <!-- BEGIN: CallReminder_Subject -->
@@ -280,7 +280,7 @@
 <p>الحملة التسويقية - {CAMPAIGN_NAME}</p>
 <!-- END: Campaign_Subject -->
 <!-- BEGIN: Campaign -->
-<p><b>{ASSIGNER}</b> has assigned a Campaign to <b>{ASSIGNED_USER}</b>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد حملة إلى <b>{ASSIGNED_USER}</b>.</p>
 <p>
 الموضوع: {CAMPAIGN_NAME}<br/>
 المبلغ: {CAMPAIGN_AMOUNT}<br/>
@@ -288,19 +288,19 @@
 الحالة: {CAMPAIGN_STATUS}<br/>
 الوصف: {CAMPAIGN_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Campaign</a>.</p>
+<p>يمكنك <a href={URL}>مراجعة الحملة</a>.</p>
 <!-- END: Campaign -->
 
 <!-- BEGIN: Quota_Subject -->
 <p>الحصص - الحصة الخاصة بك والمُتعلقة بـ{QUOTA_TIMEPERIOD}</p>
 <!-- END: Quota_Subject -->
 <!-- BEGIN: Quota -->
-<p><b>{ASSIGNER}</b> has assigned a Quota to <b>{ASSIGNED_USER}</b>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد حصة إلى <b>{ASSIGNED_USER}</b>.</p>
 <p>
     المبلغ: {QUOTA_AMOUNT}<br/>
     الفترة الزمنية: {QUOTA_TIMEPERIOD}
 </p>
-<p>You may <a href={QUOTA_URL}>review this Quota assignment</a>.</p>
+<p>يمكنك <a href={QUOTA_URL}>مراجعة تكليف الحصة</a>.</p>
 <!-- END: Quota -->
 
 <!-- BEGIN: KBDocument_Subject -->
@@ -316,15 +316,15 @@
 الحالة: {KBDOCUMENT_STATUS}<br/>
 الوصف: {KBDOCUMENT_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Document</a>.</p>
+<p>يمكنك <a href={URL}>مراجعة المستند</a>.</p>
 <!-- END: KBDocument -->
 
 <!-- BEGIN: Contract_Subject -->
 <p>العقد - {CONTRACT_NAME}</p>
 <!-- END: Contract_Subject -->
 <!-- BEGIN: Contract-->
-<p><b>{ASSIGNER}</b> has assigned a Contract to <b>{ASSIGNED_USER}</b>.</p>
-<p>You may <a href={URL}>review this Contract</a>.</p>
+<p>قام <b>{ASSIGNER}</b> بإسناد عقد إلى <b>{ASSIGNED_USER}</b>.</p>
+<p>يمكنك <a href={URL}>مراجعة العقد</a>.</p>
 <!-- END:Contract-->
 
 <!-- BEGIN: ContractSpecial_Subject -->
@@ -332,5 +332,5 @@
 <!-- END: ContractSpecial_Subject -->
 <!-- BEGIN: ContractSpecial -->
 <p>عقدك: {CONTRACT_NAME} ستنتهي فترته بتاريخ {CONTRACT_END_DATE}.</p>
-<p>You may <a href={URL}>review this Contract</a>.</p>
+<p>يمكنك <a href={URL}>مراجعة العقد</a>.</p>
 <!-- END:ContractSpecial-->

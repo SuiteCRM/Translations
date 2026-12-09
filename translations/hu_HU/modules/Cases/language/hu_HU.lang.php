@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Mellékletek:',
 
     'LBL_AOP_CASE_EVENTS' => 'Eset események',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Esemény mellékletek:',
     'LBL_ADD_CASE_FILE' => 'File becsatolása',
     'LBL_REMOVE_CASE_FILE' => 'File eltávolítása',
     'LBL_SELECT_CASE_DOCUMENT' => 'Dokumentum kiválasztása',

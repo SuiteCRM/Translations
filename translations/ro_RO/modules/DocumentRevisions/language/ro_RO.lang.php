@@ -67,7 +67,7 @@ $mod_strings = array(
     //document revisions.
     'LBL_REV_LIST_REVISION' => 'Revizie',
     'LBL_REV_LIST_ENTERED' => 'Creat la',
-    'LBL_REV_LIST_CREATED' => 'Created by',
+    'LBL_REV_LIST_CREATED' => 'Creat de',
     'LBL_REV_LIST_LOG' => 'Jurnalul de modificări',
     'LBL_REV_LIST_FILENAME' => 'Nume fișier',
 

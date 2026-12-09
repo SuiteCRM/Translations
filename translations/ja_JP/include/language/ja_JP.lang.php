@@ -2215,7 +2215,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Powered By SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'このプログラムはフリー ソフトウェアです。再配布及び、GNU Affero 一般公衆利用許諾契約書バージョン 3 ソース コード ヘッダーの追加許可を含む、フリー ソフトウェア財団によって発行の条件の下でそれを変更することができます。',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'リセットパスワード',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => '送信確認をEメールで送信',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'アカウント/連絡先/リード/見込み客のみに送信確認をメールで送信する',

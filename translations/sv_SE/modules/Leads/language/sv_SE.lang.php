@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => 'Avdelning:',
     'LBL_DESCRIPTION' => 'Beskrivning:',
     'LBL_DO_NOT_CALL' => 'Ring inte:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Dokument',
     'LBL_DUPLICATE' => 'Liknande kundämnen',
     'LBL_EMAIL_ADDRESS' => 'E-postadress:',
     'LBL_EMAIL_OPT_OUT' => 'Avregistrera från e-post:',

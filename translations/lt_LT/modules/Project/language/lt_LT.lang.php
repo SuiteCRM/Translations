@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Resursų Sąrašas',
     'LBL_REMOVE' => 'Išmesti',
     'LBL_VIEW_DETAIL' => 'View Details',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Svarstyti Darbo dienas',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
 
     'LBL_IMPORT_PROJECTS' => 'Import Projects',
 

@@ -75,7 +75,7 @@ $mod_strings = array(
     'LBL_BUDGET' => 'Budget',
     'LBL_DATE' => 'Date Début',
     'LBL_DATE_END' => 'Date de fin',
-    'LBL_DURATION' => 'Duration',
+    'LBL_DURATION' => 'Durée',
     'LBL_INVITE_TEMPLATES' => 'Modèle Email Invitation',
     'LBL_INVITE_PDF' => 'Envoyer les invitations',
     'LBL_EDITVIEW_PANEL1' => 'Détails Événement',
@@ -92,10 +92,10 @@ $mod_strings = array(
     'LBL_MANAGE_DELEGATES_TITLE' => 'Gestion Participants:-',
     'LBL_MANAGE_ACCEPTANCES' => 'Gestion des acceptations',
     'LBL_MANAGE_ACCEPTANCES_TITLE' => 'Gestion des acceptations:-',
-    'LBL_MANAGE_ACCEPTANCES_ACCEPTED' => 'Accepted',
-    'LBL_MANAGE_ACCEPTANCES_DECLINED' => 'Declined',
+    'LBL_MANAGE_ACCEPTANCES_ACCEPTED' => 'Accepté',
+    'LBL_MANAGE_ACCEPTANCES_DECLINED' => 'Refusé',
     'LBL_MANAGE_POPUP_ERROR' => 'Aucun délégué n\'a été sélectionné.',
-    'LBL_MANAGE_DELEGATES_INVITED' => 'Invited',
+    'LBL_MANAGE_DELEGATES_INVITED' => 'Invité',
     'LBL_MANAGE_DELEGATES_NOT_INVITED' => 'Non Invité',
     'LBL_MANAGE_DELEGATES_ATTENDED' => 'Présent',
     'LBL_MANAGE_DELEGATES_NOT_ATTENDED' => 'Non Présent',
@@ -113,7 +113,7 @@ $mod_strings = array(
     'LBL_FP_EVENTS_PROSPECTS_1_FROM_PROSPECTS_TITLE' => 'Cibles',
 
     'LBL_HOURS_ABBREV' => 'h',
-    'LBL_MINSS_ABBREV' => 'm',
+    'LBL_MINSS_ABBREV' => 'min',
     'LBL_FP_EVENTS_FP_EVENT_DELEGATES_1_FROM_FP_EVENT_DELEGATES_TITLE' => 'Participants',
 
     // Attendance report
@@ -121,13 +121,13 @@ $mod_strings = array(
     'LBL_ACCOUNT_NAME' => 'Compagnie',
     'LBL_SIGNATURE' => 'Signature',
     // contacts/leads/targets subpanels
-    'LBL_LIST_INVITE_STATUS_EVENT' => 'Invited',
-    'LBL_LIST_ACCEPT_STATUS_EVENT' => 'Etat',
+    'LBL_LIST_INVITE_STATUS_EVENT' => 'Invité',
+    'LBL_LIST_ACCEPT_STATUS_EVENT' => 'Statut',
 
     'LBL_ACTIVITY_STATUS' => 'Statut Activité',
     'LBL_FP_EVENT_LOCATIONS_FP_EVENTS_1_FROM_FP_EVENTS_TITLE' => 'Événements',
     // Email links
-    'LBL_ACCEPT_LINK' => 'Accept',
-    'LBL_DECLINE_LINK' => 'Decline',
+    'LBL_ACCEPT_LINK' => 'Accepter',
+    'LBL_DECLINE_LINK' => 'Refuser',
     
 );

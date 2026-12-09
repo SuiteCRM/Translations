@@ -43,6 +43,6 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_SECURITYGROUPS' => "Grupos de Seguridad",
-    'LBL_SECURITYGROUPS_SUBPANEL_TITLE' => "Grupos de Seguridad"
+    'LBL_SECURITYGROUPS' => "Grupos de seguridad",
+    'LBL_SECURITYGROUPS_SUBPANEL_TITLE' => "Grupos de seguridad"
 );

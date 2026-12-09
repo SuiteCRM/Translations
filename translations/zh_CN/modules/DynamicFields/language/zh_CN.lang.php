@@ -43,11 +43,11 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LNK_NEW_CALL' => 'Log Call',
+    'LNK_NEW_CALL' => '记录通话',
     'LNK_NEW_MEETING' => '创建会议',
     'LNK_NEW_TASK' => '创建任务',
     'LNK_NEW_NOTE' => '创建备忘录',
-    'LNK_NEW_EMAIL' => 'Archive Email',
+    'LNK_NEW_EMAIL' => '归档邮件',
     'LNK_CALL_LIST' => '查看电话',
     'LNK_MEETING_LIST' => '会议',
     'LNK_TASK_LIST' => '任务',
@@ -81,7 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => '多选列表',
     'COLUMN_TITLE_PRECISION' => '精度',
     'LBL_MODULE' => '模块',
-    'COLUMN_TITLE_MASS_UPDATE' => 'Mass Update',
+    'COLUMN_TITLE_MASS_UPDATE' => '批量更新',
     'COLUMN_TITLE_IMPORTABLE' => '可导入',
     'COLUMN_TITLE_DUPLICATE_MERGE' => '合并重复',
     'LBL_LABEL' => '标签',
@@ -97,7 +97,7 @@ $mod_strings = array(
     'LBL_LINK_TARGET' => '链接打开方式',
     'LBL_IMAGE_WIDTH' => '宽',
     'LBL_IMAGE_HEIGHT' => '高',
-    'LBL_IMAGE_BORDER' => 'Border',
+    'LBL_IMAGE_BORDER' => '边框',
     'LBL_HELP' => '帮助' /*for 508 compliance fix*/,
     'COLUMN_TITLE_INLINE_EDIT_TEXT' => '行内编辑',
     'COLUMN_TITLE_PARENT_ENUM' => '父下拉列表',

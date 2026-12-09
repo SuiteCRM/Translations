@@ -75,10 +75,10 @@ $mod_strings = array(
     'LBL_MODULE_TITLE' => 'Fälle: Startseite',
     'LBL_NEW_FORM_TITLE' => 'Neue Anfrage',
     'LBL_NUMBER' => 'Nummer:',
-    'LBL_PRIORITY' => 'Priority:',
+    'LBL_PRIORITY' => 'Priorität:',
     'LBL_PROJECTS_SUBPANEL_TITLE' => 'Projekte',
     'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Dokumente',
-    'LBL_RESOLUTION' => 'Resolution:',
+    'LBL_RESOLUTION' => 'Lösung:',
     'LBL_SEARCH_FORM_TITLE' => 'Fälle suchen',
     'LBL_STATUS' => 'Status:',
     'LBL_SUBJECT' => 'Betreff:',
@@ -90,7 +90,7 @@ $mod_strings = array(
     'LBL_LIST_LAST_MODIFIED' => 'Änderungsdatum',
     'LBL_LIST_MY_CASES' => 'Meine offenen Fälle',
     'LBL_LIST_NUMBER' => 'Nr.',
-    'LBL_LIST_PRIORITY' => 'Priority',
+    'LBL_LIST_PRIORITY' => 'Priorität',
     'LBL_LIST_STATUS' => 'Status',
     'LBL_LIST_SUBJECT' => 'Betreff',
 
@@ -102,14 +102,14 @@ $mod_strings = array(
     'LBL_WORK_LOG' => 'Arbeitsprotokoll',
     'LNK_IMPORT_CASES' => 'Fälle importieren',
 
-    'LBL_CREATED_USER' => 'Created User',
-    'LBL_MODIFIED_USER' => 'Modified User',
+    'LBL_CREATED_USER' => 'Erstellt von',
+    'LBL_MODIFIED_USER' => 'Geändert von',
     'LBL_PROJECT_SUBPANEL_TITLE' => 'Projekte',
     'LBL_CASE_INFORMATION' => 'Überblick', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
 
     // SNIP
     'LBL_UPDATE_TEXT' => 'Aktualisieren von Text', //Field for Case updates with text only
-    'LBL_INTERNAL' => 'Internal Update',
+    'LBL_INTERNAL' => 'Interne Aktualisierung',
     'LBL_AOP_CASE_UPDATES' => 'Fall Updates',
     'LBL_AOP_CASE_UPDATES_THREADED' => 'Konversationen zu Fall Aktualisierungen',
     'LBL_CASE_UPDATES_COLLAPSE_ALL' => 'Alle zuklappen',
@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Anlagen:',
 
     'LBL_AOP_CASE_EVENTS' => 'Fall Ereignisse',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Fall-Anhänge',
     'LBL_ADD_CASE_FILE' => 'Datei hinzufügen',
     'LBL_REMOVE_CASE_FILE' => 'Entferne Datei',
     'LBL_SELECT_CASE_DOCUMENT' => 'Dokument auswählen',

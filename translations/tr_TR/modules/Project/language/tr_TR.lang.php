@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Kaynak listesi',
     'LBL_REMOVE' => 'Kaldır',
     'LBL_VIEW_DETAIL' => 'Ayrıntıları görüntüle',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Çalışma günleri hesaba katılsın',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Çalışma saatleri kullanılsın',
 
     'LBL_IMPORT_PROJECTS' => 'Projeleri içe aktar',
 

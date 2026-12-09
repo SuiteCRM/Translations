@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Atașamente:',
 
     'LBL_AOP_CASE_EVENTS' => 'Evenimente caz',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Atașamente Caz:',
     'LBL_ADD_CASE_FILE' => 'Adaugă fișier',
     'LBL_REMOVE_CASE_FILE' => 'Înlăturați fișier',
     'LBL_SELECT_CASE_DOCUMENT' => 'Selectați Document',

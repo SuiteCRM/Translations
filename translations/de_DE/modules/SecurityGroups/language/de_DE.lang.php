@@ -43,19 +43,19 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_ALL_MODULES' => 'All',//rost fix
+    'LBL_ALL_MODULES' => 'Alle',//rost fix
     'LBL_ASSIGNED_TO_ID' => 'Zugewiesene Benutzer-ID',
-    'LBL_ASSIGNED_TO_NAME' => 'Assigned to',
+    'LBL_ASSIGNED_TO_NAME' => 'Zugewiesen an',
     'LBL_ID' => 'ID',
     'LBL_DATE_ENTERED' => 'Erstellt am',
     'LBL_DATE_MODIFIED' => 'Geändert am',
     'LBL_MODIFIED' => 'Geändert von',
-    'LBL_MODIFIED_NAME' => 'Modified By Name',
+    'LBL_MODIFIED_NAME' => 'Geändert von (Name)',
     'LBL_CREATED' => 'Erstellt von',
     'LBL_DESCRIPTION' => 'Beschreibung',
-    'LBL_DELETED' => 'Deleted',
+    'LBL_DELETED' => 'Gelöscht',
     'LBL_NONINHERITABLE' => 'Nicht vererbbar',
-    'LBL_LIST_NONINHERITABLE' => 'Not Inheritable',
+    'LBL_LIST_NONINHERITABLE' => 'Nicht vererbbar',
     'LBL_NAME' => 'Name',
     'LBL_CREATED_USER' => 'Erstellt vom Benutzer',
     'LBL_MODIFIED_USER' => 'Geändert von Benutzer',
@@ -63,7 +63,7 @@ $mod_strings = array(
     'LBL_MODULE_NAME' => 'Verwaltung der Security Suite',
     'LBL_MODULE_TITLE' => 'Verwaltung der Security Suite',
     'LNK_NEW_RECORD' => 'Neue Berechtigungsgruppe',
-    'LNK_LIST' => 'List View',
+    'LNK_LIST' => 'Listenansicht',
     'LBL_SEARCH_FORM_TITLE' => 'Suche Security-Suite-Management',
     'LBL_HISTORY_SUBPANEL_TITLE' => 'Verlauf',
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Aktivitäten',
@@ -101,18 +101,18 @@ $mod_strings = array(
     'LBL_MODULE' => 'Modul:',
 
     'LBL_MASS_ASSIGN' => 'Sicherheitsgruppen: Massenänderung',
-    'LBL_ASSIGN' => 'Assign',
+    'LBL_ASSIGN' => 'Zuweisen',
     'LBL_REMOVE' => 'Entfernen',
     'LBL_ASSIGN_CONFIRM' => 'Sind Sie sicher, dass diese Gruppe hinzufügen wollen zu den ',
     'LBL_REMOVE_CONFIRM' => 'Sind Sie sicher, dass diese Gruppe entfernen wollen von den ',
     'LBL_CONFIRM_END' => ' ausgewählte(n) Datensätze/Datensatz?',
 
     'LBL_SECURITYGROUP_USER_FORM_TITLE' => 'Berechtigungsgruppe/Benutzer',
-    'LBL_USER_NAME' => 'User Name',
+    'LBL_USER_NAME' => 'Benutzername',
     'LBL_SECURITYGROUP_NAME' => 'Name Berechtigungsgruppe',
     'LBL_HOMEPAGE_TITLE' => 'Gruppennachrichten',
     'LBL_TITLE' => 'Titel',
-    'LBL_ROWS' => 'Rows',
+    'LBL_ROWS' => 'Zeilen',
     'LBL_POST' => 'Senden',
     'LBL_SELECT_GROUP_ERROR' => 'Bitte wählen Sie eine Gruppe aus und versuchen Sie es erneut.',
 

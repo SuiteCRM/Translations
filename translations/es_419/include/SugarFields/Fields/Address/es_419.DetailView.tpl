@@ -1,41 +1,41 @@
-
+{*
 /**
  *
- * SugarCRM Community Edition is a customer relationship management program developed by
- * SugarCRM, Inc. Copyright (C) 2004-2013 SugarCRM Inc.
+ SugarCRM Community Edition es un programa de administración de las relaciones con los clientes, desarrollado por
+ SugarCRM, Inc. Copyright (C) 2004-2013 SugarCRM Inc.
  *
  * SuiteCRM is an extension to SugarCRM Community Edition developed by SalesAgility Ltd.
  * Copyright (C) 2011 - 2019 SalesAgility Ltd.
  *
- * This program is free software; you can redistribute it and/or modify it under
- * the terms of the GNU Affero General Public License version 3 as published by the
- * Free Software Foundation with the addition of the following permission added
- * to Section 15 as permitted in Section 7(a): FOR ANY PART OF THE COVERED WORK
- * IN WHICH THE COPYRIGHT IS OWNED BY SUGARCRM, SUGARCRM DISCLAIMS THE WARRANTY
- * OF NON INFRINGEMENT OF THIRD PARTY RIGHTS.
+ * Este programa es software libre, puedes redistribuirlo y/o modificarlo bajo
+ * los términos de la GNU Affero General Public License, versión 3 publicada por la
+ * Free Software Foundation con la inclusión del siguiente permiso adicional
+ * a la Sección 15 según lo permitido en la Sección 7(a): PARA CUALQUIER PARTE DE LA OBRA DERIVADA
+ * EN LA QUE LOS DERECHOS DE AUTOR SEAN PROPIEDAD DE SUGARCRM, SUGARCRM EXCLUYE TODA GARANTÍA
+ * DE NO INFRACCIÓN DE DERECHOS DE TERCEROS.
  *
- * This program is distributed in the hope that it will be useful, but WITHOUT
- * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
- * FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more
- * details.
+ * Este programa se distribuye con la esperanza de que sea útil, pero SIN
+ * NINGUNA GARANTÍA; ni siquiera la garantía implícita de COMERCIABILIDAD o IDONEIDAD
+ * PARA UN PROPÓSITO PARTICULAR. Consulte la Licencia Pública General GNU Affero para más
+ * detalles.
  *
- * You should have received a copy of the GNU Affero General Public License along with
- * this program; if not, see http://www.gnu.org/licenses or write to the Free
+ * Deberías haber recibido una copia de la Licencia Pública General GNU Affero junto con
+ * este programa; si no es así, consulte http://www.gnu.org/licenses o escriba a la Free
  * Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA
- * 02110-1301 USA.
+ * 02110-1301 EE. UU.
  *
- * You can contact SugarCRM, Inc. headquarters at 10050 North Wolfe Road,
- * SW2-130, Cupertino, CA 95014, USA. or at email address contact@sugarcrm.com.
+ * Puedes ponerte en contacto con la sede central de SugarCRM, Inc. en 10050 North Wolfe Road,
+ * SW2-130, Cupertino, CA 95014, EE. UU. o en la dirección de correo electrónico contact@sugarcrm.com.
  *
- * The interactive user interfaces in modified source and object code versions
- * of this program must display Appropriate Legal Notices, as required under
- * Section 5 of the GNU Affero General Public License version 3.
+ * Las interfaces interactivas de usuario en versiones modificadas del código fuente y del código objeto
+ * de este programa deben mostrar los Avisos Legales Adecuados, tal como se requiere en la
+ * Sección 5 de la Licencia Pública General GNU Affero versión 3.
  *
- * In accordance with Section 7(b) of the GNU Affero General Public License version 3,
- * these Appropriate Legal Notices must retain the display of the "Powered by
- * SugarCRM" logo and "Supercharged by SuiteCRM" logo. If the display of the logos is not
- * reasonably feasible for technical reasons, the Appropriate Legal Notices must
- * display the words "Powered by SugarCRM" and "Supercharged by SuiteCRM".
+ * De acuerdo con la Sección 7(b) de la Licencia Pública General GNU Affero versión 3,
+ * estos Avisos Legales Adecuados deben mantener visible el logotipo de "Powered by
+ * SugarCRM" y el logotipo de "Supercharged by SuiteCRM". Si mostrar los logotipos no es
+ técnicamente viable por razones justificadas, los Avisos Legales Adecuados deberán
+ * • mostrar las leyendas "Powered by SugarCRM" y "Supercharged by SuiteCRM".
  */
 *}
 <table border='0' cellpadding='0' cellspacing='0' width='100%'>
@@ -65,9 +65,9 @@
         {{/if}}
         <td class='dataField' width='1%'>
             {{*
-            This is custom code that you may set to show on the second column of the address
-            table.  An example would be the "Copy" button present from the Accounts detailview.
-            See modules/Accounts/views/view.detail.php to see the value being set
+            Este es un código personalizado que puedes configurar para mostrar en la segunda columna de la dirección
+            de la tabla.  Un ejemplo es el botón «Copiar» que aparece en la vista de detalle de Cuentas.
+            Consulta modules/Accounts/views/view.detail.php para ver cómo se establece el valor
             *}}
             {$custom_code_{{$displayParams.key}}}
         </td>

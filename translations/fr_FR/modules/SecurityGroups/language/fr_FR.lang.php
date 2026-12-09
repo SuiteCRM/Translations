@@ -55,7 +55,7 @@ $mod_strings = array(
     'LBL_DESCRIPTION' => 'Description',
     'LBL_DELETED' => 'Supprimé',
     'LBL_NONINHERITABLE' => 'Non héritable',
-    'LBL_LIST_NONINHERITABLE' => 'Not Inheritable',
+    'LBL_LIST_NONINHERITABLE' => 'Non héritable',
     'LBL_NAME' => 'Nom',
     'LBL_CREATED_USER' => 'Créé par l\'utilisateur',
     'LBL_MODIFIED_USER' => 'Modifié par l\'utilisateur',
@@ -63,7 +63,7 @@ $mod_strings = array(
     'LBL_MODULE_NAME' => 'Gestion de la sécurité',
     'LBL_MODULE_TITLE' => 'Gestion de la sécurité',
     'LNK_NEW_RECORD' => 'Créer un groupe de sécurité',
-    'LNK_LIST' => 'List View',
+    'LNK_LIST' => 'Vue liste',
     'LBL_SEARCH_FORM_TITLE' => 'Recherche dans la gestion de la sécurité',
     'LBL_HISTORY_SUBPANEL_TITLE' => 'Historique',
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Activités',
@@ -122,7 +122,7 @@ $mod_strings = array(
 
     'LBL_INBOUND_EMAIL' => 'Compte d\'E-mail entrant',
     'LBL_INBOUND_EMAIL_DESC' => 'Uniquement permettre l\'accès au compte E-mail si l\'utilisateur est membre du groupe assigné à ce compte E-mail.',
-    'LBL_PRIMARY_GROUP' => 'Primary Group',
+    'LBL_PRIMARY_GROUP' => 'Groupe principal',
     'LBL_CHECKMARK' => 'Coche',
 
 );

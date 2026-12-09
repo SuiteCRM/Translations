@@ -70,8 +70,8 @@ $mod_strings = array(
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Activités à réaliser',
     'LBL_NEW_FORM_TITLE' => 'Nouvel Événement d\'index',
     'LBL_ERROR' => 'Erreur:',
-    'LBL_SUCCESS' => 'Success',
-    'LBL_RECORD_MODULE' => 'Success',
+    'LBL_SUCCESS' => 'Succès',
+    'LBL_RECORD_MODULE' => 'Succès',
 
     'LBL_RECORD_ID' => 'ID Enregistrement',
 );

@@ -43,7 +43,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'ERR_DELETE_RECORD' => 'You must specify a record number to delete the account.',
+    'ERR_DELETE_RECORD' => 'Vous devez indiquer un numéro d\'enregistrement pour supprimer le compte.',
     'LBL_TOOL_TIP_BOX_TITLE' => 'Suggestions bases de connaissances',
     'LBL_TOOL_TIP_TITLE' => 'Titre :',
     'LBL_TOOL_TIP_BODY' => 'Corps :',
@@ -51,7 +51,7 @@ $mod_strings = array(
     'LBL_TOOL_TIP_USE' => 'Utilisé comme :',
     'LBL_SUGGESTION_BOX' => 'Suggestions',
     'LBL_NO_SUGGESTIONS' => 'Aucune suggestion',
-    'LBL_RESOLUTION_BUTTON' => 'Resolution',
+    'LBL_RESOLUTION_BUTTON' => 'Résolution',
     'LBL_SUGGESTION_BOX_STATUS' => 'Etat',
     'LBL_SUGGESTION_BOX_TITLE' => 'Titre',
     'LBL_SUGGESTION_BOX_REL' => 'Pertinence',
@@ -74,23 +74,23 @@ $mod_strings = array(
     'LBL_MODULE_NAME' => 'Tickets',
     'LBL_MODULE_TITLE' => 'Cas : Accueil',
     'LBL_NEW_FORM_TITLE' => 'Nouveau cas',
-    'LBL_NUMBER' => 'Number:',
-    'LBL_PRIORITY' => 'Priority:',
+    'LBL_NUMBER' => 'Numéro :',
+    'LBL_PRIORITY' => 'Priorité :',
     'LBL_PROJECTS_SUBPANEL_TITLE' => 'Projets',
     'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Documents',
     'LBL_RESOLUTION' => 'Résolution :',
     'LBL_SEARCH_FORM_TITLE' => 'Rechercher un cas',
-    'LBL_STATUS' => 'Status:',
-    'LBL_SUBJECT' => 'Subject:',
+    'LBL_STATUS' => 'Statut :',
+    'LBL_SUBJECT' => 'Objet :',
     'LBL_LIST_ASSIGNED_TO_NAME' => 'Utilisateur attribué',
-    'LBL_LIST_ACCOUNT_NAME' => 'Account Name',
+    'LBL_LIST_ACCOUNT_NAME' => 'Nom du compte',
     'LBL_LIST_ASSIGNED' => 'Assigné à',
     'LBL_LIST_CLOSE' => 'Fermer',
     'LBL_LIST_FORM_TITLE' => 'Liste des cas',
-    'LBL_LIST_LAST_MODIFIED' => 'Last Modified',
+    'LBL_LIST_LAST_MODIFIED' => 'Dernière modification',
     'LBL_LIST_MY_CASES' => 'Mes cas ouverts',
-    'LBL_LIST_NUMBER' => 'Num.',
-    'LBL_LIST_PRIORITY' => 'Priority',
+    'LBL_LIST_NUMBER' => 'N°',
+    'LBL_LIST_PRIORITY' => 'Priorité',
     'LBL_LIST_STATUS' => 'Etat',
     'LBL_LIST_SUBJECT' => 'Sujet',
 
@@ -102,14 +102,14 @@ $mod_strings = array(
     'LBL_WORK_LOG' => 'Log de travail',
     'LNK_IMPORT_CASES' => 'Importer des Cas',
 
-    'LBL_CREATED_USER' => 'Created User',
-    'LBL_MODIFIED_USER' => 'Modified User',
+    'LBL_CREATED_USER' => 'Utilisateur créateur',
+    'LBL_MODIFIED_USER' => 'Utilisateur modificateur',
     'LBL_PROJECT_SUBPANEL_TITLE' => 'Projets',
     'LBL_CASE_INFORMATION' => 'Aperçu', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
 
     // SNIP
     'LBL_UPDATE_TEXT' => 'Mettre le texte à jour', //Field for Case updates with text only
-    'LBL_INTERNAL' => 'Internal Update',
+    'LBL_INTERNAL' => 'Mise à jour interne',
     'LBL_AOP_CASE_UPDATES' => 'Mises à jour du cas',
     'LBL_AOP_CASE_UPDATES_THREADED' => 'Fil de mises à jour du cas',
     'LBL_CASE_UPDATES_COLLAPSE_ALL' => 'Tout refermer',
@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Pièces jointes :',
 
     'LBL_AOP_CASE_EVENTS' => 'Événements du Cas',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Pièces jointes au cas',
     'LBL_ADD_CASE_FILE' => 'Ajouter un fichier',
     'LBL_REMOVE_CASE_FILE' => 'Supprimer un fichier',
     'LBL_SELECT_CASE_DOCUMENT' => 'Choisir un document',
@@ -125,7 +124,7 @@ $mod_strings = array(
     'LBL_SELECT_INTERNAL_CASE_DOCUMENT' => 'Document interne',
     'LBL_SELECT_EXTERNAL_CASE_DOCUMENT' => 'Fichier externe',
     'LBL_CONTACT_CREATED_BY_NAME' => 'Créé par le contact',
-    'LBL_CONTACT_CREATED_BY' => 'Created by',
+    'LBL_CONTACT_CREATED_BY' => 'Créé par',
     'LBL_CASE_UPDATE_FORM' => 'Actualiser le formulaire attaché', //Form for attachments on case updates
     'LBL_UNKNOWN_CONTACT' => 'Contact inconnu',
 );

@@ -183,12 +183,12 @@ $mod_strings = array(
     'LBL_REMOVE_ALL_RECURRENCES' => 'Ștergeți Toate Recurențele',
     'LBL_CONFIRM_REMOVE' => 'Sunteţi sigur(ă) ca vreţi să înlăturați această înregistrare?',
     
-    'LBL_MAINTAINER_SUITECRM' => 'SuiteCRM is written and maintained by SuiteCRM Ltd',
+    'LBL_MAINTAINER_SUITECRM' => 'SuiteCRM este scris și întreținut de SuiteCRM Ltd',
     'LBL_CONTRIBUTOR_SUITECRM' => 'SuiteCRM - open source CRM pentru lume',
     'LBL_CONTRIBUTOR_SECURITY_SUITE' => 'SecuritySuite de Jason Eggers',
     'LBL_CONTRIBUTOR_JJW_GMAPS' => 'JJWDesign Google Maps de Jeffrey J. Walters',
-    'LBL_CONTRIBUTOR_CONSCIOUS' => 'SuiteCRM Logo Design contributed by Conscious Solutions',
-    'LBL_CONTRIBUTOR_RESPONSETAP' => 'Contribution to SuiteCRM by ResponseTap',
+    'LBL_CONTRIBUTOR_CONSCIOUS' => 'Designul siglei SuiteCRM a fost contribuția Conscious Solutions',
+    'LBL_CONTRIBUTOR_RESPONSETAP' => 'Contribuție la SuiteCRM din partea ResponseTap',
     'LBL_CONTRIBUTOR_GMBH' => 'Câmpuri calculate pentru Fluxurile de Lucru sunt contribuția lui Diligent Technology & Business Consult GmbH',
 
     'LBL_LANGUAGE_ABOUT' => 'Despre Traducerile SuiteCRM',

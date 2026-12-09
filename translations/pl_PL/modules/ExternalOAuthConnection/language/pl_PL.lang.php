@@ -90,8 +90,8 @@ $mod_strings = [
     'LBL_EXTERNAL_OAUTH_PROVIDER_NAME' => 'Dostawca',
     'LBL_EXTERNAL_OAUTH_PROVIDER_ID' => 'Id Usługodawcy',
 
-    'LNK_LIST_CREATE_NEW_PERSONAL' => 'New Personal OAuth Connection',
-    'LNK_LIST_CREATE_NEW_GROUP' => 'New Group OAuth Connection',
+    'LNK_LIST_CREATE_NEW_PERSONAL' => 'Nowe osobiste połączenie OAuth',
+    'LNK_LIST_CREATE_NEW_GROUP' => 'Nowe grupowe połączenie OAuth',
     'LNK_LIST_INBOUND_EMAILS' => 'Konto e-mail poczty przychodzącej',
     'LNK_LIST_OUTBOUND_EMAILS' => 'Konta poczty wychodzącej',
     'LNK_LIST_EXTERNAL_OAUTH_PROVIDERS' => 'Zewnętrzni dostawcy OAuth',

@@ -42,48 +42,48 @@
 <p>SuiteCRM Cotización - {QUOTE_SUBJECT}</p>
 <!-- END: Quote_Subject -->
 <!-- BEGIN: Quote -->
-<p><b>{ASSIGNER}</b> has assigned a Quote to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> ha asignado un presupuesto a <b>{ASSIGNED_USER}</b>.</p>
 <p>
 Asunto: {QUOTE_SUBJECT}<br/>
 Estado: {QUOTE_STATUS}<br/>
 Fecha Esperada de Cierre: {QUOTE_CLOSEDATE}<br/>
 Descripción: {QUOTE_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Quote</a>.</p>
+<p>Puede <a href={URL}>revisar este presupuesto</a>.</p>
 <!-- END: Quote -->
 
 <!-- BEGIN: Account_Subject -->
 <p>Cuenta SuiteCRM - {ACCOUNT_NAME}</p>
 <!-- END: Account_Subject -->
 <!-- BEGIN: Account -->
-<p><b>{ASSIGNER}</b> has assigned an Account to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> ha asignado una cuenta a <b>{ASSIGNED_USER}</b>.</p>
 <p>
 Nombre: {ACCOUNT_NAME}<br/>
 Tipo: {ACCOUNT_TYPE}<br/>
 Descripción: {ACCOUNT_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Account</a>.</p>
+<p>Puede <a href={URL}>revisar esta cuenta</a>.</p>
 <!-- END: Account -->
 
 <!-- BEGIN: Case_Subject -->
 <p>SuiteCRM Caso - {CASE_SUBJECT}</p>
 <!-- END: Case_Subject -->
 <!-- BEGIN: Case -->
-<p><b>{ASSIGNER}</b> has assigned a Case to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> ha asignado un caso a <b>{ASSIGNED_USER}</b>.</p>
 <p>
 Asunto: {CASE_SUBJECT}<br/>
 Prioridad: {CASE_PRIORITY}<br/>
 Estado: {CASE_STATUS}<br/>
-Descripción:
+Descripción: {CASE_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Case</a>.</p>
+<p>Puede <a href={URL}>revisar este caso</a>.</p>
 <!-- END: Case -->
 
 <!-- BEGIN: Task_Subject -->
 <p>SuiteCRM Tarea - {TASK_SUBJECT}</p>
 <!-- END: Task_Subject -->
 <!-- BEGIN: Task -->
-<p><b>{ASSIGNER}</b> has assigned a Task to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> ha asignado una tarea a <b>{ASSIGNED_USER}</b>.</p>
 <p>
 Asunto: {TASK_SUBJECT}<br/>
 Prioridad: {TASK_PRIORITY}<br/>
@@ -91,7 +91,7 @@ Fecha Vencimiento: {TASK_DUEDATE}<br/>
 Estado: {TASK_STATUS}<br/>
 Descripción: {TASK_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Task</a>.</p>
+<p>Puede <a href={URL}>revisar esta tarea</a>.</p>
 <!-- END: Task -->
 
 <!-- BEGIN: Meeting_Subject -->
@@ -115,9 +115,9 @@ URL de la Reunión: {MEETING_URL}
 </p>
 <!-- BEGIN: Meeting_Links -->
 <p>---</p>
-<p><a href={ACCEPT_URL}&accept_status=accept>Accept this meeting</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=tentative>Tentatively Accept this meeting</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=decline>Decline this meeting</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=accept&token={ACCEPT_TOKEN_ACCEPT}>Aceptar esta reunión</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=tentative&token={ACCEPT_TOKEN_TENTATIVE}>Aceptar provisionalmente esta reunión</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=decline&token={ACCEPT_TOKEN_DECLINE}>Rechazar esta reunión</a>.</p>
 <!-- END: Meeting_Links -->
 <!-- END: Meeting -->
 
@@ -125,15 +125,16 @@ URL de la Reunión: {MEETING_URL}
 <p>SuiteCRM Reunión - {MEETING_SUBJECT}</p>
 <!-- END: MeetingSpecial_Subject -->
 <!-- BEGIN: MeetingSpecial -->
-<p><b>{ASSIGNER}</b> has assigned a Meeting to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> ha asignado una reunión a <b>{ASSIGNED_USER}</b>.</p>
 <p>
-{MEETING_LOCATION}<br/>
+Asunto: {MEETING_SUBJECT}<br/>
+Ubicación: {MEETING_LOCATION}<br/>
 Estado: {MEETING_STATUS}<br/>
-Fecha Inicio: {MEETING_STARTDATE}<br/>
-Fecha Finalización: {MEETING_ENDDATE}<br/>
+Fecha de inicio: {MEETING_STARTDATE}<br/>
+Fecha de finalización: {MEETING_ENDDATE}<br/>
 Descripción: {MEETING_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Meeting</a>.</p>
+<p>Puede <a href={URL}>revisar esta reunión</a>.</p>
 <!-- END: MeetingSpecial -->
 
 <!-- BEGIN: MeetingReminder_Subject -->
@@ -152,45 +153,45 @@ Creado Por: {MEETING_CREATED_BY}
 <p>SuiteCRM Correo Electrónico - {EMAIL_SUBJECT}</p>
 <!-- END: Email_Subject -->
 <!-- BEGIN: Email -->
-<p><b>{ASSIGNER}</b> has assigned an Email to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> ha asignado un correo electrónico a <b>{ASSIGNED_USER}</b>.</p>
 <p>
 Asunto: {EMAIL_SUBJECT}<br/>
 Fecha Envío: {EMAIL_DATESENT}
 </p>
-<p>You may <a href={URL}>review this Email</a>.</p>
+<p>Puede <a href={URL}>revisar este correo electrónico</a>.</p>
 <!-- END: Email -->
 
 <!-- BEGIN: Contact_Subject -->
 <p>SuiteCRM Contacto - {CONTACT_NAME}</p>
 <!-- END: Contact_Subject -->
 <!-- BEGIN: Contact -->
-<p><b>{ASSIGNER}</b> has assigned a Contact to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> ha asignado un contacto a <b>{ASSIGNED_USER}</b>.</p>
 <p>
 Nombre: {CONTACT_NAME}<br/>
 Descripción: {CONTACT_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Contact</a>.</p>
+<p>Puede <a href={URL}>revisar este contacto</a>.</p>
 <!-- END: Contact -->
 
 <!-- BEGIN: Lead_Subject -->
 <p>Cliente potencial de SuiteCRM - {LEAD_NAME}</p>
 <!-- END: Lead_Subject -->
 <!-- BEGIN: Lead -->
-<p><b>{ASSIGNER}</b> has assigned a Lead to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> ha asignado un cliente potencial a <b>{ASSIGNED_USER}</b>.</p>
 <p>
 Nombre: {LEAD_NAME}<br/>
 Origen Cliente Potencial: {LEAD_SOURCE}<br/>
 Estado: {LEAD_STATUS}<br/>
 Descripción: {LEAD_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Lead</a>.</p>
+<p>Puede <a href={URL}>revisar este cliente potencial</a>.</p>
 <!-- END: Lead -->
 
 <!-- BEGIN: Opportunity_Subject -->
 <p>Oportunidad SuiteCRM - {OPPORTUNITY_NAME}</p>
 <!-- END: Opportunity_Subject -->
 <!-- BEGIN: Opportunity -->
-<p><b>{ASSIGNER}</b> has assigned an Opportunity to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> ha asignado una oportunidad a <b>{ASSIGNED_USER}</b>.</p>
 <p>
 Nombre: {OPPORTUNITY_NAME}<br/>
 Monto: {OPPORTUNITY_AMOUNT}<br/>
@@ -198,14 +199,14 @@ Fecha Esperada de Cierre: {OPPORTUNITY_CLOSEDATE}<br/>
 Etapa de Ventas: {OPPORTUNITY_STAGE}<br/>
 Descripción: {OPPORTUNITY_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Opportunity</a>.</p>
+<p>Puede <a href={URL}>revisar esta oportunidad</a>.</p>
 <!-- END: Opportunity -->
 
 <!-- BEGIN: Bug_Subject -->
 <p>Error SuiteCRM - {BUG_SUBJECT}</p>
 <!-- END: Bug_Subject -->
 <!-- BEGIN: Bug -->
-<p><b>{ASSIGNER}</b> has assigned a Bug to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> ha asignado una incidencia a <b>{ASSIGNED_USER}</b>.</p>
 <p>
 {BUG_BUG_NUMBER}<br/>
 Asunto: {BUG_SUBJECT}<br/>
@@ -217,15 +218,15 @@ Liberación: {BUG_RELEASE}<br/>
 Descripción: {BUG_DESCRIPTION}<br/>
 Registro de Trabajo: {BUG_WORK_LOG}
 </p>
-<p>You may <a href={URL}>review this Bug</a>.</p>
+<p>Puede <a href={URL}>revisar esta incidencia</a>.</p>
 <!-- END: Bug -->
 
 <!-- BEGIN: Default_Subject -->
 <p>SuiteCRM - asignado {OBJECT}</p>
 <!-- END: Default_Subject -->
 <!-- BEGIN: Default -->
-<p><b>{ASSIGNER}</b> has assigned a(n) {OBJECT} to <b>{ASSIGNED_USER}</b>.</p>
-<p>You may <a href={URL}>review this {OBJECT}</a>.</p>
+<p><b>{ASSIGNER}</b> ha asignado un(a) {OBJECT} a <b>{ASSIGNED_USER}</b>.</p>
+<p>Puede <a href={URL}>revisar este(a) {OBJECT}</a>.</p>
 <!-- END: Default -->
 
 <!-- BEGIN: Call_Subject -->
@@ -243,9 +244,9 @@ Descripción: {CALL_DESCRIPTION}<br/>
 </p>
 <!-- BEGIN: Call_Links -->
 <p>---</p>
-<p><a href={ACCEPT_URL}&accept_status=accept>Accept this call</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=tentative>Tentatively Accept this call</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=decline>Decline this call</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=accept&token={ACCEPT_TOKEN_ACCEPT}>Aceptar esta llamada</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=tentative&token={ACCEPT_TOKEN_TENTATIVE}>Aceptar provisionalmente esta llamada</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=decline&token={ACCEPT_TOKEN_DECLINE}>Rechazar esta llamada</a>.</p>
 <!-- END: Call_Links -->
 <!-- END: Call -->
 
@@ -253,7 +254,7 @@ Descripción: {CALL_DESCRIPTION}<br/>
 <p>Llamada SuiteCRM - {CALL_SUBJECT}</p>
 <!-- END: CallSpecial_Subject -->
 <!-- BEGIN: CallSpecial -->
-<p><b>{ASSIGNER}</b> has assigned a Call to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> ha asignado una llamada a <b>{ASSIGNED_USER}</b>.</p>
 <p>
 Asunto: {CALL_SUBJECT}<br/>
 Estado: {CALL_STATUS}<br/>
@@ -261,7 +262,7 @@ Fecha Inicio: {CALL_STARTDATE}<br/>
 Duración: {CALL_HOURS}h, {CALL_MINUTES}m<br/>
 Descripción: {CALL_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Call</a>.</p>
+<p>Puede <a href={URL}>revisar esta llamada</a>.</p>
 <!-- END: CallSpecial -->
 
 <!-- BEGIN: CallReminder_Subject -->
@@ -279,7 +280,7 @@ Creado Por: {CALL_CREATED_BY}
 <p>Campaña de SuiteCRM - {CAMPAIGN_NAME}</p>
 <!-- END: Campaign_Subject -->
 <!-- BEGIN: Campaign -->
-<p><b>{ASSIGNER}</b> has assigned a Campaign to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> ha asignado una campaña a <b>{ASSIGNED_USER}</b>.</p>
 <p>
 Asunto: {CAMPAIGN_NAME}<br/>
 Cantidad: {CAMPAIGN_AMOUNT}<br/>
@@ -287,19 +288,19 @@ Fecha de Cierre: {CAMPAIGN_CLOSEDATE}<br/>
 Estado: {CAMPAIGN_STATUS}<br/>
 Descripción: {CAMPAIGN_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Campaign</a>.</p>
+<p>Puede <a href={URL}>revisar esta campaña</a>.</p>
 <!-- END: Campaign -->
 
 <!-- BEGIN: Quota_Subject -->
 <p>Cuotas SuiteCRM - su cuota de {QUOTA_TIMEPERIOD}</p>
 <!-- END: Quota_Subject -->
 <!-- BEGIN: Quota -->
-<p><b>{ASSIGNER}</b> has assigned a Quota to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> ha asignado una cuota a <b>{ASSIGNED_USER}</b>.</p>
 <p>
     Cantidad: {QUOTA_AMOUNT}<br/>
     Periodo de Tiempo: {QUOTA_TIMEPERIOD}
 </p>
-<p>You may <a href={QUOTA_URL}>review this Quota assignment</a>.</p>
+<p>Puede <a href={QUOTA_URL}>revisar esta asignación de cuota</a>.</p>
 <!-- END: Quota -->
 
 <!-- BEGIN: KBDocument_Subject -->
@@ -315,15 +316,15 @@ Creado Por: {KBDOCUMENT_CREATED_BY}<br/>
 Estado: {KBDOCUMENT_STATUS}<br/>
 Descripción: {KBDOCUMENT_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Document</a>.</p>
+<p>Puede <a href={URL}>revisar este documento</a>.</p>
 <!-- END: KBDocument -->
 
 <!-- BEGIN: Contract_Subject -->
 <p>SuiteCRM Contrato - {CONTRACT_NAME}</p>
 <!-- END: Contract_Subject -->
 <!-- BEGIN: Contract-->
-<p><b>{ASSIGNER}</b> has assigned a Contract to <b>{ASSIGNED_USER}</b>.</p>
-<p>You may <a href={URL}>review this Contract</a>.</p>
+<p><b>{ASSIGNER}</b> ha asignado un contrato a <b>{ASSIGNED_USER}</b>.</p>
+<p>Puede <a href={URL}>revisar este contrato</a>.</p>
 <!-- END:Contract-->
 
 <!-- BEGIN: ContractSpecial_Subject -->
@@ -331,5 +332,5 @@ Descripción: {KBDOCUMENT_DESCRIPTION}
 <!-- END: ContractSpecial_Subject -->
 <!-- BEGIN: ContractSpecial -->
 <p>Su Contrato: {CONTRACT_NAME} finalizará el {CONTRACT_END_DATE}.</p>
-<p>You may <a href={URL}>review this Contract</a>.</p>
+<p>Puede <a href={URL}>revisar este contrato</a>.</p>
 <!-- END:ContractSpecial-->

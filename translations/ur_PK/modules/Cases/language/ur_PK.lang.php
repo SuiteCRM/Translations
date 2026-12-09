@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'منسلکات:',
 
     'LBL_AOP_CASE_EVENTS' => 'کیس تقریبات',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'کیس منسلک:',
     'LBL_ADD_CASE_FILE' => 'فائل شامل کریں',
     'LBL_REMOVE_CASE_FILE' => 'فائل کو ہٹا دیں',
     'LBL_SELECT_CASE_DOCUMENT' => 'دستاویز منتخب کریں',

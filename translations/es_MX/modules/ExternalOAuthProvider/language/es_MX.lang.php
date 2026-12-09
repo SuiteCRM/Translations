@@ -50,7 +50,7 @@ $mod_strings = [
     'LBL_DATE_ENTERED' => 'Fecha de Creación',
     'LBL_DATE_MODIFIED' => 'Fecha de Modificación',
     'LBL_MODIFIED' => 'Modificado Por',
-    'LBL_MODIFIED_NAME' => 'Modificado por Name',
+    'LBL_MODIFIED_NAME' => 'Modificado por (nombre)',
     'LBL_CREATED' => 'Creado Por',
     'LBL_DESCRIPTION' => 'Descripción',
     'LBL_DELETED' => 'Eliminado',
@@ -68,15 +68,15 @@ $mod_strings = [
 
     'LNK_LIST' => 'Proveedores de OAuth Externo',
     'LBL_SEARCH_FORM_TITLE' => 'Buscar proveedores externos de OAuth',
-    'LBL_HISTORY_SUBPANEL_TITLE' => 'View History',
+    'LBL_HISTORY_SUBPANEL_TITLE' => 'Ver historial',
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Actividades',
     'LBL_NEW_FORM_TITLE' => 'Nuevo proveedor externo de OAuth',
 
-    'LBL_LIST_DELETE' => 'Delete',
-    'LBL_TYPE' => 'Type',
+    'LBL_LIST_DELETE' => 'Eliminar',
+    'LBL_TYPE' => 'Tipo',
     'LBL_CONNECTOR' => 'Conector',
     'LBL_REDIRECT_URI' => 'URL de Redirección',
-    'LBL_REDIRECT_URI_TYPE' => 'Redirect URI Type',
+    'LBL_REDIRECT_URI_TYPE' => 'Tipo de URI de redirección',
 
     'LBL_CLIENT_ID' => 'ID de Cliente',
     'LBL_CLIENT_SECRET' => 'Cliente Secreto',
@@ -103,8 +103,8 @@ $mod_strings = [
     'LNK_LIST_CREATE_NEW_PERSONAL' => 'Nuevo proveedor de OAuth Personal',
     'LNK_LIST_CREATE_NEW_GROUP' => 'Nuevo proveedor de OAuth de Grupo',
     'LNK_LIST_INBOUND_EMAILS' => 'Cuentas de Email Entrante',
-    'LNK_LIST_OUTBOUND_EMAILS' => 'Outbound Email Accounts',
+    'LNK_LIST_OUTBOUND_EMAILS' => 'Cuentas de correo electrónico saliente',
     'LNK_LIST_EXTERNAL_OAUTH_CONNECTION' => 'Conexiones OAuth Externos',
 
-    'LBL_OWNER' => 'Owner',
+    'LBL_OWNER' => 'Propietario',
 ];

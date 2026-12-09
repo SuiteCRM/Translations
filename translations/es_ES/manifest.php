@@ -7,7 +7,7 @@
 
 $manifest = array(
     'name' => 'Spanish (Spain)',
-    'description' => 'Translation: crowdin.com/project/suitecrmtranslations',
+    'description' => 'Traducción: crowdin.com/project/suitecrmtranslations',
     'type' => 'langpack',
     'is_uninstallable' => 'Yes',
     'author' => 'Comunidad SuiteCRM',

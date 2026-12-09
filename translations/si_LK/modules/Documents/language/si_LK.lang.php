@@ -164,6 +164,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'අවස්ථා',
     'LBL_CASES_SUBPANEL_TITLE' => ' නඩු',
     'LBL_BUGS_SUBPANEL_TITLE' => ' බග්ස්',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'ලේඛන',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'ඇද්ද',
 
     'LBL_AOS_CONTRACTS' => 'කොන්ත්රාත්',
 );

@@ -165,6 +165,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => '영업기회',
     'LBL_CASES_SUBPANEL_TITLE' => '사례',
     'LBL_BUGS_SUBPANEL_TITLE' => '버그',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => '문서',
+    'LBL_LEADS_SUBPANEL_TITLE' => '가망고객',
 
     'LBL_AOS_CONTRACTS' => '계약',
 );

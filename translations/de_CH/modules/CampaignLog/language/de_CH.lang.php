@@ -52,7 +52,7 @@ $mod_strings = array(
     'LBL_ACTIVITY_DATE' => 'Aktivitätsdatum',
     'LBL_RELATED_ID' => 'Verknüpfte ID',
     'LBL_RELATED_TYPE' => 'Verknüpfter Typ',
-    'LBL_DELETED' => 'Deleted',
+    'LBL_DELETED' => 'Gelöscht',
     'LBL_MODULE_NAME' => 'Kampagnen Log',
     'LBL_LIST_RECIPIENT_EMAIL' => 'Empfänger E-Mail ',
     'LBL_LIST_RECIPIENT_NAME' => 'Empfänger Name',
@@ -60,13 +60,13 @@ $mod_strings = array(
     'LBL_HITS' => 'Treffer',
 
     'LBL_CAMPAIGN_NAME' => 'Name:',
-    'LBL_CAMPAIGN' => 'Campaign:',
+    'LBL_CAMPAIGN' => 'Kampagne:',
     'LBL_NAME' => 'Name: ',
     'LBL_INVITEE' => 'Kontakte',
     'LBL_LIST_CAMPAIGN_NAME' => 'Kampagne',
     'LBL_LIST_STATUS' => 'Status',
     'LBL_LIST_TYPE' => 'Typ:',
-    'LBL_LIST_END_DATE' => 'End Date',
+    'LBL_LIST_END_DATE' => 'Enddatum',
     'LBL_DATE_ENTERED' => 'Erstellungsdatum',
     'LBL_DATE_MODIFIED' => 'Letzte Änderung',
     'LBL_MODIFIED' => 'Geändert von:',
@@ -96,6 +96,6 @@ $mod_strings = array(
     'LBL_CAMPAIGNS' => 'Kampagnen',
     'LBL_LIST_MARKETING_NAME' => 'Marketing ID',
 
-    'LBL_MARKETING_ID' => 'Marketing Id',
+    'LBL_MARKETING_ID' => 'Marketing-ID',
     'LBL_RELATED_NAME' => 'Zugehöriger Name',
 );

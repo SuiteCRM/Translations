@@ -60,8 +60,8 @@ $mod_strings = array(
     'LBL_EDIT_BUTTON' => 'Editar',
     'LBL_REMOVE' => 'Remover',
     'LBL_LIST_FORM_TITLE' => 'Lista de contas de saída de correio',
-    'LBL_MODULE_NAME' => 'Outbound Email Accounts',
-    'LBL_MODULE_TITLE' => 'Outbound Email Accounts',
+    'LBL_MODULE_NAME' => 'Contas de email de saída',
+    'LBL_MODULE_TITLE' => 'Contas de email de saída',
     'LBL_HOMEPAGE_TITLE' => 'Minhas contas de saída de correio',
     'LNK_NEW_RECORD' => 'Criar contas de saída de correio',
 
@@ -69,13 +69,13 @@ $mod_strings = array(
     'LNK_LIST_CREATE_NEW_GROUP' => 'Nova conta de email de saída de grupo',
     'LNK_LIST_CREATE_SYSTEM_OVERRIDE_GROUP' => 'Nova sobreposição de sistema da conta de email de saída',
 
-    'LNK_LIST' => 'Outbound Email Accounts',
+    'LNK_LIST' => 'Contas de email de saída',
     'LNK_LIST_INBOUND_EMAIL_ACCOUNTS' => 'Contas de entrada de correio',
     'LBL_SEARCH_FORM_TITLE' => 'Pesquisar contas de saída de correio',
     'LBL_HISTORY_SUBPANEL_TITLE' => 'Ver histórico',
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Atividades',
     'LBL_NEW_FORM_TITLE' => 'Novas contas de saída de correio',
-    'LBL_USERNAME' => 'Username',
+    'LBL_USERNAME' => 'Nome de utilizador',
     'LBL_PASSWORD' => 'Senha',
     'LBL_SMTP_SERVERNAME' => 'Nome do servidor SMTP',
     'LBL_SMTP_AUTH' => 'Autenticação SMTP',
@@ -84,16 +84,16 @@ $mod_strings = array(
     'LBL_EDITVIEW_PANEL1' => 'Configurações de conta',
     'LBL_OUTBOUND_CONFIGURATION' => 'Configuração da saída de correio',
     'LBL_CONNECTION_CONFIGURATION' => 'Configuração do servidor',
-    'LBL_CHANGE_PASSWORD' => 'Change password',
-    'LBL_SEND_TEST_EMAIL' => 'Send Test Email',
+    'LBL_CHANGE_PASSWORD' => 'Alterar palavra-passe',
+    'LBL_SEND_TEST_EMAIL' => 'Enviar email de teste',
 
     // for outbound email dialog
     'LBL_MISSING_DEFAULT_OUTBOUND_SMTP_SETTINGS' => 'O administrador ainda não configurou a conta de saída predefinida. Não é possível enviar um email de teste.',
     'LBL_MAIL_SMTPAUTH_REQ' => 'Utilizar Autenticação SMTP?',
     'LBL_MAIL_SMTPPASS' => 'Senha',
-    'LBL_MAIL_SMTPPORT' => 'Port',
+    'LBL_MAIL_SMTPPORT' => 'Porta',
     'LBL_MAIL_SMTPSERVER' => 'Servidor',
-    'LBL_MAIL_SMTPUSER' => 'Username',
+    'LBL_MAIL_SMTPUSER' => 'Nome de utilizador',
     'LBL_MAIL_SMTP_SETTINGS' => 'Especificação servidor SMTP',
     'LBL_CHOOSE_EMAIL_PROVIDER' => 'Escolha o seu fornecedor de email:',
     'LBL_YAHOOMAIL_SMTPPASS' => 'Senha Yahoo! Mail:',
@@ -115,8 +115,8 @@ $mod_strings = array(
 
     'LBL_SECURITYGROUPS_SUBPANEL_TITLE' => 'Grupos de segurança',
 
-    'LBL_OWNER' => 'Owner',
-    'LBL_OWNER_NAME' => 'Owner',
+    'LBL_OWNER' => 'Proprietário',
+    'LBL_OWNER_NAME' => 'Proprietário',
 
     'LBL_AUTH_TYPE' => 'Tipo de autenticação',
 
@@ -125,7 +125,7 @@ $mod_strings = array(
     'LBL_EXTERNAL_OAUTH_CONNECTION_NAME' => 'Ligação OAuth externa',
     'LNK_EXTERNAL_OAUTH_CONNECTIONS' => 'Ligações OAuth externas',
 
-    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_EXISTS' => 'System Outbound Email Account already exists. Please remove it before creating a new one.',
-    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_IS_NOT_GROUP' => 'When configuring the System Outbound account using OAuth, you must select a Group-Type External Oauth Connection',
-    'LBL_ERROR_OUTBOUND_EMAIL_CONNECTION_TYPE_MISMATCH' => 'When configuring the Outbound account using OAuth, you must select a External Oauth Connection the same type as the Outbound Email Account (Group or Personal)',
+    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_EXISTS' => 'A conta de email de saída do sistema já existe. Remova-a antes de criar uma nova.',
+    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_IS_NOT_GROUP' => 'Ao configurar a conta de saída do sistema através de OAuth, tem de selecionar uma ligação OAuth externa do tipo Grupo',
+    'LBL_ERROR_OUTBOUND_EMAIL_CONNECTION_TYPE_MISMATCH' => 'Ao configurar a conta de saída através de OAuth, tem de selecionar uma ligação OAuth externa do mesmo tipo da conta de email de saída (Grupo ou Pessoal)',
 );

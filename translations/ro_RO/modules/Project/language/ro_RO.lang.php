@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Listă Resurse',
     'LBL_REMOVE' => 'Înlătură',
     'LBL_VIEW_DETAIL' => 'Vezi detalii',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Luați în considerare zilele lucrătoare',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
 
     'LBL_IMPORT_PROJECTS' => 'Proiecte de import',
 
@@ -175,7 +175,7 @@ $mod_strings = array(
     'LBL_PROJECT_CONTACTS_1_FROM_CONTACTS_TITLE' => 'Contacte proiect din Titlu Contacte',
     'LBL_AM_PROJECTTEMPLATES_PROJECT_1_FROM_PROJECT_TITLE' => 'Șabloane de proiect: Proiect din titlul proiectului',
     'LBL_AOS_QUOTES_PROJECT' => 'Cotație: Proiect',
-    'LBL_TASKS_NOT_FOUND' => 'There are no Tasks to build the Gantt Table',
+    'LBL_TASKS_NOT_FOUND' => 'Nu există Sarcini pentru construirea tabelului Gantt',
 
 
     'LBL_ASCENDING' => 'Ascendent',

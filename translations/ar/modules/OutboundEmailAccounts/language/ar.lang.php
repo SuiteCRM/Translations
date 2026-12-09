@@ -65,8 +65,8 @@ $mod_strings = array(
     'LBL_HOMEPAGE_TITLE' => 'حسابات البريد الإلكتروني الصادر الخاصة بي',
     'LNK_NEW_RECORD' => 'إنشاء حسابات بريد إلكتروني صادر',
 
-    'LNK_LIST_CREATE_NEW_PERSONAL' => 'New Personal Outbound Email Account',
-    'LNK_LIST_CREATE_NEW_GROUP' => 'New Group Outbound Email Account',
+    'LNK_LIST_CREATE_NEW_PERSONAL' => 'حساب بريد صادر شخصي جديد',
+    'LNK_LIST_CREATE_NEW_GROUP' => 'حساب بريد صادر جماعي جديد',
     'LNK_LIST_CREATE_SYSTEM_OVERRIDE_GROUP' => 'حساب بريد إلكتروني صادر جديد يتجاوز النظام',
 
     'LNK_LIST' => 'حسابات البريد الإلكتروني الصادر',
@@ -125,7 +125,7 @@ $mod_strings = array(
     'LBL_EXTERNAL_OAUTH_CONNECTION_NAME' => 'اتصال OAuth خارجي',
     'LNK_EXTERNAL_OAUTH_CONNECTIONS' => 'اتصالات OAuth الخارجية',
 
-    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_EXISTS' => 'System Outbound Email Account already exists. Please remove it before creating a new one.',
-    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_IS_NOT_GROUP' => 'When configuring the System Outbound account using OAuth, you must select a Group-Type External Oauth Connection',
-    'LBL_ERROR_OUTBOUND_EMAIL_CONNECTION_TYPE_MISMATCH' => 'When configuring the Outbound account using OAuth, you must select a External Oauth Connection the same type as the Outbound Email Account (Group or Personal)',
+    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_EXISTS' => 'حساب البريد الصادر للنظام موجود بالفعل. الرجاء إزالته قبل إنشاء حساب جديد.',
+    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_IS_NOT_GROUP' => 'عند إعداد حساب البريد الصادر للنظام باستخدام OAuth، يجب اختيار اتصال OAuth خارجي من النوع الجماعي',
+    'LBL_ERROR_OUTBOUND_EMAIL_CONNECTION_TYPE_MISMATCH' => 'عند إعداد حساب البريد الصادر باستخدام OAuth، يجب اختيار اتصال OAuth خارجي من نفس نوع حساب البريد الصادر (جماعي أو شخصي)',
 );

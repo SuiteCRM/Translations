@@ -178,7 +178,7 @@ $mod_list_strings = array(
             '3' => "Mie",
             '4' => "Joi",
             '5' => "Vin",
-            '6' => "Sat",
+            '6' => "Sâm",
         ),
     'dom_cal_weekdays_long' =>
         array(

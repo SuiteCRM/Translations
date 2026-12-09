@@ -57,5 +57,5 @@ $mod_strings = array(
     'LNK_NEW_EMAIL' => 'Archiver E-mail',
     'LNK_NEW_MEETING' => 'Organiser une réunion',
     'LNK_NEW_TASK' => 'Planifier une tâche',
-    'ERR_DELETE_RECORD' => 'A record number must be specified to delete the account.',
+    'ERR_DELETE_RECORD' => 'Un numéro d\'enregistrement doit être spécifié pour supprimer le compte.',
 );

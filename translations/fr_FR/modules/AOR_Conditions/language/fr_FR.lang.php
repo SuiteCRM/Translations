@@ -80,5 +80,5 @@ $mod_strings = array(
     'LBL_AOR_REPORT_ID' => 'Identifiant (ID) du rapport',
     'LBL_PARAMETER' => 'Paramètre',
     'LBL_CONDITION_AND' => 'ET',
-    'LBL_CONDITION_OR' => 'OR',
+    'LBL_CONDITION_OR' => 'OU',
 );

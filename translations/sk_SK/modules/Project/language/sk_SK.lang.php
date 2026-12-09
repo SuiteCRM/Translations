@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Zoznam zdrojov',
     'LBL_REMOVE' => 'Odstrániť',
     'LBL_VIEW_DETAIL' => 'Zobraziť detaily',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Zvážte pracovné dni',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
 
     'LBL_IMPORT_PROJECTS' => 'Import Projects',
 

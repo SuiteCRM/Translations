@@ -69,7 +69,7 @@ $mod_strings = array(
     'LBL_MAINCODE' => 'Code Produit',
     'VALUE' => 'Nom Produit',
     'LBL_PART_NUMBER' => 'Numéro de pièce',
-    'LBL_CATEGORY' => 'Category',
+    'LBL_CATEGORY' => 'Catégorie',
     'LBL_TYPE' => 'Type Produit',
     'LBL_COST' => 'Coût',
     'LBL_PRICE' => 'Prix',
@@ -85,6 +85,6 @@ $mod_strings = array(
     'LBL_FILE_URL' => 'URL Fichier',
     'LBL_CUSTOMERS_PURCHASED_PRODUCTS_SUBPANEL_TITLE' => 'Achats',
     'LBL_PRODUCTS_PURCHASES' => 'Achats',
-    'LBL_AOS_QUOTE_NAME' => 'Quote',
+    'LBL_AOS_QUOTE_NAME' => 'Devis',
     'LBL_ACCOUNT_NAME' => 'Compte',
 );

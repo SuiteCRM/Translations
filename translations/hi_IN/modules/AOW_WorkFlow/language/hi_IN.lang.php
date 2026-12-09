@@ -78,5 +78,5 @@ $mod_strings = array(
     'LBL_MULTIPLE_RUNS' => 'बार-बार दौड़ना',
     'LBL_RUN_WHEN' => 'चलाएँ',
     'LBL_RUN_ON_IMPORT' => 'आयात पर चलाएँ',
-    'LBL_ACTION_NAME_NOT_ALLOWED' => 'Action name not allowed.',
+    'LBL_ACTION_NAME_NOT_ALLOWED' => 'कार्रवाई का नाम अनुमत नहीं है।',
 );
