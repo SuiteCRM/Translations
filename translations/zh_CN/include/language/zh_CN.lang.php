@@ -2440,7 +2440,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Powered By SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM 由 <a href="https://suitecrm.com/">SuiteCRM Ltd</a> 编写和组装。本程序按“原样”提供，不提供任何担保。基于 AGPLv3 授权。',
     'LBL_SUITE_DESC2' => 'This program is free software; you can redistribute it and/or modify it under the terms of the GNU Affero General Public License version 3 as published by the Free Software Foundation, including the additional permission set forth in the source code header.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM 是 SuiteCRM Ltd 的商标<。所有其他公司和产品名称可能是与其相关的各自公司的商标。',
+    'LBL_SUITE_DESC3' => 'SuiteCRM 是 SuiteCRM Ltd 的商标。所有其他公司和产品名称可能是其各自所属公司的商标。',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => '重置密码',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => '发送关于确认选择参加的电子邮件',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => '确认选择只接受客户/联系人/潜在顾客/潜在客户的邮件',
@@ -2479,6 +2479,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => '两步验证已禁用',
     'LBL_FACTOR_AUTH_SUCCESS' => '两步验证成功',
     'LBL_FACTOR_AUTH_FAIL' => "两步验证失败，请重试。",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => '错误的验证码次数过多。请稍后再试。',
 
     'LBL_VERIFY_2FA' => '验证代码',
     'LBL_TWO_FACTOR_AUTH' => '两步验证',
@@ -4477,6 +4478,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = '找不到要删除的文档修订�
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = '确定要删除此修订版本吗？';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = '未找到文档。';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = '一个或多个附加文档已被删除，无法发送。';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = '您无权访问一个或多个附件，因此邮件未发送。';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = '此记录仍在进行中，无法忽略。';
 $app_strings['LBL_DISMISS_FAILED'] = '忽略失败。请重试。';
