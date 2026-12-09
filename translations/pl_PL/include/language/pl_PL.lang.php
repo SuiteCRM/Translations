@@ -2438,7 +2438,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Wspierany przez SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM został napisany i opracowany przez <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. Program jest dostarczany w stanie, w jakim jest (AS IS), bez gwarancji. Licencja AGPLv3.',
     'LBL_SUITE_DESC2' => 'Ten program jest wolnym oprogramowaniem; można go rozpowszechniać i/lub modyfikować zgodnie z warunkami GNU Affero General Public License w wersji 3, opublikowanej przez Free Software Foundation, włączając w to dodatkowe pozwolenia określone w nagłówku kodu źródłowego.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM jest znakiem towarowym SuiteCRM Ltd<. Wszystkie pozostałe nazwy firm i produktów mogą być znakami towarowymi odpowiednich firm, z którymi są powiązane.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM jest znakiem towarowym SuiteCRM Ltd. Wszystkie pozostałe nazwy firm i produktów mogą być znakami towarowymi odpowiednich firm, z którymi są związane.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Resetuj Hasło',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Wyślij email potwierdzenia zgody na przetwarzanie danych osobowych',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Wysyłka wiadomości email z potwierdzeniem zgody na przetwarzanie danych wyłącznie dla kontrahentów, kontaktów, potencjalnych klientów, perspektyw',
@@ -2477,6 +2477,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'Uwierzytelnianie dwuskładnikowe zostało wyłączone',
     'LBL_FACTOR_AUTH_SUCCESS' => 'Uwierzytelnianie dwuskładnikowe zakończyło się powodzeniem',
     'LBL_FACTOR_AUTH_FAIL' => "Uwierzytelnianie dwuskładnikowe nie powiodło się. Spróbuj ponownie.",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Zbyt wiele nieprawidłowych kodów. Spróbuj ponownie później.',
 
     'LBL_VERIFY_2FA' => 'Zweryfikuj kod',
     'LBL_TWO_FACTOR_AUTH' => 'Uwierzytelnianie dwuskładnikowe',
@@ -4474,6 +4475,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Nie znaleziono wersji dokumentu do 
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Czy na pewno chcesz usunąć tę wersję?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Nie znaleziono dokumentu.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'Co najmniej jeden załączony dokument został usunięty i nie można go wysłać.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'Nie masz dostępu do jednego lub więcej załączników, więc wiadomość e-mail nie została wysłana.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'Tego rekordu nie można odrzucić, dopóki jest w toku.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Nie udało się odrzucić. Spróbuj ponownie.';
