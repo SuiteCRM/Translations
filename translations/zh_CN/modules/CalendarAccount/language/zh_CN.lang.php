@@ -152,7 +152,7 @@ $mod_strings = [
     'LBL_NO_ACCESS' => '您没有执行此操作的权限。',
     'LBL_ALREADY_HAS_PERSONAL_ACCOUNT' => '此用户已有个人日历账户。',
     'LBL_ADMIN_ONLY_GROUP_ACCOUNT' => '只有管理员可以创建群组日历账户。',
-    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => 'Only administrators can create or edit calendar accounts for other users.',
+    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => '只有管理员才能为其他用户创建或编辑日历账户。',
 
     // Authentication validation messages
     'LBL_OAUTH_CONNECTION_REQUIRED' => '请先选择 OAuth 连接。',
