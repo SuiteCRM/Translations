@@ -2437,7 +2437,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Powered By SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM har utvecklats och sammanställts av <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. Programmet tillhandahålls I BEFINTLIGT SKICK, utan garanti. Licensierat under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Detta program är fri programvara; Du kan vidaredistribuera det och/eller modifiera det enligt villkoren i GNU Affero General Public License version 3 som publicerats av Free Software Foundation, inklusive ytterligare tillstånd som anges i rubriken källkod.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM är ett varumärke som tillhör SuiteCRM Ltd. Alla andra företags- och produktnamn kan vara varumärken som tillhör respektive företag.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Återställ lösenord',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Skicka anmälningsbekräftelse',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Bekräfta anmälan för konto/kontakt/lead/prospekt',
@@ -2476,6 +2476,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'Tvåfaktorsautentisering har inaktiverats',
     'LBL_FACTOR_AUTH_SUCCESS' => 'Tvåfaktorsautentisering lyckades',
     'LBL_FACTOR_AUTH_FAIL' => "Tvåfaktorsautentisering misslyckades. Försök igen.",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Too many incorrect codes. Try again later.',
 
     'LBL_VERIFY_2FA' => 'Verifiera kod',
     'LBL_TWO_FACTOR_AUTH' => 'Tvåfaktorsautentisering',
@@ -4276,7 +4277,7 @@ $app_strings['LBL_HUGE'] = 'Mycket stor';
 $app_strings['LBL_DEFAULT'] = 'Standard';
 $app_strings['LBL_APPLY'] = 'Tillämpa';
 $app_strings['LBL_INSERT_LINK_URL_DESCRIPTION'] = 'Infoga URL eller e-postadress:';
-$app_strings['LBL_INSERT_LINK_PLACEHOLDER'] = 't.ex.: https://www.example.com';
+$app_strings['LBL_INSERT_LINK_PLACEHOLDER'] = 't.ex.: https://www.exempel.se';
 
 $app_strings['LBL_COLOR_BLACK'] = 'Svart';
 $app_strings['LBL_COLOR_FIREBRICK'] = 'Eldtegelröd';
@@ -4473,6 +4474,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Det går inte att hitta dokumentrev
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Vill du ta bort den här revisionen?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Dokumentet hittades inte.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'Ett eller flera bifogade dokument har tagits bort och kan inte skickas.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'You do not have access to one or more of the attachments, so the email was not sent.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'Den här posten kan inte avfärdas medan den fortfarande pågår.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Det gick inte att avfärda. Försök igen.';

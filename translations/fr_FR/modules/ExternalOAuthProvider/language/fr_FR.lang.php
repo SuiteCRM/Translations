@@ -76,7 +76,7 @@ $mod_strings = [
     'LBL_TYPE' => 'Type',
     'LBL_CONNECTOR' => 'Connecteur',
     'LBL_REDIRECT_URI' => 'URI de redirection',
-    'LBL_REDIRECT_URI_TYPE' => 'Redirect URI Type',
+    'LBL_REDIRECT_URI_TYPE' => 'Type d\'URI de redirection',
 
     'LBL_CLIENT_ID' => 'ID du client',
     'LBL_CLIENT_SECRET' => 'Secret du Client',
@@ -106,5 +106,5 @@ $mod_strings = [
     'LNK_LIST_OUTBOUND_EMAILS' => 'Comptes de courrier électronique sortant',
     'LNK_LIST_EXTERNAL_OAUTH_CONNECTION' => 'Connexions OAuth Externe',
 
-    'LBL_OWNER' => 'Owner',
+    'LBL_OWNER' => 'Propriétaire',
 ];

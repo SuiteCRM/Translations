@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'बहु चयन सूची',
     'COLUMN_TITLE_PRECISION' => 'निखारा',
     'LBL_MODULE' => 'मोड्यूल',
+    'LBL_RELATIONSHIP' => 'संबंध',
     'COLUMN_TITLE_MASS_UPDATE' => 'बड़े पैमाने पर अद्यतन',
     'COLUMN_TITLE_IMPORTABLE' => 'आयात योग्य',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'डुप्लिकेट मर्ज',

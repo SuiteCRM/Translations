@@ -52,7 +52,7 @@ $mod_strings = array(
     'LBL_SUGGESTION_BOX' => 'Suggestions',
     'LBL_NO_SUGGESTIONS' => 'Aucune Suggestion',
     'LBL_RESOLUTION_BUTTON' => 'Solution',
-    'LBL_SUGGESTION_BOX_STATUS' => 'Status',
+    'LBL_SUGGESTION_BOX_STATUS' => 'Statut',
     'LBL_SUGGESTION_BOX_TITLE' => 'Titre',
     'LBL_SUGGESTION_BOX_REL' => 'Pertinence',
 
@@ -74,13 +74,13 @@ $mod_strings = array(
     'LBL_MODULE_NAME' => 'Tickets',
     'LBL_MODULE_TITLE' => 'Tickets: Accueil',
     'LBL_NEW_FORM_TITLE' => 'Nouveau Ticket',
-    'LBL_NUMBER' => 'Number:',
-    'LBL_PRIORITY' => 'Priority:',
+    'LBL_NUMBER' => 'Numéro :',
+    'LBL_PRIORITY' => 'Priorité :',
     'LBL_PROJECTS_SUBPANEL_TITLE' => 'Projets',
     'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Documents',
     'LBL_RESOLUTION' => 'Etat:',
     'LBL_SEARCH_FORM_TITLE' => 'Recherche Ticket',
-    'LBL_STATUS' => 'Status:',
+    'LBL_STATUS' => 'Statut :',
     'LBL_SUBJECT' => 'Sujet:',
     'LBL_LIST_ASSIGNED_TO_NAME' => 'Utilisateur assigné',
     'LBL_LIST_ACCOUNT_NAME' => 'Nom de Compte',
@@ -90,8 +90,8 @@ $mod_strings = array(
     'LBL_LIST_LAST_MODIFIED' => 'Dernière Modification',
     'LBL_LIST_MY_CASES' => 'Mes Tickets Ouverts',
     'LBL_LIST_NUMBER' => 'Num.',
-    'LBL_LIST_PRIORITY' => 'Priority',
-    'LBL_LIST_STATUS' => 'Status',
+    'LBL_LIST_PRIORITY' => 'Priorité',
+    'LBL_LIST_STATUS' => 'Statut',
     'LBL_LIST_SUBJECT' => 'Sujet',
 
     'LNK_CASE_LIST' => 'Voir Tickets',
@@ -109,7 +109,7 @@ $mod_strings = array(
 
     // SNIP
     'LBL_UPDATE_TEXT' => 'Mises à jour - Texte', //Field for Case updates with text only
-    'LBL_INTERNAL' => 'Internal Update',
+    'LBL_INTERNAL' => 'Mise à jour interne',
     'LBL_AOP_CASE_UPDATES' => 'Mises à jour du Ticket',
     'LBL_AOP_CASE_UPDATES_THREADED' => 'Fil Mises à jour Ticket',
     'LBL_CASE_UPDATES_COLLAPSE_ALL' => 'Tout fermer',
@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Pièce jointe:',
 
     'LBL_AOP_CASE_EVENTS' => 'Événements Ticket',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Fichiers joints au Ticket:',
     'LBL_ADD_CASE_FILE' => 'Ajouter Fichier',
     'LBL_REMOVE_CASE_FILE' => 'Retirer Fichier',
     'LBL_SELECT_CASE_DOCUMENT' => 'Choisir document',

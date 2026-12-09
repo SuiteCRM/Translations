@@ -53,9 +53,9 @@ $app_list_strings = array(
         'Investor' => 'Investerare',
         'Partner' => 'Partner',
         'Press' => 'Press',
-        'Prospect' => 'Möjlighet/Utsikt',
+        'Prospect' => 'Prospekt',
         'Reseller' => 'Återförsäljare',
-        'Other' => 'Annan',
+        'Other' => 'Övrigt',
     ),
 
 );

@@ -47,7 +47,7 @@ $mod_strings = array(
     'LBL_OLD_NAME' => 'Gammalt värde',
     'LBL_NEW_VALUE' => 'Nytt värde',
     'LBL_CREATED_BY' => 'Ändrad av',
-    'LBL_LIST_DATE' => 'Datum för ändring',
-    'LBL_AUDITED_FIELDS' => 'Fält granskade i denna modul: ',
+    'LBL_LIST_DATE' => 'Ändringsdatum',
+    'LBL_AUDITED_FIELDS' => 'Fält som granskas i den här modulen: ',
     'LBL_CHANGE_LOG' => 'Ändringslogg',
 );

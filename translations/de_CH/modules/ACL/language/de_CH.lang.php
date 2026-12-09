@@ -43,7 +43,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_ROLE' => 'Role',
+    'LBL_ROLE' => 'Rolle',
     'LBL_NAME' => 'Name',
     'LBL_DESCRIPTION' => 'Beschreibung',
     'LIST_ROLES' => 'Liste Rollen',

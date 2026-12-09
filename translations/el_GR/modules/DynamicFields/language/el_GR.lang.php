@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'Λίστα Πολλαπλής Επιλογής',
     'COLUMN_TITLE_PRECISION' => 'Ακρίβεια',
     'LBL_MODULE' => 'Ενότητα',
+    'LBL_RELATIONSHIP' => 'Relationship',
     'COLUMN_TITLE_MASS_UPDATE' => 'Μαζική Ενημέρωση',
     'COLUMN_TITLE_IMPORTABLE' => 'Εισαγώγιμη',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'Διπλότυπη Συγχώνευση',

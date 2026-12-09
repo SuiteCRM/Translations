@@ -112,7 +112,7 @@ $mod_strings = array(
     'LBL_SECURITYGROUP_NAME' => 'Nazwa Grupy zabezpieczeń',
     'LBL_HOMEPAGE_TITLE' => 'Wiadomości grupowe',
     'LBL_TITLE' => 'Tytuł',
-    'LBL_ROWS' => 'Rows',
+    'LBL_ROWS' => 'Wiersze',
     'LBL_POST' => 'Wyślij',
     'LBL_SELECT_GROUP_ERROR' => 'Proszę wybrać grupę i spróbować ponownie.',
 

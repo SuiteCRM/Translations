@@ -1748,7 +1748,7 @@ $app_strings = array(
     'LBL_DISMISS' => 'बर्खास्त करें',
     'LBL_DISMISS_INLINE_CONFIRM' => 'बर्खास्त करें?',
     'LBL_DISMISS_ALL_INLINE_CONFIRM' => 'सभी को ख़ारिज करें?',
-    'LBL_DISMISS_ALL_DRAFTS_CONFIRM' => 'Dismiss all?',
+    'LBL_DISMISS_ALL_DRAFTS_CONFIRM' => 'सभी खारिज करें?',
     'NTC_DISMISS_CONFIRMATION' => 'क्या आप वाकई इस अलर्ट को ख़ारिज करना चाहते हैं?',
     'NTC_DISMISS_ALL_CONFIRMATION' => 'क्या आप वाकई सभी अलर्ट ख़ारिज करना चाहते हैं?',
     'LBL_ALERT_DISMISS_SUCCESS' => 'अलर्ट सफलतापूर्वक खारिज किया गया',
@@ -2462,6 +2462,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'दो-कारक प्रमाणीकरण अक्षम कर दिया गया था',
     'LBL_FACTOR_AUTH_SUCCESS' => 'दो-कारक प्रमाणीकरण सफल रहा',
     'LBL_FACTOR_AUTH_FAIL' => "दो-कारक प्रमाणीकरण विफल रहा। पुनः प्रयास करें।",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'बहुत अधिक गलत कोड। बाद में पुनः प्रयास करें।',
 
     'LBL_VERIFY_2FA' => 'कोड सत्यापित करें',
     'LBL_TWO_FACTOR_AUTH' => 'दो-कारक प्रमाणीकरण',
@@ -4459,6 +4460,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'हटाने के लिए �
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'क्या आप वाकई इस संशोधन को हटाना चाहते हैं?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'दस्तावेज़ नहीं मिला।';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'एक या अधिक संलग्न दस्तावेज़ हटा दिए गए हैं और उन्हें भेजा नहीं जा सकता है।';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'आपके पास एक या अधिक संलग्नकों तक पहुँच नहीं है, इसलिए ईमेल नहीं भेजा गया।';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'जब तक यह रिकॉर्ड प्रक्रियाधीन है, इसे खारिज नहीं किया जा सकता।';
 $app_strings['LBL_DISMISS_FAILED'] = 'बंद करने में विफल। कृपया पुनः प्रयास करें।';
@@ -4492,6 +4494,6 @@ $app_list_strings['email_import_timeframe_start_dom'] = [
 
 $app_strings['LBL_NOT_AUTHORIZED'] = 'अधिकृत नहीं हैं';
 
-$app_strings['LBL_AUTOFILL_MISSING_RELATE_MODULE'] = 'Autofill failed: related module is not configured.';
-$app_strings['LBL_AUTOFILL_MISSING_RELATE_ID'] = 'Autofill failed: no related record selected.';
-$app_strings['LBL_AUTOFILL_MISSING_UPDATE_FIELDS'] = 'Autofill failed: no fields configured for update.';
+$app_strings['LBL_AUTOFILL_MISSING_RELATE_MODULE'] = 'ऑटोफ़िल विफल: संबंधित मॉड्यूल कॉन्फ़िगर नहीं है।';
+$app_strings['LBL_AUTOFILL_MISSING_RELATE_ID'] = 'ऑटोफ़िल विफल: कोई संबंधित रिकॉर्ड चयनित नहीं है।';
+$app_strings['LBL_AUTOFILL_MISSING_UPDATE_FIELDS'] = 'ऑटोफ़िल विफल: अपडेट के लिए कोई फ़ील्ड कॉन्फ़िगर नहीं है।';

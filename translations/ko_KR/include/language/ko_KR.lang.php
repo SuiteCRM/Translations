@@ -2442,7 +2442,7 @@ IE의 호환성 보기 지원 되지 않는 브라우저입니다.',
     'LBL_SUITE_POWERED_BY' => 'SugarCRM 정보 제공',
     'LBL_SUITE_DESC1' => 'SuiteCRM은 <a href="https://suitecrm.com/">SuiteCRM Ltd</a>에서 개발 및 제작했습니다. 본 프로그램은 어떠한 보증도 없이 ‘있는 그대로(AS IS)’ 제공되며, AGPLv3 라이선스에 따라 배포됩니다.',
     'LBL_SUITE_DESC2' => '이 프로그램은 프리웨어입니다. 재배포하거나 GNU Affero General Public License version 3 하에서 수정할 수 있습니다.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM은 SuiteCRM Ltd의 상표입니다. 그 밖의 모든 회사명 및 제품명은 해당 회사의 상표일 수 있습니다.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => '비밀번호 재설정',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => '수신 동의 확정 메일 발송',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => '수신동의 메일은 계정/연락처/리드/전망에 한해서만 발송됩니다.',
@@ -2481,6 +2481,7 @@ IE의 호환성 보기 지원 되지 않는 브라우저입니다.',
     'LBL_FACTOR_AUTH_DISABLE' => 'Two Factor Authentication was Disabled',
     'LBL_FACTOR_AUTH_SUCCESS' => 'Two Factor Authentication was Successful',
     'LBL_FACTOR_AUTH_FAIL' => "Two Factor Authentication failed. Try again.",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Too many incorrect codes. Try again later.',
 
     'LBL_VERIFY_2FA' => 'Verify Code',
     'LBL_TWO_FACTOR_AUTH' => 'Two Factor Authentication',
@@ -4478,6 +4479,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Cannot find docuemnt revision to de
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Are you sure you want to delete this revision?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Document not found.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'One or more attached documents have been deleted and cannot be sent.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'You do not have access to one or more of the attachments, so the email was not sent.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'This record cannot be dismissed while it is still in progress.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Failed to dismiss. Please try again.';

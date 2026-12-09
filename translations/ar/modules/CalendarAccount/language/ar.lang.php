@@ -64,126 +64,127 @@ $mod_strings = [
     // Subpanel titles
     'LBL_HISTORY_SUBPANEL_TITLE' => 'عرض التاريخ',
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'الأنشطة',
-    'LBL_CALENDARACCOUNT_SUBPANEL_TITLE' => 'Calendar Accounts',
-    'LBL_MEETINGS_SUBPANEL_TITLE' => 'Synced Meetings',
+    'LBL_CALENDARACCOUNT_SUBPANEL_TITLE' => 'حسابات التقويم',
+    'LBL_MEETINGS_SUBPANEL_TITLE' => 'الاجتماعات المتزامنة',
 
     // Import links
-    'LNK_IMPORT_CALENDARACCOUNT' => 'Import Calendar Accounts',
+    'LNK_IMPORT_CALENDARACCOUNT' => 'استيراد حسابات التقويم',
 
     // Additional menu links
-    'LNK_LIST_CREATE_NEW_GROUP' => 'Create New Group',
-    'LNK_LIST_CREATE_NEW_PERSONAL' => 'Create Personal Calendar Account',
-    'LNK_LIST_INBOUND_EMAILS' => 'Inbound Emails',
-    'LNK_LIST_OUTBOUND_EMAILS' => 'Outbound Emails',
+    'LNK_LIST_CREATE_NEW_GROUP' => 'إنشاء مجموعة جديدة',
+    'LNK_LIST_CREATE_NEW_PERSONAL' => 'إنشاء حساب تقويم شخصي',
+    'LNK_LIST_INBOUND_EMAILS' => 'البريد الإلكتروني الوارد',
+    'LNK_LIST_OUTBOUND_EMAILS' => 'البريد الإلكتروني الصادر',
     'LNK_LIST_EXTERNAL_OAUTH_PROVIDERS' => 'مزودو OAuth الخارجيين',
     'LNK_LIST_EXTERNAL_OAUTH_CONNECTIONS' => 'اتصالات OAuth الخارجية',
 
     // Basic module labels
-    'LBL_MODULE_NAME' => 'Calendar Accounts',
-    'LBL_MODULE_TITLE' => 'Calendar Accounts',
-    'LBL_LIST_FORM_TITLE' => 'Calendar Accounts List',
-    'LBL_SEARCH_FORM_TITLE' => 'Search Calendar Accounts',
-    'LBL_NEW_FORM_TITLE' => 'New Calendar Account',
-    'LBL_HOMEPAGE_TITLE' => 'My Calendar Accounts',
+    'LBL_MODULE_NAME' => 'حسابات التقويم',
+    'LBL_MODULE_TITLE' => 'حسابات التقويم',
+    'LBL_LIST_FORM_TITLE' => 'قائمة حسابات التقويم',
+    'LBL_SEARCH_FORM_TITLE' => 'بحث في حسابات التقويم',
+    'LBL_NEW_FORM_TITLE' => 'حساب تقويم جديد',
+    'LBL_HOMEPAGE_TITLE' => 'حسابات التقويم الخاصة بي',
 
     // Navigation links
-    'LNK_NEW_RECORD' => 'Create Calendar Account',
-    'LNK_LIST' => 'View Calendar Accounts',
+    'LNK_NEW_RECORD' => 'إنشاء حساب تقويم',
+    'LNK_LIST' => 'عرض حسابات التقويم',
 
     // Standard fields
     'LBL_NAME' => 'الاسم',
     'LBL_ID' => 'المُعرف',
     'LBL_TYPE' => 'النوع',
-    'LBL_SOURCE' => 'Calendar Source',
+    'LBL_SOURCE' => 'مصدر التقويم',
 
     // OAuth2 Fields
-    'LBL_OAUTH_CONNECTION' => 'OAuth Connection',
-    'LBL_CONNECT_OAUTH' => 'Connect OAuth',
+    'LBL_OAUTH_CONNECTION' => 'اتصال OAuth',
+    'LBL_CONNECT_OAUTH' => 'الاتصال عبر OAuth',
 
     // Basic Auth Fields
     'LBL_USERNAME' => 'اسم المستخدم',
     'LBL_PASSWORD' => 'كلمة السر',
-    'LBL_SERVER_URL' => 'Server URL',
-    'LBL_TEST_CONNECTION' => 'Test Connection',
+    'LBL_SERVER_URL' => 'عنوان URL للخادم',
+    'LBL_TEST_CONNECTION' => 'اختبار الاتصال',
 
     // API Key Fields
-    'LBL_API_KEY' => 'API Key',
-    'LBL_API_ENDPOINT' => 'API Endpoint',
-    'LBL_VALIDATE_API' => 'Validate API',
+    'LBL_API_KEY' => 'مفتاح API',
+    'LBL_API_ENDPOINT' => 'نقطة نهاية API',
+    'LBL_VALIDATE_API' => 'التحقق من API',
 
     // Calendar User Fields
-    'LBL_CALENDAR_USER_ID' => 'Calendar User ID',
-    'LBL_CALENDAR_USER_NAME' => 'Calendar User',
-    'LBL_CALENDAR_USER' => 'Calendar User',
+    'LBL_CALENDAR_USER_ID' => 'معرف مستخدم التقويم',
+    'LBL_CALENDAR_USER_NAME' => 'مستخدم التقويم',
+    'LBL_CALENDAR_USER' => 'مستخدم التقويم',
 
     // Auth Actions
-    'LBL_AUTH_ACTIONS' => 'Authentication Actions',
+    'LBL_AUTH_ACTIONS' => 'إجراءات المصادقة',
 
     // Panel Labels
-    'LBL_SYNC_STATUS' => 'Sync Status',
+    'LBL_SYNC_STATUS' => 'حالة المزامنة',
 
     // Connection Status Fields
-    'LBL_LAST_CONNECTION_STATUS' => 'Test successful',
-    'LBL_LAST_CONNECTION_TEST' => 'Last Connection Test',
-    'LBL_LAST_SYNC_ATTEMPT_DATE' => 'Last Sync Attempt',
-    'LBL_LAST_SYNC_ATTEMPT_STATUS' => 'Sync Status',
-    'LBL_LAST_SYNC_ATTEMPT_MESSAGE' => 'Sync Message',
-    'LBL_LAST_SYNC_DATE' => 'Last Sync Date',
-    'LBL_EXTERNAL_CALENDAR_ID' => 'External Calendar ID',
-    'LBL_DUPLICATE_EXTERNAL_CALENDAR' => 'This external calendar is already connected to account',
+    'LBL_LAST_CONNECTION_STATUS' => 'نجح الاختبار',
+    'LBL_LAST_CONNECTION_TEST' => 'آخر اختبار اتصال',
+    'LBL_LAST_SYNC_ATTEMPT_DATE' => 'آخر محاولة مزامنة',
+    'LBL_LAST_SYNC_ATTEMPT_STATUS' => 'حالة المزامنة',
+    'LBL_LAST_SYNC_ATTEMPT_MESSAGE' => 'رسالة المزامنة',
+    'LBL_LAST_SYNC_DATE' => 'تاريخ آخر مزامنة',
+    'LBL_EXTERNAL_CALENDAR_ID' => 'معرف التقويم الخارجي',
+    'LBL_DUPLICATE_EXTERNAL_CALENDAR' => 'هذا التقويم الخارجي متصل بالفعل بالحساب',
 
     // Sync Actions
-    'LBL_SYNC_NOW' => 'Sync Now',
-    'LBL_SYNC_NOW_TITLE' => 'Synchronize this calendar account now',
-    'LBL_SYNC_NOW_CONFIRM' => 'Are you sure you want to sync this calendar account now?',
-    'LBL_NO_ACCOUNT_ID' => 'No calendar account ID provided',
-    'LBL_SYNCING' => 'Syncing...',
-    'LBL_NETWORK_ERROR' => 'Network error occurred while syncing the calendar account. Please try again.',
+    'LBL_SYNC_NOW' => 'مزامنة الآن',
+    'LBL_SYNC_NOW_TITLE' => 'مزامنة حساب التقويم هذا الآن',
+    'LBL_SYNC_NOW_CONFIRM' => 'هل أنت متأكد من رغبتك في مزامنة حساب التقويم هذا الآن؟',
+    'LBL_NO_ACCOUNT_ID' => 'لم يتم تقديم معرف حساب التقويم',
+    'LBL_SYNCING' => 'جارٍ المزامنة...',
+    'LBL_NETWORK_ERROR' => 'حدث خطأ في الشبكة أثناء مزامنة حساب التقويم. الرجاء المحاولة مرة أخرى.',
     'LBL_UNKNOWN' => 'مجهول',
-    'LBL_NOW' => 'now',
-    'LBL_SYNC_SUCCESS' => 'Calendar synchronization completed successfully',
-    'LBL_SYNC_FAILED' => 'Sync failed',
-    'LBL_SYNC_FAILED_DEFAULT' => 'Calendar synchronization failed. Please check the logs for details.',
-    'LBL_SYNC_RESPONSE_ERROR' => 'An error occurred while processing the sync response. Please check the logs for details.',
-    'LBL_SYNC_IN_PROGRESS' => 'Sync already in progress. Please wait...',
-    'LBL_SYNC_IN_PROGRESS_MESSAGE' => 'Synchronizing calendar events. This may take a while...',
-    'LBL_PLEASE_WAIT' => 'Please Wait',
+    'LBL_NOW' => 'الآن',
+    'LBL_SYNC_SUCCESS' => 'اكتملت مزامنة التقويم بنجاح',
+    'LBL_SYNC_FAILED' => 'فشلت المزامنة',
+    'LBL_SYNC_FAILED_DEFAULT' => 'فشلت مزامنة التقويم. الرجاء التحقق من السجلات لمعرفة التفاصيل.',
+    'LBL_SYNC_RESPONSE_ERROR' => 'حدث خطأ أثناء معالجة استجابة المزامنة. الرجاء التحقق من السجلات لمعرفة التفاصيل.',
+    'LBL_SYNC_IN_PROGRESS' => 'المزامنة قيد التنفيذ بالفعل. الرجاء الانتظار...',
+    'LBL_SYNC_IN_PROGRESS_MESSAGE' => 'جارٍ مزامنة أحداث التقويم. قد يستغرق ذلك بعض الوقت...',
+    'LBL_PLEASE_WAIT' => 'الرجاء الانتظار',
     // Permission and validation messages
-    'LBL_NO_ACCESS' => 'You do not have permission to perform this action.',
-    'LBL_ALREADY_HAS_PERSONAL_ACCOUNT' => 'This user already has a personal calendar account.',
-    'LBL_ADMIN_ONLY_GROUP_ACCOUNT' => 'Only administrators can create group calendar accounts.',
+    'LBL_NO_ACCESS' => 'ليس لديك إذن لتنفيذ هذا الإجراء.',
+    'LBL_ALREADY_HAS_PERSONAL_ACCOUNT' => 'لدى هذا المستخدم حساب تقويم شخصي بالفعل.',
+    'LBL_ADMIN_ONLY_GROUP_ACCOUNT' => 'يمكن للمشرفين فقط إنشاء حسابات تقويم جماعية.',
+    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => 'يمكن للمسؤولين فقط إنشاء حسابات التقويم أو تعديلها للمستخدمين الآخرين.',
 
     // Authentication validation messages
-    'LBL_OAUTH_CONNECTION_REQUIRED' => 'Please select an OAuth connection first.',
-    'LBL_BASIC_AUTH_FIELDS_REQUIRED' => 'Please fill in all basic authentication fields (username, password, server URL).',
-    'LBL_API_KEY_REQUIRED' => 'Please enter an API key.',
-    'LBL_USING_SAVED_API_KEY' => 'Using previously saved API key.',
-    'LBL_UNKNOWN_AUTH_METHOD' => 'Unknown authentication method',
-    'LBL_SELECT_CALENDAR_SOURCE_FIRST' => 'Please select a calendar source first.',
+    'LBL_OAUTH_CONNECTION_REQUIRED' => 'الرجاء تحديد اتصال OAuth أولاً.',
+    'LBL_BASIC_AUTH_FIELDS_REQUIRED' => 'الرجاء ملء جميع حقول المصادقة الأساسية (اسم المستخدم وكلمة المرور وعنوان URL للخادم).',
+    'LBL_API_KEY_REQUIRED' => 'الرجاء إدخال مفتاح API.',
+    'LBL_USING_SAVED_API_KEY' => 'استخدام مفتاح API المحفوظ سابقاً.',
+    'LBL_UNKNOWN_AUTH_METHOD' => 'طريقة مصادقة غير معروفة',
+    'LBL_SELECT_CALENDAR_SOURCE_FIRST' => 'الرجاء تحديد مصدر التقويم أولاً.',
 
     // Connection test messages
     'LBL_CALENDAR' => 'التقويم',
     'LBL_SUCCESSFUL' => 'ناجح',
     'LBL_FAILED' => 'فشل',
-    'LBL_CONNECTION_TEST' => 'Connection Test',
+    'LBL_CONNECTION_TEST' => 'اختبار الاتصال',
     'LBL_YES' => 'نعم',
     'LBL_NO' => 'لا',
-    'LBL_FOUND_CALENDARS' => 'Found {count} calendars.',
-    'LBL_CONNECTION_TEST_RESPONSE_ERROR' => 'An error occurred while processing the connection test response. Please check the logs for details.',
-    'LBL_CONNECTION_TEST_HTTP_ERROR' => 'Connection test failed with HTTP status',
-    'LBL_CONNECTION_NETWORK_ERROR' => 'Network error occurred while testing the calendar connection. Please try again.',
-    'LBL_CONNECTION_TEST_SUCCESS_MESSAGE' => 'Connection test completed successfully.<br>Your credentials are valid and the calendar is accessible.',
-    'LBL_DUPLICATE_CALENDAR_ERROR' => 'This calendar is already connected to account',
+    'LBL_FOUND_CALENDARS' => 'تم العثور على {count} تقويمات.',
+    'LBL_CONNECTION_TEST_RESPONSE_ERROR' => 'حدث خطأ أثناء معالجة استجابة اختبار الاتصال. الرجاء التحقق من السجلات لمعرفة التفاصيل.',
+    'LBL_CONNECTION_TEST_HTTP_ERROR' => 'فشل اختبار الاتصال برمز حالة HTTP',
+    'LBL_CONNECTION_NETWORK_ERROR' => 'حدث خطأ في الشبكة أثناء اختبار اتصال التقويم. الرجاء المحاولة مرة أخرى.',
+    'LBL_CONNECTION_TEST_SUCCESS_MESSAGE' => 'اكتمل اختبار الاتصال بنجاح.<br>بيانات اعتمادك صالحة ويمكن الوصول إلى التقويم.',
+    'LBL_DUPLICATE_CALENDAR_ERROR' => 'هذا التقويم متصل بالفعل بالحساب',
 
     // Authentication method error messages
-    'LBL_AUTH_METHOD_ERROR' => 'Error determining authentication method',
-    'LBL_AUTH_METHOD_PARSE_ERROR' => 'Error parsing authentication method response',
-    'LBL_AUTH_METHOD_GET_ERROR' => 'Error getting authentication method for source',
+    'LBL_AUTH_METHOD_ERROR' => 'خطأ في تحديد طريقة المصادقة',
+    'LBL_AUTH_METHOD_PARSE_ERROR' => 'خطأ في تحليل استجابة طريقة المصادقة',
+    'LBL_AUTH_METHOD_GET_ERROR' => 'خطأ في الحصول على طريقة المصادقة للمصدر',
 
     // Dialog labels
-    'LBL_NOTIFICATION' => 'Notification',
+    'LBL_NOTIFICATION' => 'إشعار',
     'LBL_CONFIRM' => 'تأكيدذ',
-    'LBL_ARE_YOU_SURE' => 'Are you sure?',
+    'LBL_ARE_YOU_SURE' => 'هل أنت متأكد؟',
 
     // Sync status enum translations
     'LBL_SYNC_STATUS_IN_PROGRESS' => 'جاري التنفيذ',
@@ -192,14 +193,14 @@ $mod_strings = [
     'LBL_SYNC_STATUS_ERROR' => 'خطأ',
 
     // Sync message enum translations
-    'LBL_SYNC_MSG_SYNC_COMPLETE' => 'All meetings synced.',
-    'LBL_SYNC_MSG_UP_TO_DATE' => 'No new meetings to sync.',
-    'LBL_SYNC_MSG_MEETINGS_FAILED' => 'Some meetings failed to sync. Check logs.',
-    'LBL_SYNC_MSG_SYNC_PARTIAL' => 'Some meetings synced. More pending due to limits.',
-    'LBL_SYNC_MSG_SYNC_ERROR' => 'Sync error. Check logs.',
-    'LBL_SYNC_MSG_TOKEN_EXPIRED' => 'Authentication token expired.',
-    'LBL_SYNC_MSG_CONNECTION_ERROR' => 'Connection error.',
-    'LBL_SYNC_MSG_CALENDAR_NOT_FOUND' => 'Calendar not found.',
+    'LBL_SYNC_MSG_SYNC_COMPLETE' => 'تمت مزامنة جميع الاجتماعات.',
+    'LBL_SYNC_MSG_UP_TO_DATE' => 'لا توجد اجتماعات جديدة للمزامنة.',
+    'LBL_SYNC_MSG_MEETINGS_FAILED' => 'فشلت مزامنة بعض الاجتماعات. تحقق من السجلات.',
+    'LBL_SYNC_MSG_SYNC_PARTIAL' => 'تمت مزامنة بعض الاجتماعات. البقية معلقة بسبب الحدود.',
+    'LBL_SYNC_MSG_SYNC_ERROR' => 'خطأ في المزامنة. تحقق من السجلات.',
+    'LBL_SYNC_MSG_TOKEN_EXPIRED' => 'انتهت صلاحية رمز المصادقة.',
+    'LBL_SYNC_MSG_CONNECTION_ERROR' => 'خطأ في الاتصال.',
+    'LBL_SYNC_MSG_CALENDAR_NOT_FOUND' => 'لم يتم العثور على التقويم.',
 
     // Relationship labels
     'LBL_MEETINGS' => 'الاجتماعات',

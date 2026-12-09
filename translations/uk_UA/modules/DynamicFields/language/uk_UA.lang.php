@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'Список для множинного вибору',
     'COLUMN_TITLE_PRECISION' => 'Точність',
     'LBL_MODULE' => 'Module',
+    'LBL_RELATIONSHIP' => 'Relationship',
     'COLUMN_TITLE_MASS_UPDATE' => 'Mass Update',
     'COLUMN_TITLE_IMPORTABLE' => 'Імпортовані',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'Бере участь в об&#039;єднанні дублікатів',

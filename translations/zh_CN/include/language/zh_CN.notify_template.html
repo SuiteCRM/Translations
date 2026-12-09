@@ -42,48 +42,48 @@
 <p>报价-{QUOTE_SUBJECT}</p>
 <!-- END: Quote_Subject -->
 <!-- BEGIN: Quote -->
-<p><b>{ASSIGNER}</b> has assigned a Quote to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> 已将一个报价分配给 <b>{ASSIGNED_USER}</b>。</p>
 <p>
 主题：{QUOTE_SUBJECT}<br />
 状态：{QUOTE_STATUS}<br />
 预计截至日期：{QUOTE_CLOSEDATE}<br />
 说明：{QUOTE_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Quote</a>.</p>
+<p>您可以<a href={URL}>查看此报价</a>。</p>
 <!-- END: Quote -->
 
 <!-- BEGIN: Account_Subject -->
 <p>客户-{ACCOUNT_NAME}</p>
 <!-- END: Account_Subject -->
 <!-- BEGIN: Account -->
-<p><b>{ASSIGNER}</b> has assigned an Account to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> 已将一个客户分配给 <b>{ASSIGNED_USER}</b>。</p>
 <p>
 名称: {ACCOUNT_NAME}<br/>
 类型: {ACCOUNT_TYPE}<br/>
 描述: {ACCOUNT_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Account</a>.</p>
+<p>您可以<a href={URL}>查看此客户</a>。</p>
 <!-- END: Account -->
 
 <!-- BEGIN: Case_Subject -->
 <p>客户反馈-{CASE_SUBJECT}</p>
 <!-- END: Case_Subject -->
 <!-- BEGIN: Case -->
-<p><b>{ASSIGNER}</b> has assigned a Case to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> 已将一个工单分配给 <b>{ASSIGNED_USER}</b>。</p>
 <p>
 主题： {CASE_SUBJECT}<br/>
 优先程度： {CASE_PRIORITY}<br/>
 状态： {CASE_STATUS}<br/>
 描述： {CASE_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Case</a>.</p>
+<p>您可以<a href={URL}>查看此工单</a>。</p>
 <!-- END: Case -->
 
 <!-- BEGIN: Task_Subject -->
 <p>任务-{TASK_SUBJECT}</p>
 <!-- END: Task_Subject -->
 <!-- BEGIN: Task -->
-<p><b>{ASSIGNER}</b> has assigned a Task to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> 已将一个任务分配给 <b>{ASSIGNED_USER}</b>。</p>
 <p>
 主题： {CASE_SUBJECT}<br/>
 优先程度： {CASE_PRIORITY}<br/>
@@ -91,7 +91,7 @@
 状态： {CASE_STATUS}<br/>
 描述： {CASE_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Task</a>.</p>
+<p>您可以<a href={URL}>查看此任务</a>。</p>
 <!-- END: Task -->
 
 <!-- BEGIN: Meeting_Subject -->
@@ -115,9 +115,9 @@
 </p>
 <!-- BEGIN: Meeting_Links -->
 <p>---</p>
-<p><a href={ACCEPT_URL}&accept_status=accept>Accept this meeting</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=tentative>Tentatively Accept this meeting</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=decline>Decline this meeting</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=accept&token={ACCEPT_TOKEN_ACCEPT}>Accept this meeting</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=tentative&token={ACCEPT_TOKEN_TENTATIVE}>Tentatively Accept this meeting</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=decline&token={ACCEPT_TOKEN_DECLINE}>Decline this meeting</a>.</p>
 <!-- END: Meeting_Links -->
 <!-- END: Meeting -->
 
@@ -125,7 +125,7 @@
 <p>会议-{MEETING_SUBJECT}</p>
 <!-- END: MeetingSpecial_Subject -->
 <!-- BEGIN: MeetingSpecial -->
-<p><b>{ASSIGNER}</b> has assigned a Meeting to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> 已将一个会议分配给 <b>{ASSIGNED_USER}</b>。</p>
 <p>
 主题： {MEETING_SUBJECT}<br/>
 位置： {MEETING_LOCATION}<br/>
@@ -134,7 +134,7 @@
 结束日期： {MEETING_ENDDATE}<br/>
 描述： {MEETING_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Meeting</a>.</p>
+<p>您可以<a href={URL}>查看此会议</a>。</p>
 <!-- END: MeetingSpecial -->
 
 <!-- BEGIN: MeetingReminder_Subject -->
@@ -153,45 +153,45 @@
 <p>邮件-{EMAIL_SUBJECT}</p>
 <!-- END: Email_Subject -->
 <!-- BEGIN: Email -->
-<p><b>{ASSIGNER}</b> has assigned an Email to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> 已将一个邮件分配给 <b>{ASSIGNED_USER}</b>。</p>
 <p>
 主题：{EMAIL_SUBJECT}<br/>
 发送日期：{EMAIL_DATESENT}
 </p>
-<p>You may <a href={URL}>review this Email</a>.</p>
+<p>您可以<a href={URL}>查看此邮件</a>。</p>
 <!-- END: Email -->
 
 <!-- BEGIN: Contact_Subject -->
 <p>联系人-{CONTACT_NAME}</p>
 <!-- END: Contact_Subject -->
 <!-- BEGIN: Contact -->
-<p><b>{ASSIGNER}</b> has assigned a Contact to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> 已将一个联系人分配给 <b>{ASSIGNED_USER}</b>。</p>
 <p>
 名称: {CONTACT_NAME}<br/>
 描述: {CONTACT_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Contact</a>.</p>
+<p>您可以<a href={URL}>查看此联系人</a>。</p>
 <!-- END: Contact -->
 
 <!-- BEGIN: Lead_Subject -->
 <p>潜在客户-{LEAD_NAME}</p>
 <!-- END: Lead_Subject -->
 <!-- BEGIN: Lead -->
-<p><b>{ASSIGNER}</b> has assigned a Lead to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> 已将一个线索分配给 <b>{ASSIGNED_USER}</b>。</p>
 <p>
 名称：{LEAD_NAME}<br/>
 线索来源：{LEAD_SOURCE}<br/>
 状态：{LEAD_STATUS}<br/>
 描述：{LEAD_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Lead</a>.</p>
+<p>您可以<a href={URL}>查看此线索</a>。</p>
 <!-- END: Lead -->
 
 <!-- BEGIN: Opportunity_Subject -->
 <p>商业机会-{OPPORTUNITY_NAME}</p>
 <!-- END: Opportunity_Subject -->
 <!-- BEGIN: Opportunity -->
-<p><b>{ASSIGNER}</b> has assigned an Opportunity to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> 已将一个商机分配给 <b>{ASSIGNED_USER}</b>。</p>
 <p>
 名称：{OPPORTUNITY_NAME}<br/>
 金额：{OPPORTUNITY_AMOUNT}<br/>
@@ -199,14 +199,14 @@
 销售阶段：{OPPORTUNITY_STAGE}<br/>
 描述：{OPPORTUNITY_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Opportunity</a>.</p>
+<p>您可以<a href={URL}>查看此商机</a>。</p>
 <!-- END: Opportunity -->
 
 <!-- BEGIN: Bug_Subject -->
 <p>Bug-{BUG_SUBJECT}</p>
 <!-- END: Bug_Subject -->
 <!-- BEGIN: Bug -->
-<p><b>{ASSIGNER}</b> has assigned a Bug to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> 已将一个缺陷分配给 <b>{ASSIGNED_USER}</b>。</p>
 <p>
 Bug 编号：{BUG_BUG_NUMBER}<br />
 主题：{BUG_SUBJECT}<br />
@@ -218,15 +218,15 @@ Bug 编号：{BUG_BUG_NUMBER}<br />
 说明：{BUG_DESCRIPTION}<br />
 工作日志：{BUG_WORK_LOG}
 </p>
-<p>You may <a href={URL}>review this Bug</a>.</p>
+<p>您可以<a href={URL}>查看此缺陷</a>。</p>
 <!-- END: Bug -->
 
 <!-- BEGIN: Default_Subject -->
 <p>已分配-{OBJECT}</p>
 <!-- END: Default_Subject -->
 <!-- BEGIN: Default -->
-<p><b>{ASSIGNER}</b> has assigned a(n) {OBJECT} to <b>{ASSIGNED_USER}</b>.</p>
-<p>You may <a href={URL}>review this {OBJECT}</a>.</p>
+<p><b>{ASSIGNER}</b> 已将一个{OBJECT}分配给 <b>{ASSIGNED_USER}</b>。</p>
+<p>您可以<a href={URL}>查看此{OBJECT}</a>。</p>
 <!-- END: Default -->
 
 <!-- BEGIN: Call_Subject -->
@@ -244,9 +244,9 @@ Bug 编号：{BUG_BUG_NUMBER}<br />
 </p>
 <!-- BEGIN: Call_Links -->
 <p>---</p>
-<p><a href={ACCEPT_URL}&accept_status=accept>Accept this call</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=tentative>Tentatively Accept this call</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=decline>Decline this call</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=accept&token={ACCEPT_TOKEN_ACCEPT}>Accept this call</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=tentative&token={ACCEPT_TOKEN_TENTATIVE}>Tentatively Accept this call</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=decline&token={ACCEPT_TOKEN_DECLINE}>Decline this call</a>.</p>
 <!-- END: Call_Links -->
 <!-- END: Call -->
 
@@ -254,7 +254,7 @@ Bug 编号：{BUG_BUG_NUMBER}<br />
 <p>电话-{CALL_SUBJECT}</p>
 <!-- END: CallSpecial_Subject -->
 <!-- BEGIN: CallSpecial -->
-<p><b>{ASSIGNER}</b> has assigned a Call to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> 已将一个电话分配给 <b>{ASSIGNED_USER}</b>。</p>
 <p>
 主题：{CALL_SUBJECT}<br/>
 状态：{CALL_STATUS}<br/>
@@ -262,7 +262,7 @@ Bug 编号：{BUG_BUG_NUMBER}<br />
 持续时间：{CALL_HOURS}h, {CALL_MINUTES}m<br/>
 描述：{CALL_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Call</a>.</p>
+<p>您可以<a href={URL}>查看此电话</a>。</p>
 <!-- END: CallSpecial -->
 
 <!-- BEGIN: CallReminder_Subject -->
@@ -280,7 +280,7 @@ Bug 编号：{BUG_BUG_NUMBER}<br />
 <p>营销活动-{CAMPAIGN_NAME}</p>
 <!-- END: Campaign_Subject -->
 <!-- BEGIN: Campaign -->
-<p><b>{ASSIGNER}</b> has assigned a Campaign to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> 已将一个营销活动分配给 <b>{ASSIGNED_USER}</b>。</p>
 <p>
 主题：{CAMPAIGN_NAME}<br/>
 金额：{CAMPAIGN_AMOUNT}<br/>
@@ -288,19 +288,19 @@ Bug 编号：{BUG_BUG_NUMBER}<br />
 状态：{CAMPAIGN_STATUS}<br/>
 描述：{CAMPAIGN_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Campaign</a>.</p>
+<p>您可以<a href={URL}>查看此营销活动</a>。</p>
 <!-- END: Campaign -->
 
 <!-- BEGIN: Quota_Subject -->
 <p>配额-{QUOTA_TIMEPERIOD}</p>
 <!-- END: Quota_Subject -->
 <!-- BEGIN: Quota -->
-<p><b>{ASSIGNER}</b> has assigned a Quota to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> 已将一个配额分配给 <b>{ASSIGNED_USER}</b>。</p>
 <p>
     金额：{QUOTA_AMOUNT}<br/>
     时限：{QUOTA_TIMEPERIOD}
 </p>
-<p>You may <a href={QUOTA_URL}>review this Quota assignment</a>.</p>
+<p>您可以<a href={QUOTA_URL}>查看此配额分配</a>。</p>
 <!-- END: Quota -->
 
 <!-- BEGIN: KBDocument_Subject -->
@@ -316,15 +316,15 @@ Bug 编号：{BUG_BUG_NUMBER}<br />
 状态: {KBDOCUMENT_STATUS}<br/>
 描述: {KBDOCUMENT_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Document</a>.</p>
+<p>您可以<a href={URL}>查看此文档</a>。</p>
 <!-- END: KBDocument -->
 
 <!-- BEGIN: Contract_Subject -->
 <p>合同-{CONTRACT_NAME}</p>
 <!-- END: Contract_Subject -->
 <!-- BEGIN: Contract-->
-<p><b>{ASSIGNER}</b> has assigned a Contract to <b>{ASSIGNED_USER}</b>.</p>
-<p>You may <a href={URL}>review this Contract</a>.</p>
+<p><b>{ASSIGNER}</b> 已将一个合同分配给 <b>{ASSIGNED_USER}</b>。</p>
+<p>您可以<a href={URL}>查看此合同</a>。</p>
 <!-- END:Contract-->
 
 <!-- BEGIN: ContractSpecial_Subject -->
@@ -332,5 +332,5 @@ Bug 编号：{BUG_BUG_NUMBER}<br />
 <!-- END: ContractSpecial_Subject -->
 <!-- BEGIN: ContractSpecial -->
 <p>您的合同：{CONTRACT_NAME} 将在 {CONTRACT_END_DATE} 到期。</p>
-<p>You may <a href={URL}>review this Contract</a>.</p>
+<p>您可以<a href={URL}>查看此合同</a>。</p>
 <!-- END:ContractSpecial-->

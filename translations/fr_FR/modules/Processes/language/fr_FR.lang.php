@@ -36,22 +36,22 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = [
 
     // Module naming
-    'LBL_LIST_FORM_TITLE' => 'Processes List',
+    'LBL_LIST_FORM_TITLE' => 'Liste des processus',
     'LBL_MODULE_NAME' => 'Processus',
     'LBL_MODULE_TITLE' => 'Processus',
-    'LBL_HOMEPAGE_TITLE' => 'My Processes',
-    'LNK_NEW_RECORD' => 'Create Process',
-    'LNK_LIST' => 'View Processes',
-    'LBL_SEARCH_FORM_TITLE' => 'Search Processes',
-    'LBL_NEW_FORM_TITLE' => 'New Process',
+    'LBL_HOMEPAGE_TITLE' => 'Mes processus',
+    'LNK_NEW_RECORD' => 'Créer un processus',
+    'LNK_LIST' => 'Afficher les processus',
+    'LBL_SEARCH_FORM_TITLE' => 'Rechercher des processus',
+    'LBL_NEW_FORM_TITLE' => 'Nouveau processus',
 
     // Rerun/dismiss confirmation messages (reference this module by name)
-    'LBL_RERUN_CONFIRMATION' => 'Are you sure you want to re-run this process from scratch? All existing items will be removed and the process will restart.',
-    'LBL_RERUN_SUCCESS' => 'Process has been re-queued and will restart from the beginning.',
-    'LBL_DISMISS_CONFIRMATION' => 'Are you sure you want to dismiss this process? This will remove it and all associated data.',
-    'LBL_DISMISS_SUCCESS' => 'Process dismissed successfully.',
+    'LBL_RERUN_CONFIRMATION' => 'Voulez-vous vraiment réexécuter ce processus depuis le début ? Tous les éléments existants seront supprimés et le processus redémarrera.',
+    'LBL_RERUN_SUCCESS' => 'Le processus a été remis en file d\'attente et redémarrera depuis le début.',
+    'LBL_DISMISS_CONFIRMATION' => 'Voulez-vous vraiment abandonner ce processus ? Il sera supprimé avec toutes les données associées.',
+    'LBL_DISMISS_SUCCESS' => 'Processus abandonné avec succès.',
 
     // Type footnotes
-    'LBL_TYPE_BACKGROUND_HELP' => 'This process runs in the background via the message queue worker. It processes items in batches and does not block the UI.',
-    'LBL_TYPE_IMMEDIATE_HELP' => 'This process runs immediately when triggered. It processes all items in a single request and may take longer for large datasets.',
+    'LBL_TYPE_BACKGROUND_HELP' => 'Ce processus s\'exécute en arrière-plan via le worker de la file de messages. Il traite les éléments par lots et ne bloque pas l\'interface.',
+    'LBL_TYPE_IMMEDIATE_HELP' => 'Ce processus s\'exécute immédiatement lorsqu\'il est déclenché. Il traite tous les éléments en une seule requête et peut prendre plus de temps pour les grands jeux de données.',
 ];

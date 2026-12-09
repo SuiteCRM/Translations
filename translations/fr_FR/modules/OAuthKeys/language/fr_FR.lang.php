@@ -43,8 +43,8 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_CONSKEY' => 'Consumer Key',
-    'LBL_CONSSECRET' => 'Consumer Secret',
+    'LBL_CONSKEY' => 'Clé consommateur',
+    'LBL_CONSSECRET' => 'Secret consommateur',
     'LBL_ASSIGNED_TO_ID' => 'Identifiant de l\'utilisateur assigné',
     'LBL_ASSIGNED_TO_NAME' => 'Utilisateur',
     'LBL_ID' => 'ID',
@@ -58,12 +58,12 @@ $mod_strings = array(
     'LBL_DESCRIPTION' => 'Description',
     'LBL_DELETED' => 'Supprimé',
     'LBL_NAME' => 'Nom Consumer Key',
-    'LBL_CREATED_USER' => 'Created By User',
+    'LBL_CREATED_USER' => 'Créé par l\'utilisateur',
     'LBL_MODIFIED_USER' => 'Modifié par l\'utilisateur',
     'LBL_LIST_NAME' => 'Clé',
-    'LBL_LIST_FORM_TITLE' => 'OAuth Keys',
-    'LBL_MODULE_NAME' => 'OAuth Keys',
-    'LBL_MODULE_TITLE' => 'OAuth Keys',
+    'LBL_LIST_FORM_TITLE' => 'Clés OAuth',
+    'LBL_MODULE_NAME' => 'Clés OAuth',
+    'LBL_MODULE_TITLE' => 'Clés OAuth',
     'LNK_NEW_RECORD' => 'Créer une Clé OAuth',
     'LNK_LIST' => 'Clés OAuth',
     'LBL_TOKENS' => 'Jetons',

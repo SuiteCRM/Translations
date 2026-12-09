@@ -83,7 +83,7 @@ $mod_strings = array(
     'LBL_RESPONSE_ANSWER'                                    => 'Réponse',
     'LBL_RESPONSE_CONTACT'                                   => 'Contact',
     'LBL_RESPONSE_TIME'                                      => 'Date',
-    'LBL_UNKNOWN_CONTACT'                                    => 'Unknown',
+    'LBL_UNKNOWN_CONTACT'                                    => 'Inconnu',
     'LBL_RESPONSE_COUNT'                                     => 'Nombre',
     'LBL_SUBMIT_TEXT'                                        => 'Publier',
     'LBL_SATISFIED_TEXT'                                     => 'Texte de satisfaction',
@@ -106,5 +106,5 @@ $mod_strings = array(
     'LBL_SUBMIT' => 'Envoyer',
     'LBL_STARS' => 'Votes',
     'LBL_SURVEY_CLOSE_RESPONSE' => 'Merci pour votre intérêt, mais cette enquête est maintenant terminée.',
-    'LBL_SURVEY_THANKS' => 'Thanks for completing this survey.',
+    'LBL_SURVEY_THANKS' => 'Merci d\'avoir répondu à cette enquête.',
 );

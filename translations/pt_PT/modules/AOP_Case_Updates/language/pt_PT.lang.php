@@ -73,6 +73,6 @@ $mod_strings = array(
     'LBL_CONTACT_NAME' => 'Contacto',
     'LBL_INTERNAL' => 'Atualização interna',
     'LBL_AOP_CASE_ATTACHMENTS' => 'Anexos: ',
-    'LBL_AUTHOR' => 'Author',
-    'LBL_SOURCE' => 'Source'
+    'LBL_AUTHOR' => 'Autor',
+    'LBL_SOURCE' => 'Origem'
 );

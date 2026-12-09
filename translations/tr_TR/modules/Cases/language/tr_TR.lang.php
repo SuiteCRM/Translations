@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Ek dosyalar:',
 
     'LBL_AOP_CASE_EVENTS' => 'Destek kaydı işlemleri',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Destek kaydı ek dosyaları:',
     'LBL_ADD_CASE_FILE' => 'Dosya ekle',
     'LBL_REMOVE_CASE_FILE' => 'Dosyayı kaldır',
     'LBL_SELECT_CASE_DOCUMENT' => 'Belgeyi seçin',

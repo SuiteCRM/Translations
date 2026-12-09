@@ -56,7 +56,7 @@ $mod_strings = array(
     'LBL_SAVE_SEARCH_AS' => 'Zapisz filtr jako:',
     'LBL_ASCENDING' => 'Rosnąco',
     'LBL_DESCENDING' => 'Malejąco',
-    'LBL_MODIFY_CURRENT_FILTER' => 'Modify current filter',
+    'LBL_MODIFY_CURRENT_FILTER' => 'Zmodyfikuj bieżący filtr',
 
     'LBL_CREATED_BY' => 'Utworzone przez',
     'LBL_QUICK_FILTER' => 'Szybki filtr wyszukiwania',

@@ -53,7 +53,7 @@ $mod_strings = [
     'LBL_MODIFIED_NAME' => 'Geändert von Name',
     'LBL_CREATED' => 'Erstellt von:',
     'LBL_DESCRIPTION' => 'Beschreibung',
-    'LBL_DELETED' => 'Deleted',
+    'LBL_DELETED' => 'Gelöscht',
     'LBL_NAME' => 'Name',
     'LBL_CREATED_USER' => 'Erstellt von Benutzer:',
     'LBL_MODIFIED_USER' => 'Geändert von Benutzer',
@@ -76,7 +76,7 @@ $mod_strings = [
     'LBL_TYPE' => 'Typ',
     'LBL_CONNECTOR' => 'Schnittstelle',
     'LBL_REDIRECT_URI' => 'Weiterleitungs-URL',
-    'LBL_REDIRECT_URI_TYPE' => 'Redirect URI Type',
+    'LBL_REDIRECT_URI_TYPE' => 'Typ der Redirect-URI',
 
     'LBL_CLIENT_ID' => 'Kunden ID',
     'LBL_CLIENT_SECRET' => 'Kundengeheimnis',

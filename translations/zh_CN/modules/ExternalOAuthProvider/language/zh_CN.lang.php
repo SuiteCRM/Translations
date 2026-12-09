@@ -76,7 +76,7 @@ $mod_strings = [
     'LBL_TYPE' => '类型',
     'LBL_CONNECTOR' => '连接器',
     'LBL_REDIRECT_URI' => '跳转 URI',
-    'LBL_REDIRECT_URI_TYPE' => 'Redirect URI Type',
+    'LBL_REDIRECT_URI_TYPE' => '重定向 URI 类型',
 
     'LBL_CLIENT_ID' => '客户端 ID',
     'LBL_CLIENT_SECRET' => '客户端密钥',
@@ -103,7 +103,7 @@ $mod_strings = [
     'LNK_LIST_CREATE_NEW_PERSONAL' => '新建个人提供程序',
     'LNK_LIST_CREATE_NEW_GROUP' => '新建群组提供程序',
     'LNK_LIST_INBOUND_EMAILS' => '邮件接收账户',
-    'LNK_LIST_OUTBOUND_EMAILS' => 'Outbound Email Accounts',
+    'LNK_LIST_OUTBOUND_EMAILS' => '发件邮箱账户',
     'LNK_LIST_EXTERNAL_OAUTH_CONNECTION' => '外部 OAuth 连接',
 
     'LBL_OWNER' => '负责人',

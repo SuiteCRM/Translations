@@ -94,7 +94,7 @@ $mod_strings = array(
     'LBL_LIST_LAST_REV_DATE' => '改版日期',
     'LBL_LIST_VIEW_DOCUMENT' => '查看',
     'LBL_LIST_ACTIVE_DATE' => '发布日期',
-    'LBL_LIST_EXP_DATE' => 'Expiration Date',
+    'LBL_LIST_EXP_DATE' => '到期日期',
     'LBL_LIST_STATUS' => '状态',
 
     //document search form.

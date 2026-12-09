@@ -166,6 +166,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'فرصت‌ها',
     'LBL_CASES_SUBPANEL_TITLE' => 'خدمات',
     'LBL_BUGS_SUBPANEL_TITLE' => 'اشکالات',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'اسناد',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'سرنخ‌ها',
 
     'LBL_AOS_CONTRACTS' => 'قراردادها',
 

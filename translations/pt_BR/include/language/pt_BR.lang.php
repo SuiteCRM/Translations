@@ -1748,7 +1748,7 @@ $app_strings = array(
     'LBL_DISMISS' => 'Descartar',
     'LBL_DISMISS_INLINE_CONFIRM' => 'Descartar?',
     'LBL_DISMISS_ALL_INLINE_CONFIRM' => 'Descartar tudo?',
-    'LBL_DISMISS_ALL_DRAFTS_CONFIRM' => 'Dismiss all?',
+    'LBL_DISMISS_ALL_DRAFTS_CONFIRM' => 'Descartar tudo?',
     'NTC_DISMISS_CONFIRMATION' => 'Tem certeza de que deseja descartar este alerta?',
     'NTC_DISMISS_ALL_CONFIRMATION' => 'Tem certeza que deseja descartar todos os alertas?',
     'LBL_ALERT_DISMISS_SUCCESS' => 'Alerta descartado com sucesso',
@@ -2439,7 +2439,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Powered By SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Este programa é um software livre. Pode redistribuí-lo e/ou modificá-lo sob os termos da GNU Affero General Public License version 3, publicada pela Free Software Foundation, incluindo a permissão adicional estabelecida no cabeçalho do código fonte.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM é uma marca registrada da SuiteCRM Ltd. Todos os outros nomes de empresas e produtos podem ser marcas registradas das respectivas empresas às quais estão associados.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Redefinir senha',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Enviar email de confirmação de adesão',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Envio do e-mail de confirmação de adesão apenas para Contas/Contatos/Potenciais/Alvos',
@@ -2478,6 +2478,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'A Autenticação em Duas Etapas foi desabilitada',
     'LBL_FACTOR_AUTH_SUCCESS' => 'A Autenticação em Duas Etapas foi bem-sucedida',
     'LBL_FACTOR_AUTH_FAIL' => "Falha na Autenticação em Dois Fatores. Tente novamente.",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Muitos códigos incorretos. Tente novamente mais tarde.',
 
     'LBL_VERIFY_2FA' => 'Verificar Código',
     'LBL_TWO_FACTOR_AUTH' => 'Autenticação de Dois Fatores',
@@ -4475,6 +4476,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Não foi possível encontrar a revi
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Você tem certeza que deseja excluir esta revisão?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Documento não encontrado.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'Um ou mais documentos anexados foram excluídos e não podem ser enviados.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'Você não tem acesso a um ou mais anexos, portanto o e-mail não foi enviado.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'Este registro não pode ser descartado enquanto ainda estiver em andamento.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Falha ao descartar. Por favor, tente novamente.';
@@ -4508,6 +4510,6 @@ $app_list_strings['email_import_timeframe_start_dom'] = [
 
 $app_strings['LBL_NOT_AUTHORIZED'] = 'Não Autorizado';
 
-$app_strings['LBL_AUTOFILL_MISSING_RELATE_MODULE'] = 'Autofill failed: related module is not configured.';
-$app_strings['LBL_AUTOFILL_MISSING_RELATE_ID'] = 'Autofill failed: no related record selected.';
-$app_strings['LBL_AUTOFILL_MISSING_UPDATE_FIELDS'] = 'Autofill failed: no fields configured for update.';
+$app_strings['LBL_AUTOFILL_MISSING_RELATE_MODULE'] = 'Falha no preenchimento automático: o módulo relacionado não está configurado.';
+$app_strings['LBL_AUTOFILL_MISSING_RELATE_ID'] = 'Falha no preenchimento automático: nenhum registro relacionado selecionado.';
+$app_strings['LBL_AUTOFILL_MISSING_UPDATE_FIELDS'] = 'Falha no preenchimento automático: nenhum campo configurado para atualização.';

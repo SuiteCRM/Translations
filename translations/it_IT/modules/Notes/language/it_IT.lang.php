@@ -56,7 +56,7 @@ $mod_strings = array(
     'LBL_FILE_MIME_TYPE' => 'Tipo File',
     'LBL_FILE_URL' => 'URL del file',
     'LBL_FILENAME' => 'Allegato:',
-    'LBL_LEGACY_FILENAME' => 'Legacy Attachment:',
+    'LBL_LEGACY_FILENAME' => 'Allegato legacy:',
     'LBL_LEAD_ID' => 'ID Lead:',
     'LBL_LIST_CONTACT_NAME' => 'Contatto',
     'LBL_LIST_DATE_MODIFIED' => 'Ultima Modifica',
@@ -96,7 +96,7 @@ $mod_strings = array(
     'LBL_CREATED_BY' => 'Creato da',
     'LBL_MODIFIED_BY' => 'Modificato Da',
     'LBL_SEND_ANYWAYS' => 'Questo messaggio non ha un oggetto. Inviare/salvare lo stesso?',
-    'LBL_NOTE_INFORMATION' => 'OVERVIEW', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
+    'LBL_NOTE_INFORMATION' => 'PANORAMICA', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
     'LBL_MY_NOTES_DASHLETNAME' => 'Le mie note',
     'LBL_EDITLAYOUT' => 'Modifica Maschera' /*for 508 compliance fix*/,
     //For export labels

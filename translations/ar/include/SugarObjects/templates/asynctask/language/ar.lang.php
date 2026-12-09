@@ -63,46 +63,46 @@ $mod_strings = [
     // Async task field labels
     'LBL_DATA' => 'البيانات',
     'LBL_TYPE' => 'النوع',
-    'LBL_ESTIMATED_RUN_TIME' => 'Run time estimate',
+    'LBL_ESTIMATED_RUN_TIME' => 'الوقت المقدر للتشغيل',
     'LBL_STATUS' => 'الحالة',
-    'LBL_SERVICE_KEY' => 'Service Key',
-    'LBL_LAST_RUN_DATETIME' => 'Last Run',
+    'LBL_SERVICE_KEY' => 'مفتاح الخدمة',
+    'LBL_LAST_RUN_DATETIME' => 'آخر تشغيل',
     'LBL_ATTACHMENTS' => 'المرفقات',
-    'LBL_PHASE' => 'Phase',
+    'LBL_PHASE' => 'المرحلة',
     'LBL_OWNER' => 'المالك',
 
     // Progress field labels
-    'LBL_PROGRESS' => 'Progress',
-    'LBL_PROGRESS_PERCENT' => 'Percent',
+    'LBL_PROGRESS' => 'التقدم',
+    'LBL_PROGRESS_PERCENT' => 'النسبة المئوية',
     'LBL_PROGRESS_COMPLETED' => 'أُنجزت',
     'LBL_PROGRESS_FAILED' => 'فشل',
     'LBL_PROGRESS_PERCENT_TPL' => '{{fields.progress.attributes.percent|default:-}}% ({{fields.progress.attributes.completed|default:-}} successful, {{fields.progress.attributes.failed|default:-}} failed / {{fields.progress.attributes.total|default:-}} total)',
-    'LBL_PROGRESS_NOT_STARTED' => 'Not started',
-    'LBL_PROGRESS_QUEUING_TPL' => 'Queueing: {{fields.progress.attributes.total|default:0}} items enqueued',
+    'LBL_PROGRESS_NOT_STARTED' => 'لم تبدأ',
+    'LBL_PROGRESS_QUEUING_TPL' => 'قيد الإضافة إلى قائمة الانتظار: تمت إضافة {{fields.progress.attributes.total|default:0}} عنصر',
 
     // Action labels — button text (shared across modules)
-    'LBL_RETRY' => 'Retry',
-    'LBL_RERUN' => 'Re-run',
+    'LBL_RETRY' => 'إعادة المحاولة',
+    'LBL_RERUN' => 'إعادة التشغيل',
     'LBL_DISMISS' => 'تجاهل',
     'LBL_DELETE' => 'حذف',
-    'LBL_DELETE_COMPLETED_CONFIRMATION' => 'Are you sure you want to delete this completed task?',
-    'LBL_DELETE_COMPLETED_WITH_FAILURES_CONFIRMATION' => 'This task completed with failures. Deleting it will remove all task data including failed item details. Are you sure you want to proceed?',
-    'LBL_DELETE_FAILED_CONFIRMATION' => 'This task has failed. Deleting it will remove all task data including error details. Are you sure you want to proceed?',
+    'LBL_DELETE_COMPLETED_CONFIRMATION' => 'هل أنت متأكد من حذف هذه المهمة المكتملة؟',
+    'LBL_DELETE_COMPLETED_WITH_FAILURES_CONFIRMATION' => 'اكتملت هذه المهمة مع وجود إخفاقات. سيؤدي حذفها إلى إزالة جميع بيانات المهمة بما في ذلك تفاصيل العناصر الفاشلة. هل أنت متأكد من المتابعة؟',
+    'LBL_DELETE_FAILED_CONFIRMATION' => 'فشلت هذه المهمة. سيؤدي حذفها إلى إزالة جميع بيانات المهمة بما في ذلك تفاصيل الأخطاء. هل أنت متأكد من المتابعة؟',
 
     // Retry action messages (shared — generic phrasing)
-    'LBL_RETRY_CONFIRMATION' => 'Are you sure you want to retry? This will re-queue all failed items for processing.',
-    'LBL_RETRY_SUCCESS' => 'Failed items have been re-queued for processing.',
+    'LBL_RETRY_CONFIRMATION' => 'هل أنت متأكد من إعادة المحاولة؟ سيؤدي ذلك إلى إعادة وضع جميع العناصر الفاشلة في قائمة الانتظار للمعالجة.',
+    'LBL_RETRY_SUCCESS' => 'تمت إعادة وضع العناصر الفاشلة في قائمة الانتظار للمعالجة.',
 
     // Retry-failed action messages (shared)
-    'LBL_RETRY_FAILED' => 'Retry Failed',
-    'LBL_RETRY_FAILED_CONFIRMATION' => 'Are you sure you want to retry? This will re-queue all failed items for processing.',
-    'LBL_RETRY_FAILED_SUCCESS' => 'Failed items have been re-queued for processing.',
+    'LBL_RETRY_FAILED' => 'إعادة محاولة الفاشل',
+    'LBL_RETRY_FAILED_CONFIRMATION' => 'هل أنت متأكد من إعادة المحاولة؟ سيؤدي ذلك إلى إعادة وضع جميع العناصر الفاشلة في قائمة الانتظار للمعالجة.',
+    'LBL_RETRY_FAILED_SUCCESS' => 'تمت إعادة وضع العناصر الفاشلة في قائمة الانتظار للمعالجة.',
 
     // Capability flag field labels
-    'LBL_ALLOW_FAILURE_RETRY_ACTION' => 'Allow Failure Retry Action',
-    'LBL_ALLOW_FAILURE_RERUN_ACTION' => 'Allow Failure Rerun Action',
+    'LBL_ALLOW_FAILURE_RETRY_ACTION' => 'السماح بإجراء إعادة محاولة الفشل',
+    'LBL_ALLOW_FAILURE_RERUN_ACTION' => 'السماح بإجراء إعادة تشغيل الفشل',
 
     // Subpanel
-    'LBL_FAILED_ITEMS' => 'Failed Items',
-    'LBL_COMPLETED_ITEMS' => 'Completed Items',
+    'LBL_FAILED_ITEMS' => 'العناصر الفاشلة',
+    'LBL_COMPLETED_ITEMS' => 'العناصر المكتملة',
 ];

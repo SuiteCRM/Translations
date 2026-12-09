@@ -49,8 +49,8 @@ $mod_strings = array(
     'LNK_NEW_DOCUMENT' => 'إنشاء وثيقة',
     'LNK_DOCUMENT_LIST' => 'عرض الوثائق',
     'LBL_DOC_REV_HEADER' => 'مراجعات الوثيقة',
-    'LBL_NEW_REVISION' => 'Add Revision',
-    'LBL_FILENAME_REVISION_HINT' => 'Remove and replace this file to create a new revision.',
+    'LBL_NEW_REVISION' => 'إضافة مراجعة',
+    'LBL_FILENAME_REVISION_HINT' => 'أزل هذا الملف واستبدله لإنشاء مراجعة جديدة.',
     'LBL_SEARCH_FORM_TITLE' => 'بحث الوثائق',
     //vardef labels
     'LBL_NAME' => 'اسم الوثيقة',
@@ -166,6 +166,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'الفرص',
     'LBL_CASES_SUBPANEL_TITLE' => 'القضايا',
     'LBL_BUGS_SUBPANEL_TITLE' => 'أخطاء',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'الوثائق',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'مُهتمون',
 
     'LBL_AOS_CONTRACTS' => 'العقود',
 

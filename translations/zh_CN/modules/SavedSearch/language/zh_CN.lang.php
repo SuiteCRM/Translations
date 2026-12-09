@@ -56,7 +56,7 @@ $mod_strings = array(
     'LBL_SAVE_SEARCH_AS' => '保存筛选',
     'LBL_ASCENDING' => '升序',
     'LBL_DESCENDING' => '降序',
-    'LBL_MODIFY_CURRENT_FILTER' => 'Modify current filter',
+    'LBL_MODIFY_CURRENT_FILTER' => '修改当前筛选器',
 
     'LBL_CREATED_BY' => '创建人',
     'LBL_QUICK_FILTER' => '快速筛选',

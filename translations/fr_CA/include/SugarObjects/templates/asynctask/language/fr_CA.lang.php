@@ -63,46 +63,46 @@ $mod_strings = [
     // Async task field labels
     'LBL_DATA' => 'Données',
     'LBL_TYPE' => 'Type',
-    'LBL_ESTIMATED_RUN_TIME' => 'Run time estimate',
-    'LBL_STATUS' => 'Etat',
-    'LBL_SERVICE_KEY' => 'Service Key',
-    'LBL_LAST_RUN_DATETIME' => 'Last Run',
+    'LBL_ESTIMATED_RUN_TIME' => 'Durée d\'exécution estimée',
+    'LBL_STATUS' => 'Statut',
+    'LBL_SERVICE_KEY' => 'Clé de service',
+    'LBL_LAST_RUN_DATETIME' => 'Dernière exécution',
     'LBL_ATTACHMENTS' => 'Fichiers joints',
     'LBL_PHASE' => 'Phase',
-    'LBL_OWNER' => 'Owner',
+    'LBL_OWNER' => 'Propriétaire',
 
     // Progress field labels
-    'LBL_PROGRESS' => 'Progress',
-    'LBL_PROGRESS_PERCENT' => 'Percent',
+    'LBL_PROGRESS' => 'Progression',
+    'LBL_PROGRESS_PERCENT' => 'Pourcentage',
     'LBL_PROGRESS_COMPLETED' => 'Terminé',
     'LBL_PROGRESS_FAILED' => 'Échec',
     'LBL_PROGRESS_PERCENT_TPL' => '{{fields.progress.attributes.percent|default:-}}% ({{fields.progress.attributes.completed|default:-}} successful, {{fields.progress.attributes.failed|default:-}} failed / {{fields.progress.attributes.total|default:-}} total)',
-    'LBL_PROGRESS_NOT_STARTED' => 'Not started',
-    'LBL_PROGRESS_QUEUING_TPL' => 'Queueing: {{fields.progress.attributes.total|default:0}} items enqueued',
+    'LBL_PROGRESS_NOT_STARTED' => 'Non démarré',
+    'LBL_PROGRESS_QUEUING_TPL' => 'Mise en file d\'attente : {{fields.progress.attributes.total|default:0}} éléments ajoutés',
 
     // Action labels — button text (shared across modules)
-    'LBL_RETRY' => 'Retry',
-    'LBL_RERUN' => 'Re-run',
+    'LBL_RETRY' => 'Réessayer',
+    'LBL_RERUN' => 'Réexécuter',
     'LBL_DISMISS' => 'Rejeter',
     'LBL_DELETE' => 'Supprimer',
-    'LBL_DELETE_COMPLETED_CONFIRMATION' => 'Are you sure you want to delete this completed task?',
-    'LBL_DELETE_COMPLETED_WITH_FAILURES_CONFIRMATION' => 'This task completed with failures. Deleting it will remove all task data including failed item details. Are you sure you want to proceed?',
-    'LBL_DELETE_FAILED_CONFIRMATION' => 'This task has failed. Deleting it will remove all task data including error details. Are you sure you want to proceed?',
+    'LBL_DELETE_COMPLETED_CONFIRMATION' => 'Voulez-vous vraiment supprimer cette tâche terminée ?',
+    'LBL_DELETE_COMPLETED_WITH_FAILURES_CONFIRMATION' => 'Cette tâche s\'est terminée avec des échecs. Sa suppression effacera toutes les données de la tâche, y compris le détail des éléments en échec. Voulez-vous vraiment continuer ?',
+    'LBL_DELETE_FAILED_CONFIRMATION' => 'Cette tâche a échoué. Sa suppression effacera toutes les données de la tâche, y compris le détail des erreurs. Voulez-vous vraiment continuer ?',
 
     // Retry action messages (shared — generic phrasing)
-    'LBL_RETRY_CONFIRMATION' => 'Are you sure you want to retry? This will re-queue all failed items for processing.',
-    'LBL_RETRY_SUCCESS' => 'Failed items have been re-queued for processing.',
+    'LBL_RETRY_CONFIRMATION' => 'Voulez-vous vraiment réessayer ? Tous les éléments en échec seront remis en file d\'attente pour traitement.',
+    'LBL_RETRY_SUCCESS' => 'Les éléments en échec ont été remis en file d\'attente pour traitement.',
 
     // Retry-failed action messages (shared)
-    'LBL_RETRY_FAILED' => 'Retry Failed',
-    'LBL_RETRY_FAILED_CONFIRMATION' => 'Are you sure you want to retry? This will re-queue all failed items for processing.',
-    'LBL_RETRY_FAILED_SUCCESS' => 'Failed items have been re-queued for processing.',
+    'LBL_RETRY_FAILED' => 'Réessayer les échecs',
+    'LBL_RETRY_FAILED_CONFIRMATION' => 'Voulez-vous vraiment réessayer ? Tous les éléments en échec seront remis en file d\'attente pour traitement.',
+    'LBL_RETRY_FAILED_SUCCESS' => 'Les éléments en échec ont été remis en file d\'attente pour traitement.',
 
     // Capability flag field labels
-    'LBL_ALLOW_FAILURE_RETRY_ACTION' => 'Allow Failure Retry Action',
-    'LBL_ALLOW_FAILURE_RERUN_ACTION' => 'Allow Failure Rerun Action',
+    'LBL_ALLOW_FAILURE_RETRY_ACTION' => 'Autoriser l\'action de nouvelle tentative en cas d\'échec',
+    'LBL_ALLOW_FAILURE_RERUN_ACTION' => 'Autoriser l\'action de réexécution en cas d\'échec',
 
     // Subpanel
-    'LBL_FAILED_ITEMS' => 'Failed Items',
-    'LBL_COMPLETED_ITEMS' => 'Completed Items',
+    'LBL_FAILED_ITEMS' => 'Éléments en échec',
+    'LBL_COMPLETED_ITEMS' => 'Éléments terminés',
 ];

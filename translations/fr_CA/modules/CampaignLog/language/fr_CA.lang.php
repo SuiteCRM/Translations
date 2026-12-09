@@ -55,9 +55,9 @@ $mod_strings = array(
     'LBL_DELETED' => 'Supprimé',
     'LBL_MODULE_NAME' => 'Journal Campagne',
     'LBL_LIST_RECIPIENT_EMAIL' => 'Email Destinataire',
-    'LBL_LIST_TRACKER_URL' => 'Tracker Url',
+    'LBL_LIST_TRACKER_URL' => 'URL du tracker',
     'LBL_LIST_RECIPIENT_NAME' => 'Nom Destinataire',
-    'LBL_ARCHIVED' => 'Archived',
+    'LBL_ARCHIVED' => 'Archivé',
     'LBL_HITS' => 'Visites',
 
     'LBL_CAMPAIGN_NAME' => 'Nom :',
@@ -65,9 +65,9 @@ $mod_strings = array(
     'LBL_NAME' => 'Nom:',
     'LBL_INVITEE' => 'Contacts',
     'LBL_LIST_CAMPAIGN_NAME' => 'Campagne',
-    'LBL_LIST_STATUS' => 'Status',
+    'LBL_LIST_STATUS' => 'Statut',
     'LBL_LIST_TYPE' => 'Type',
-    'LBL_LIST_END_DATE' => 'End Date',
+    'LBL_LIST_END_DATE' => 'Date de fin',
     'LBL_DATE_ENTERED' => 'Date Entrée',
     'LBL_DATE_MODIFIED' => 'Date de modification',
     'LBL_MODIFIED' => 'Modifié par:',
@@ -95,7 +95,7 @@ $mod_strings = array(
     'LBL_MORE_INFO' => 'Plus d\'informations',
 
     'LBL_CAMPAIGNS' => 'Campagnes',
-    'LBL_LIST_MARKETING_NAME' => 'Marketing Name',
+    'LBL_LIST_MARKETING_NAME' => 'Nom du publipostage',
 
     'LBL_MARKETING_ID' => 'ID Marketing',
     'LBL_RELATED_NAME' => 'Nom Associé',

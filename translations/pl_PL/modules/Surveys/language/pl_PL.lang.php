@@ -106,5 +106,5 @@ $mod_strings = array(
     'LBL_SUBMIT' => 'Zapisz',
     'LBL_STARS' => 'Polubienia',
     'LBL_SURVEY_CLOSE_RESPONSE' => 'Dziękujemy za zainteresowanie, ale ta ankieta jest zamknięta.',
-    'LBL_SURVEY_THANKS' => 'Thanks for completing this survey.',
+    'LBL_SURVEY_THANKS' => 'Dziękujemy za wypełnienie tej ankiety.',
 );

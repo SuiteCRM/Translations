@@ -43,11 +43,11 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_NAME' => 'Job Name',
-    'LBL_EXECUTE_TIME' => 'Execute Time',
-    'LBL_SCHEDULER_ID' => 'Scheduler',
+    'LBL_NAME' => 'Nom de la tâche planifiée',
+    'LBL_EXECUTE_TIME' => 'Heure d\'exécution',
+    'LBL_SCHEDULER_ID' => 'Planificateur',
     'LBL_STATUS' => 'Statut',
-    'LBL_RESOLUTION' => 'Result',
+    'LBL_RESOLUTION' => 'Résultat',
     'LBL_MESSAGE' => 'Messages',
     'LBL_DATA' => 'Données du job',
     'LBL_REQUEUE' => 'Réessayer suite échec',

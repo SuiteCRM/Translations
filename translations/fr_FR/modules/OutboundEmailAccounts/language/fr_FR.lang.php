@@ -76,21 +76,21 @@ $mod_strings = array(
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Activités',
     'LBL_NEW_FORM_TITLE' => 'Nouveau comptes d\'E-mail sortant',
     'LBL_USERNAME' => 'Nom d\'utilisateur',
-    'LBL_PASSWORD' => 'Password',
+    'LBL_PASSWORD' => 'Mot de passe',
     'LBL_SMTP_SERVERNAME' => 'Nom du serveur SMTP',
     'LBL_SMTP_AUTH' => 'Authentification SMTP',
-    'LBL_SMTP_PORT' => 'SMTP Port',
+    'LBL_SMTP_PORT' => 'Port SMTP',
     'LBL_SMTP_PROTOCOL' => 'Protocole SMTP',
     'LBL_EDITVIEW_PANEL1' => 'Paramètres de compte',
     'LBL_OUTBOUND_CONFIGURATION' => 'Configuration sortante',
     'LBL_CONNECTION_CONFIGURATION' => 'Configuration du Serveur',
-    'LBL_CHANGE_PASSWORD' => 'Change password',
+    'LBL_CHANGE_PASSWORD' => 'Changer le mot de passe',
     'LBL_SEND_TEST_EMAIL' => 'Envoyer Des E-Mails De Test',
 
     // for outbound email dialog
-    'LBL_MISSING_DEFAULT_OUTBOUND_SMTP_SETTINGS' => 'The administrator has not yet configured the default outbound account. Unable to send test email.',
+    'LBL_MISSING_DEFAULT_OUTBOUND_SMTP_SETTINGS' => 'L\'administrateur n\'a pas encore configuré le compte sortant par défaut. Impossible d\'envoyer l\'e-mail de test.',
     'LBL_MAIL_SMTPAUTH_REQ' => 'Utiliser l\'authentification SMTP ?',
-    'LBL_MAIL_SMTPPASS' => 'Password',
+    'LBL_MAIL_SMTPPASS' => 'Mot de passe',
     'LBL_MAIL_SMTPPORT' => 'Port',
     'LBL_MAIL_SMTPSERVER' => 'Serveur',
     'LBL_MAIL_SMTPUSER' => 'Nom d\'utilisateur',
@@ -115,10 +115,10 @@ $mod_strings = array(
 
     'LBL_SECURITYGROUPS_SUBPANEL_TITLE' => 'Groupes de sécurité',
 
-    'LBL_OWNER' => 'Owner',
-    'LBL_OWNER_NAME' => 'Owner',
+    'LBL_OWNER' => 'Propriétaire',
+    'LBL_OWNER_NAME' => 'Propriétaire',
     'LBL_IS_DEFAULT' => 'Par défaut',
-    'LBL_IS_PERSONAL' => 'Is Personal',
+    'LBL_IS_PERSONAL' => 'Est personnel',
     'LBL_SET_AS_DEFAULT_BUTTON' => 'Définir par défaut',
 
     'LBL_AUTH_TYPE' => 'Type d\'authentification',
@@ -128,7 +128,7 @@ $mod_strings = array(
     'LBL_EXTERNAL_OAUTH_CONNECTION_NAME' => 'Connexion OAuth Externe',
     'LNK_EXTERNAL_OAUTH_CONNECTIONS' => 'Connexions OAuth Externe',
 
-    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_EXISTS' => 'System Outbound Email Account already exists. Please remove it before creating a new one.',
-    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_IS_NOT_GROUP' => 'When configuring the System Outbound account using OAuth, you must select a Group-Type External Oauth Connection',
-    'LBL_ERROR_OUTBOUND_EMAIL_CONNECTION_TYPE_MISMATCH' => 'When configuring the Outbound account using OAuth, you must select a External Oauth Connection the same type as the Outbound Email Account (Group or Personal)',
+    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_EXISTS' => 'Le compte e-mail sortant du système existe déjà. Veuillez le supprimer avant d\'en créer un nouveau.',
+    'LBL_ERROR_OUTBOUND_EMAIL_SYSTEM_IS_NOT_GROUP' => 'Lorsque vous configurez le compte sortant du système avec OAuth, vous devez sélectionner une connexion OAuth externe de type Groupe',
+    'LBL_ERROR_OUTBOUND_EMAIL_CONNECTION_TYPE_MISMATCH' => 'Lorsque vous configurez le compte sortant avec OAuth, vous devez sélectionner une connexion OAuth externe du même type que le compte e-mail sortant (Groupe ou Personnel)',
 );

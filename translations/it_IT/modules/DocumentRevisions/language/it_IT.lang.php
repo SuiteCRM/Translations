@@ -45,7 +45,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = array(
     //module
     'LBL_MODULE_NAME' => 'Revisione Documento',
-    'LBL_NEW_REVISION' => 'Add Revision',
+    'LBL_NEW_REVISION' => 'Aggiungi revisione',
 
     'LNK_NEW_DOCUMENT' => 'Nuovo Documento',
     'LNK_DOCUMENT_LIST' => 'Visualizza Documenti',
@@ -71,7 +71,7 @@ $mod_strings = array(
     //document revisions.
     'LBL_REV_LIST_REVISION' => 'Revisione',
     'LBL_REV_LIST_ENTERED' => 'Data Creazione',
-    'LBL_REV_LIST_CREATED' => 'Created by',
+    'LBL_REV_LIST_CREATED' => 'Creato da',
     'LBL_REV_LIST_LOG' => 'Dettagli Modifiche:',
     'LBL_REV_LIST_FILENAME' => 'File',
 

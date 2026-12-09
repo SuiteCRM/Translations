@@ -64,126 +64,127 @@ $mod_strings = [
     // Subpanel titles
     'LBL_HISTORY_SUBPANEL_TITLE' => 'Vezi istoric',
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Activitati',
-    'LBL_CALENDARACCOUNT_SUBPANEL_TITLE' => 'Calendar Accounts',
-    'LBL_MEETINGS_SUBPANEL_TITLE' => 'Synced Meetings',
+    'LBL_CALENDARACCOUNT_SUBPANEL_TITLE' => 'Conturi calendar',
+    'LBL_MEETINGS_SUBPANEL_TITLE' => 'Întâlniri sincronizate',
 
     // Import links
-    'LNK_IMPORT_CALENDARACCOUNT' => 'Import Calendar Accounts',
+    'LNK_IMPORT_CALENDARACCOUNT' => 'Importă conturi de calendar',
 
     // Additional menu links
-    'LNK_LIST_CREATE_NEW_GROUP' => 'Create New Group',
-    'LNK_LIST_CREATE_NEW_PERSONAL' => 'Create Personal Calendar Account',
-    'LNK_LIST_INBOUND_EMAILS' => 'Inbound Emails',
-    'LNK_LIST_OUTBOUND_EMAILS' => 'Outbound Emails',
+    'LNK_LIST_CREATE_NEW_GROUP' => 'Creează grup nou',
+    'LNK_LIST_CREATE_NEW_PERSONAL' => 'Creează cont personal de calendar',
+    'LNK_LIST_INBOUND_EMAILS' => 'E-mailuri primite',
+    'LNK_LIST_OUTBOUND_EMAILS' => 'E-mailuri trimise',
     'LNK_LIST_EXTERNAL_OAUTH_PROVIDERS' => 'Furnizori externi OAuth',
     'LNK_LIST_EXTERNAL_OAUTH_CONNECTIONS' => 'Conexiuni OAuth externe',
 
     // Basic module labels
-    'LBL_MODULE_NAME' => 'Calendar Accounts',
-    'LBL_MODULE_TITLE' => 'Calendar Accounts',
-    'LBL_LIST_FORM_TITLE' => 'Calendar Accounts List',
-    'LBL_SEARCH_FORM_TITLE' => 'Search Calendar Accounts',
-    'LBL_NEW_FORM_TITLE' => 'New Calendar Account',
-    'LBL_HOMEPAGE_TITLE' => 'My Calendar Accounts',
+    'LBL_MODULE_NAME' => 'Conturi calendar',
+    'LBL_MODULE_TITLE' => 'Conturi calendar',
+    'LBL_LIST_FORM_TITLE' => 'Listă conturi de calendar',
+    'LBL_SEARCH_FORM_TITLE' => 'Caută conturi de calendar',
+    'LBL_NEW_FORM_TITLE' => 'Cont de calendar nou',
+    'LBL_HOMEPAGE_TITLE' => 'Conturile mele de calendar',
 
     // Navigation links
-    'LNK_NEW_RECORD' => 'Create Calendar Account',
-    'LNK_LIST' => 'View Calendar Accounts',
+    'LNK_NEW_RECORD' => 'Creează cont de calendar',
+    'LNK_LIST' => 'Vizualizează conturile de calendar',
 
     // Standard fields
     'LBL_NAME' => 'Nume: ',
     'LBL_ID' => 'ID-ul',
     'LBL_TYPE' => 'Tip',
-    'LBL_SOURCE' => 'Calendar Source',
+    'LBL_SOURCE' => 'Sursă calendar',
 
     // OAuth2 Fields
-    'LBL_OAUTH_CONNECTION' => 'OAuth Connection',
-    'LBL_CONNECT_OAUTH' => 'Connect OAuth',
+    'LBL_OAUTH_CONNECTION' => 'Conexiune OAuth',
+    'LBL_CONNECT_OAUTH' => 'Conectează OAuth',
 
     // Basic Auth Fields
     'LBL_USERNAME' => 'Nume utilizator',
     'LBL_PASSWORD' => 'Parolă',
-    'LBL_SERVER_URL' => 'Server URL',
-    'LBL_TEST_CONNECTION' => 'Test Connection',
+    'LBL_SERVER_URL' => 'URL server',
+    'LBL_TEST_CONNECTION' => 'Testează conexiunea',
 
     // API Key Fields
-    'LBL_API_KEY' => 'API Key',
-    'LBL_API_ENDPOINT' => 'API Endpoint',
-    'LBL_VALIDATE_API' => 'Validate API',
+    'LBL_API_KEY' => 'Cheie API',
+    'LBL_API_ENDPOINT' => 'Endpoint API',
+    'LBL_VALIDATE_API' => 'Validează API',
 
     // Calendar User Fields
-    'LBL_CALENDAR_USER_ID' => 'Calendar User ID',
-    'LBL_CALENDAR_USER_NAME' => 'Calendar User',
-    'LBL_CALENDAR_USER' => 'Calendar User',
+    'LBL_CALENDAR_USER_ID' => 'ID utilizator calendar',
+    'LBL_CALENDAR_USER_NAME' => 'Utilizator calendar',
+    'LBL_CALENDAR_USER' => 'Utilizator calendar',
 
     // Auth Actions
-    'LBL_AUTH_ACTIONS' => 'Authentication Actions',
+    'LBL_AUTH_ACTIONS' => 'Acțiuni de autentificare',
 
     // Panel Labels
-    'LBL_SYNC_STATUS' => 'Sync Status',
+    'LBL_SYNC_STATUS' => 'Stare sincronizare',
 
     // Connection Status Fields
-    'LBL_LAST_CONNECTION_STATUS' => 'Test successful',
-    'LBL_LAST_CONNECTION_TEST' => 'Last Connection Test',
-    'LBL_LAST_SYNC_ATTEMPT_DATE' => 'Last Sync Attempt',
-    'LBL_LAST_SYNC_ATTEMPT_STATUS' => 'Sync Status',
-    'LBL_LAST_SYNC_ATTEMPT_MESSAGE' => 'Sync Message',
-    'LBL_LAST_SYNC_DATE' => 'Last Sync Date',
-    'LBL_EXTERNAL_CALENDAR_ID' => 'External Calendar ID',
-    'LBL_DUPLICATE_EXTERNAL_CALENDAR' => 'This external calendar is already connected to account',
+    'LBL_LAST_CONNECTION_STATUS' => 'Test reușit',
+    'LBL_LAST_CONNECTION_TEST' => 'Ultimul test de conexiune',
+    'LBL_LAST_SYNC_ATTEMPT_DATE' => 'Ultima încercare de sincronizare',
+    'LBL_LAST_SYNC_ATTEMPT_STATUS' => 'Stare sincronizare',
+    'LBL_LAST_SYNC_ATTEMPT_MESSAGE' => 'Mesaj sincronizare',
+    'LBL_LAST_SYNC_DATE' => 'Data ultimei sincronizări',
+    'LBL_EXTERNAL_CALENDAR_ID' => 'ID calendar extern',
+    'LBL_DUPLICATE_EXTERNAL_CALENDAR' => 'Acest calendar extern este deja conectat la contul',
 
     // Sync Actions
-    'LBL_SYNC_NOW' => 'Sync Now',
-    'LBL_SYNC_NOW_TITLE' => 'Synchronize this calendar account now',
-    'LBL_SYNC_NOW_CONFIRM' => 'Are you sure you want to sync this calendar account now?',
-    'LBL_NO_ACCOUNT_ID' => 'No calendar account ID provided',
-    'LBL_SYNCING' => 'Syncing...',
-    'LBL_NETWORK_ERROR' => 'Network error occurred while syncing the calendar account. Please try again.',
+    'LBL_SYNC_NOW' => 'Sincronizează acum',
+    'LBL_SYNC_NOW_TITLE' => 'Sincronizează acest cont de calendar acum',
+    'LBL_SYNC_NOW_CONFIRM' => 'Sigur doriți să sincronizați acest cont de calendar acum?',
+    'LBL_NO_ACCOUNT_ID' => 'Nu a fost furnizat niciun ID de cont de calendar',
+    'LBL_SYNCING' => 'Se sincronizează...',
+    'LBL_NETWORK_ERROR' => 'A apărut o eroare de rețea la sincronizarea contului de calendar. Vă rugăm să încercați din nou.',
     'LBL_UNKNOWN' => 'Necunoscut',
-    'LBL_NOW' => 'now',
-    'LBL_SYNC_SUCCESS' => 'Calendar synchronization completed successfully',
-    'LBL_SYNC_FAILED' => 'Sync failed',
-    'LBL_SYNC_FAILED_DEFAULT' => 'Calendar synchronization failed. Please check the logs for details.',
-    'LBL_SYNC_RESPONSE_ERROR' => 'An error occurred while processing the sync response. Please check the logs for details.',
-    'LBL_SYNC_IN_PROGRESS' => 'Sync already in progress. Please wait...',
-    'LBL_SYNC_IN_PROGRESS_MESSAGE' => 'Synchronizing calendar events. This may take a while...',
-    'LBL_PLEASE_WAIT' => 'Please Wait',
+    'LBL_NOW' => 'acum',
+    'LBL_SYNC_SUCCESS' => 'Sincronizarea calendarului s-a finalizat cu succes',
+    'LBL_SYNC_FAILED' => 'Sincronizarea a eșuat',
+    'LBL_SYNC_FAILED_DEFAULT' => 'Sincronizarea calendarului a eșuat. Verificați jurnalele pentru detalii.',
+    'LBL_SYNC_RESPONSE_ERROR' => 'A apărut o eroare la procesarea răspunsului de sincronizare. Verificați jurnalele pentru detalii.',
+    'LBL_SYNC_IN_PROGRESS' => 'Sincronizarea este deja în curs. Vă rugăm așteptați...',
+    'LBL_SYNC_IN_PROGRESS_MESSAGE' => 'Se sincronizează evenimentele din calendar. Aceasta poate dura ceva timp...',
+    'LBL_PLEASE_WAIT' => 'Vă rugăm așteptați',
     // Permission and validation messages
-    'LBL_NO_ACCESS' => 'You do not have permission to perform this action.',
-    'LBL_ALREADY_HAS_PERSONAL_ACCOUNT' => 'This user already has a personal calendar account.',
-    'LBL_ADMIN_ONLY_GROUP_ACCOUNT' => 'Only administrators can create group calendar accounts.',
+    'LBL_NO_ACCESS' => 'Nu aveți permisiunea de a efectua această acțiune.',
+    'LBL_ALREADY_HAS_PERSONAL_ACCOUNT' => 'Acest utilizator are deja un cont personal de calendar.',
+    'LBL_ADMIN_ONLY_GROUP_ACCOUNT' => 'Doar administratorii pot crea conturi de calendar de grup.',
+    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => 'Numai administratorii pot crea sau edita conturi de calendar pentru alți utilizatori.',
 
     // Authentication validation messages
-    'LBL_OAUTH_CONNECTION_REQUIRED' => 'Please select an OAuth connection first.',
-    'LBL_BASIC_AUTH_FIELDS_REQUIRED' => 'Please fill in all basic authentication fields (username, password, server URL).',
-    'LBL_API_KEY_REQUIRED' => 'Please enter an API key.',
-    'LBL_USING_SAVED_API_KEY' => 'Using previously saved API key.',
-    'LBL_UNKNOWN_AUTH_METHOD' => 'Unknown authentication method',
-    'LBL_SELECT_CALENDAR_SOURCE_FIRST' => 'Please select a calendar source first.',
+    'LBL_OAUTH_CONNECTION_REQUIRED' => 'Vă rugăm să selectați mai întâi o conexiune OAuth.',
+    'LBL_BASIC_AUTH_FIELDS_REQUIRED' => 'Vă rugăm să completați toate câmpurile de autentificare de bază (nume utilizator, parolă, URL server).',
+    'LBL_API_KEY_REQUIRED' => 'Vă rugăm să introduceți o cheie API.',
+    'LBL_USING_SAVED_API_KEY' => 'Se folosește cheia API salvată anterior.',
+    'LBL_UNKNOWN_AUTH_METHOD' => 'Metodă de autentificare necunoscută',
+    'LBL_SELECT_CALENDAR_SOURCE_FIRST' => 'Vă rugăm să selectați mai întâi o sursă de calendar.',
 
     // Connection test messages
     'LBL_CALENDAR' => 'Calendar',
     'LBL_SUCCESSFUL' => 'Terminare cu succes',
     'LBL_FAILED' => 'Eșuat',
-    'LBL_CONNECTION_TEST' => 'Connection Test',
+    'LBL_CONNECTION_TEST' => 'Test conexiune',
     'LBL_YES' => 'Da',
     'LBL_NO' => 'Nu',
-    'LBL_FOUND_CALENDARS' => 'Found {count} calendars.',
-    'LBL_CONNECTION_TEST_RESPONSE_ERROR' => 'An error occurred while processing the connection test response. Please check the logs for details.',
-    'LBL_CONNECTION_TEST_HTTP_ERROR' => 'Connection test failed with HTTP status',
-    'LBL_CONNECTION_NETWORK_ERROR' => 'Network error occurred while testing the calendar connection. Please try again.',
-    'LBL_CONNECTION_TEST_SUCCESS_MESSAGE' => 'Connection test completed successfully.<br>Your credentials are valid and the calendar is accessible.',
-    'LBL_DUPLICATE_CALENDAR_ERROR' => 'This calendar is already connected to account',
+    'LBL_FOUND_CALENDARS' => 'S-au găsit {count} calendare.',
+    'LBL_CONNECTION_TEST_RESPONSE_ERROR' => 'A apărut o eroare la procesarea răspunsului testului de conexiune. Verificați jurnalele pentru detalii.',
+    'LBL_CONNECTION_TEST_HTTP_ERROR' => 'Testul de conexiune a eșuat cu starea HTTP',
+    'LBL_CONNECTION_NETWORK_ERROR' => 'A apărut o eroare de rețea la testarea conexiunii la calendar. Vă rugăm să încercați din nou.',
+    'LBL_CONNECTION_TEST_SUCCESS_MESSAGE' => 'Testul de conexiune s-a finalizat cu succes.<br>Datele dvs. de autentificare sunt valide, iar calendarul este accesibil.',
+    'LBL_DUPLICATE_CALENDAR_ERROR' => 'Acest calendar este deja conectat la contul',
 
     // Authentication method error messages
-    'LBL_AUTH_METHOD_ERROR' => 'Error determining authentication method',
-    'LBL_AUTH_METHOD_PARSE_ERROR' => 'Error parsing authentication method response',
-    'LBL_AUTH_METHOD_GET_ERROR' => 'Error getting authentication method for source',
+    'LBL_AUTH_METHOD_ERROR' => 'Eroare la determinarea metodei de autentificare',
+    'LBL_AUTH_METHOD_PARSE_ERROR' => 'Eroare la analizarea răspunsului metodei de autentificare',
+    'LBL_AUTH_METHOD_GET_ERROR' => 'Eroare la obținerea metodei de autentificare pentru sursă',
 
     // Dialog labels
-    'LBL_NOTIFICATION' => 'Notification',
+    'LBL_NOTIFICATION' => 'Notificare',
     'LBL_CONFIRM' => 'Confirmă',
-    'LBL_ARE_YOU_SURE' => 'Are you sure?',
+    'LBL_ARE_YOU_SURE' => 'Sigur?',
 
     // Sync status enum translations
     'LBL_SYNC_STATUS_IN_PROGRESS' => 'În curs',
@@ -192,14 +193,14 @@ $mod_strings = [
     'LBL_SYNC_STATUS_ERROR' => 'Eroare',
 
     // Sync message enum translations
-    'LBL_SYNC_MSG_SYNC_COMPLETE' => 'All meetings synced.',
-    'LBL_SYNC_MSG_UP_TO_DATE' => 'No new meetings to sync.',
-    'LBL_SYNC_MSG_MEETINGS_FAILED' => 'Some meetings failed to sync. Check logs.',
-    'LBL_SYNC_MSG_SYNC_PARTIAL' => 'Some meetings synced. More pending due to limits.',
-    'LBL_SYNC_MSG_SYNC_ERROR' => 'Sync error. Check logs.',
-    'LBL_SYNC_MSG_TOKEN_EXPIRED' => 'Authentication token expired.',
-    'LBL_SYNC_MSG_CONNECTION_ERROR' => 'Connection error.',
-    'LBL_SYNC_MSG_CALENDAR_NOT_FOUND' => 'Calendar not found.',
+    'LBL_SYNC_MSG_SYNC_COMPLETE' => 'Toate întâlnirile au fost sincronizate.',
+    'LBL_SYNC_MSG_UP_TO_DATE' => 'Nu există întâlniri noi de sincronizat.',
+    'LBL_SYNC_MSG_MEETINGS_FAILED' => 'Unele întâlniri nu s-au sincronizat. Verificați jurnalele.',
+    'LBL_SYNC_MSG_SYNC_PARTIAL' => 'Unele întâlniri au fost sincronizate. Altele sunt în așteptare din cauza limitelor.',
+    'LBL_SYNC_MSG_SYNC_ERROR' => 'Eroare de sincronizare. Verificați jurnalele.',
+    'LBL_SYNC_MSG_TOKEN_EXPIRED' => 'Tokenul de autentificare a expirat.',
+    'LBL_SYNC_MSG_CONNECTION_ERROR' => 'Eroare de conexiune.',
+    'LBL_SYNC_MSG_CALENDAR_NOT_FOUND' => 'Calendarul nu a fost găsit.',
 
     // Relationship labels
     'LBL_MEETINGS' => 'Întâlniri',

@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'پیوست‌ها:',
 
     'LBL_AOP_CASE_EVENTS' => 'رویدادهای خدمات',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'پیوست‌های خدمات:',
     'LBL_ADD_CASE_FILE' => 'افزودن فایل',
     'LBL_REMOVE_CASE_FILE' => 'حذف فایل',
     'LBL_SELECT_CASE_DOCUMENT' => 'انتخاب سند',

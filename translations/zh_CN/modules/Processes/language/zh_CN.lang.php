@@ -36,22 +36,22 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = [
 
     // Module naming
-    'LBL_LIST_FORM_TITLE' => 'Processes List',
-    'LBL_MODULE_NAME' => 'Processes',
-    'LBL_MODULE_TITLE' => 'Processes',
-    'LBL_HOMEPAGE_TITLE' => 'My Processes',
-    'LNK_NEW_RECORD' => 'Create Process',
-    'LNK_LIST' => 'View Processes',
-    'LBL_SEARCH_FORM_TITLE' => 'Search Processes',
-    'LBL_NEW_FORM_TITLE' => 'New Process',
+    'LBL_LIST_FORM_TITLE' => '流程列表',
+    'LBL_MODULE_NAME' => '流程',
+    'LBL_MODULE_TITLE' => '流程',
+    'LBL_HOMEPAGE_TITLE' => '我的流程',
+    'LNK_NEW_RECORD' => '创建流程',
+    'LNK_LIST' => '查看流程',
+    'LBL_SEARCH_FORM_TITLE' => '搜索流程',
+    'LBL_NEW_FORM_TITLE' => '新建流程',
 
     // Rerun/dismiss confirmation messages (reference this module by name)
-    'LBL_RERUN_CONFIRMATION' => 'Are you sure you want to re-run this process from scratch? All existing items will be removed and the process will restart.',
-    'LBL_RERUN_SUCCESS' => 'Process has been re-queued and will restart from the beginning.',
-    'LBL_DISMISS_CONFIRMATION' => 'Are you sure you want to dismiss this process? This will remove it and all associated data.',
-    'LBL_DISMISS_SUCCESS' => 'Process dismissed successfully.',
+    'LBL_RERUN_CONFIRMATION' => '确定要从头重新运行此流程吗？所有现有项目将被移除，流程将重新启动。',
+    'LBL_RERUN_SUCCESS' => '流程已重新排队，并将从头开始运行。',
+    'LBL_DISMISS_CONFIRMATION' => '确定要忽略此流程吗？这将移除该流程及其所有关联数据。',
+    'LBL_DISMISS_SUCCESS' => '流程已成功忽略。',
 
     // Type footnotes
-    'LBL_TYPE_BACKGROUND_HELP' => 'This process runs in the background via the message queue worker. It processes items in batches and does not block the UI.',
-    'LBL_TYPE_IMMEDIATE_HELP' => 'This process runs immediately when triggered. It processes all items in a single request and may take longer for large datasets.',
+    'LBL_TYPE_BACKGROUND_HELP' => '此流程通过消息队列工作进程在后台运行。它分批处理项目，不会阻塞用户界面。',
+    'LBL_TYPE_IMMEDIATE_HELP' => '此流程在触发时立即运行。它在单个请求中处理所有项目，对于大型数据集可能耗时较长。',
 ];

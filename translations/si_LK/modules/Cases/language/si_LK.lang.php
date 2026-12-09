@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'ඇමුණුම්:',
 
     'LBL_AOP_CASE_EVENTS' => 'Case Events',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'නඩු ඇමුණුම්:',
     'LBL_ADD_CASE_FILE' => 'ගොනුව එක් කරන්න',
     'LBL_REMOVE_CASE_FILE' => 'ගොනුව ඉවත් කරන්න',
     'LBL_SELECT_CASE_DOCUMENT' => 'ලියවිල්ල තෝරන්න',

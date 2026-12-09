@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Կցված ֆայլեր',
 
     'LBL_AOP_CASE_EVENTS' => 'Case Events',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Գործին կցված ֆայլեր',
     'LBL_ADD_CASE_FILE' => 'Ավելացնել ֆայլ',
     'LBL_REMOVE_CASE_FILE' => 'Հեռացնել ֆայլը',
     'LBL_SELECT_CASE_DOCUMENT' => 'Ընտրել փաստաթուղթը',
