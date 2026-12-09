@@ -43,8 +43,8 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_CONSKEY' => 'Consumer Key',
-    'LBL_CONSSECRET' => 'Consumer Secret',
+    'LBL_CONSKEY' => 'Clave de consumidor',
+    'LBL_CONSSECRET' => 'Secreto de consumidor',
     'LBL_ASSIGNED_TO_ID' => 'Id de usuario asignado',
     'LBL_ASSIGNED_TO_NAME' => 'Usuario',
     'LBL_ID' => 'ID',
@@ -52,7 +52,7 @@ $mod_strings = array(
     'LBL_DATE_MODIFIED' => 'Fecha de Modificación',
     'LBL_MODIFIED' => 'Modificado Por',
     'LBL_MODIFIED_ID' => 'Modificado por Id',
-    'LBL_MODIFIED_NAME' => 'Modificado por Name',
+    'LBL_MODIFIED_NAME' => 'Nombre de quien modificó',
     'LBL_CREATED' => 'Creado Por',
     'LBL_CREATED_ID' => 'Creado Por Id',
     'LBL_DESCRIPTION' => 'Descripción',
@@ -61,9 +61,9 @@ $mod_strings = array(
     'LBL_CREATED_USER' => 'Creado por el Usuario',
     'LBL_MODIFIED_USER' => 'Modificado por el Usuario',
     'LBL_LIST_NAME' => 'Clave',
-    'LBL_LIST_FORM_TITLE' => 'OAuth Keys',
-    'LBL_MODULE_NAME' => 'OAuth Keys',
-    'LBL_MODULE_TITLE' => 'OAuth Keys',
+    'LBL_LIST_FORM_TITLE' => 'Claves OAuth',
+    'LBL_MODULE_NAME' => 'Claves OAuth',
+    'LBL_MODULE_TITLE' => 'Claves OAuth',
     'LNK_NEW_RECORD' => 'Crear Clave OAuth',
     'LNK_LIST' => 'Ver Claves OAuth',
     'LBL_TOKENS' => 'Tokens',
