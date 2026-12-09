@@ -969,12 +969,12 @@ $app_list_strings = array(
     'dom_meeting_accept_options' => array(
         'accept' => 'Kabul et',
         'decline' => 'Reddet',
-        'tentative' => 'Belki',
+        'tentative' => 'Belirsiz',
     ),
     'dom_meeting_accept_status' => array(
         'accept' => 'Onaylandı',
         'decline' => 'Reddedilmiş',
-        'tentative' => 'Kesin değil',
+        'tentative' => 'Belirsiz',
         'none' => 'Yok',
     ),
     'duration_intervals' => array(
