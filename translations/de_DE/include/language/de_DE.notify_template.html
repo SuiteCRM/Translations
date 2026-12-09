@@ -112,9 +112,9 @@ Besprechung URL: {MEETING_URL}
 </p>
 <!-- BEGIN: Meeting_Links -->
 <p>---</p>
-<p><a href={ACCEPT_URL}&accept_status=accept>Diese Besprechung annehmen</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=tentative>Diese Besprechung vorläufig annehmen</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=decline>Diese Besprechung ablehnen</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=accept&token={ACCEPT_TOKEN_ACCEPT}>Accept this meeting</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=tentative&token={ACCEPT_TOKEN_TENTATIVE}>Tentatively Accept this meeting</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=decline&token={ACCEPT_TOKEN_DECLINE}>Decline this meeting</a>.</p>
 <!-- END: Meeting_Links -->
 <!-- END: Meeting -->
 
@@ -236,9 +236,9 @@ Beschreibung: {CALL_DESCRIPTION}<br/>
 </p>
 <!-- BEGIN: Call_Links -->
 <p>---</p>
-<p><a href={ACCEPT_URL}&accept_status=accept>Diesen Anruf annehmen</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=tentative>Diesen Anruf vorläufig annehmen</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=decline>Diesen Anruf ablehnen</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=accept&token={ACCEPT_TOKEN_ACCEPT}>Accept this call</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=tentative&token={ACCEPT_TOKEN_TENTATIVE}>Tentatively Accept this call</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=decline&token={ACCEPT_TOKEN_DECLINE}>Decline this call</a>.</p>
 <!-- END: Call_Links -->
 <!-- END: Call -->
 
