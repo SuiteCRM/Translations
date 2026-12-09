@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => 'Department:',
     'LBL_DESCRIPTION' => 'รายละเอียด:',
     'LBL_DO_NOT_CALL' => 'ไม่โทร:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Documents',
     'LBL_DUPLICATE' => 'ลูกค้าเป้าหมายที่คล้ายกัน',
     'LBL_EMAIL_ADDRESS' => 'อีเมล:',
     'LBL_EMAIL_OPT_OUT' => 'เลือกไม่รับอีเมล์',
