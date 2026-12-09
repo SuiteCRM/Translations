@@ -152,7 +152,7 @@ $mod_strings = [
     'LBL_NO_ACCESS' => 'U bent niet gemachtigd om deze actie uit te voeren.',
     'LBL_ALREADY_HAS_PERSONAL_ACCOUNT' => 'Deze gebruiker heeft al een persoonlijk kalenderaccount.',
     'LBL_ADMIN_ONLY_GROUP_ACCOUNT' => 'Alleen beheerders kunnen accounts voor groepskalenderaccounts aanmaken.',
-    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => 'Only administrators can create or edit calendar accounts for other users.',
+    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => 'Alleen beheerders kunnen agenda-accounts voor andere gebruikers aanmaken of bewerken.',
 
     // Authentication validation messages
     'LBL_OAUTH_CONNECTION_REQUIRED' => 'Selecteer eerst een OAuth verbinding.',
