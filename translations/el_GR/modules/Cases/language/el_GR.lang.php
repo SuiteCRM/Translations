@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Συνημμένα:',
 
     'LBL_AOP_CASE_EVENTS' => 'Case Events',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Επισυνάψεις',
     'LBL_ADD_CASE_FILE' => 'Προσθήκη Αρχείου',
     'LBL_REMOVE_CASE_FILE' => 'Μετακίνηση Αρχείου',
     'LBL_SELECT_CASE_DOCUMENT' => 'Επιλογή εγγράφου',
