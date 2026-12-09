@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'Lista wielokrotnego wyboru',
     'COLUMN_TITLE_PRECISION' => 'Precyzja',
     'LBL_MODULE' => 'Moduł',
+    'LBL_RELATIONSHIP' => 'Zależności',
     'COLUMN_TITLE_MASS_UPDATE' => 'Aktualizacja masowa',
     'COLUMN_TITLE_IMPORTABLE' => 'Importowalne',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'Scal duplikaty',
