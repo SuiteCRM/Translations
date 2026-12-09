@@ -2462,6 +2462,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'दो-कारक प्रमाणीकरण अक्षम कर दिया गया था',
     'LBL_FACTOR_AUTH_SUCCESS' => 'दो-कारक प्रमाणीकरण सफल रहा',
     'LBL_FACTOR_AUTH_FAIL' => "दो-कारक प्रमाणीकरण विफल रहा। पुनः प्रयास करें।",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'बहुत अधिक गलत कोड। बाद में पुनः प्रयास करें।',
 
     'LBL_VERIFY_2FA' => 'कोड सत्यापित करें',
     'LBL_TWO_FACTOR_AUTH' => 'दो-कारक प्रमाणीकरण',
@@ -4459,6 +4460,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'हटाने के लिए �
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'क्या आप वाकई इस संशोधन को हटाना चाहते हैं?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'दस्तावेज़ नहीं मिला।';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'एक या अधिक संलग्न दस्तावेज़ हटा दिए गए हैं और उन्हें भेजा नहीं जा सकता है।';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'आपके पास एक या अधिक संलग्नकों तक पहुँच नहीं है, इसलिए ईमेल नहीं भेजा गया।';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'जब तक यह रिकॉर्ड प्रक्रियाधीन है, इसे खारिज नहीं किया जा सकता।';
 $app_strings['LBL_DISMISS_FAILED'] = 'बंद करने में विफल। कृपया पुनः प्रयास करें।';
