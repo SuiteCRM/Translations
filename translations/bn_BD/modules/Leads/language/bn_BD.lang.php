@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => 'Department:',
     'LBL_DESCRIPTION' => 'বর্ণনা:',
     'LBL_DO_NOT_CALL' => 'Do Not Call:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'নথি',
     'LBL_DUPLICATE' => 'Similar Leads',
     'LBL_EMAIL_ADDRESS' => 'ইমেল ঠিকানা:',
     'LBL_EMAIL_OPT_OUT' => 'Email Opt Out:',
