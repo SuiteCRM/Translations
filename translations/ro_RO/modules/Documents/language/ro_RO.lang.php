@@ -166,6 +166,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'Oportunități',
     'LBL_CASES_SUBPANEL_TITLE' => 'Cazuri',
     'LBL_BUGS_SUBPANEL_TITLE' => 'Erori',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Documente',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'Conversie',
 
     'LBL_AOS_CONTRACTS' => 'Contracte',
 
