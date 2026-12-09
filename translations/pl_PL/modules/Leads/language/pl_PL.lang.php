@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => 'Dział:',
     'LBL_DESCRIPTION' => 'Opis: ',
     'LBL_DO_NOT_CALL' => 'Nie dzwonić:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Dokumenty',
     'LBL_DUPLICATE' => 'Znaleziono rekord o podobnych danych',
     'LBL_EMAIL_ADDRESS' => 'Adres e-mail:',
     'LBL_EMAIL_OPT_OUT' => 'Rezygnacja z e-mail:',
