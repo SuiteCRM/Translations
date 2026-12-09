@@ -2216,7 +2216,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Powered By SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM 由 <a href="https://suitecrm.com/">SuiteCRM Ltd</a> 编写和组装。本程序按“原样”提供，不提供任何担保。基于 AGPLv3 授权。',
     'LBL_SUITE_DESC2' => 'This program is free software; you can redistribute it and/or modify it under the terms of the GNU Affero General Public License version 3 as published by the Free Software Foundation, including the additional permission set forth in the source code header.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM 是 SuiteCRM Ltd 的商标。所有其他公司和产品名称可能是其各自所属公司的商标。',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => '重置密码',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => '发送关于确认选择参加的电子邮件',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => '确认选择只接受客户/联系人/潜在顾客/潜在客户的邮件',
