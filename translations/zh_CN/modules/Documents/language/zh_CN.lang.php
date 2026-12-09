@@ -165,7 +165,7 @@ $mod_strings = array(
     'LBL_CASES_SUBPANEL_TITLE' => '客户反馈',
     'LBL_BUGS_SUBPANEL_TITLE' => 'Bugs',
     'LBL_DOCUMENTS_SUBPANEL_TITLE' => '文档',
-    'LBL_LEADS_SUBPANEL_TITLE' => '潜在客户',
+    'LBL_LEADS_SUBPANEL_TITLE' => '销售线索',
 
     'LBL_AOS_CONTRACTS' => '合同',
 );
