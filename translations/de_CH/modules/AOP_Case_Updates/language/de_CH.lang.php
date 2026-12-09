@@ -52,7 +52,7 @@ $mod_strings = array(
     'LBL_MODIFIED_NAME' => 'Geändert von Name',
     'LBL_CREATED' => 'Erstellt von:',
     'LBL_DESCRIPTION' => 'Beschreibung',
-    'LBL_DELETED' => 'Deleted',
+    'LBL_DELETED' => 'Gelöscht',
     'LBL_NAME' => 'Name',
     'LBL_CREATED_USER' => 'Erstellt von Benutzer:',
     'LBL_MODIFIED_USER' => 'Geändert von Benutzer',
@@ -73,6 +73,6 @@ $mod_strings = array(
     'LBL_CONTACT_NAME' => 'Kontakt',
     'LBL_INTERNAL' => 'Internes Update',
     'LBL_AOP_CASE_ATTACHMENTS' => 'Anlagen: ',
-    'LBL_AUTHOR' => 'Author',
-    'LBL_SOURCE' => 'Source'
+    'LBL_AUTHOR' => 'Autor',
+    'LBL_SOURCE' => 'Quelle'
 );
