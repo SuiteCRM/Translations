@@ -2438,7 +2438,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Basato su SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM è stato scritto e assemblato da <a href="https://salesagility.com">SalesAgility</a>. Il Programma è fornito COSI\' COM\'E\', senza garanzia alcuna. Distribuito con licenza AGPLv3.',
     'LBL_SUITE_DESC2' => 'Questo programma è software libero; potete ridistribuirlo e/o modificarlo secondo i termini della GNU Affero General Public License versione 3 così come pubblicata dalla Free Software Foundation, inclusa l\'autorizzazione aggiuntiva riportata nell\'intestazione del codice sorgente.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM è un marchio registrato di SalesAgility Ltd. Tutti gli altri nomi di società e di prodotto possono essere marchi registrati delle rispettive società a cui sono associati.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM è un marchio registrato di SuiteCRM Ltd. Tutti gli altri nomi di società e di prodotto possono essere marchi registrati delle rispettive società a cui sono associati.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Azzera Password',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Invia conferma Email Opt In',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Email di conferma delle scelte (solo per conti/contatti/prospettive/opportunità)',
@@ -2477,6 +2477,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'L\'autenticazione a due fattori è stata disabilitata',
     'LBL_FACTOR_AUTH_SUCCESS' => 'Autenticazione a due fattori riuscita',
     'LBL_FACTOR_AUTH_FAIL' => "Autenticazione a due fattori non riuscita. Riprova.",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Troppi codici errati. Riprova più tardi.',
 
     'LBL_VERIFY_2FA' => 'Verifica codice',
     'LBL_TWO_FACTOR_AUTH' => 'Autenticazione a due fattori',
@@ -4474,6 +4475,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Impossibile trovare la revisione de
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Vuoi davvero eliminare questa revisione?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Documento non trovato.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'Uno o più documenti allegati sono stati eliminati e non possono essere inviati.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'Non hai accesso a uno o più allegati, quindi l\'email non è stata inviata.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'Questo record non può essere ignorato finché è ancora in corso.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Impossibile ignorare. Riprova.';
