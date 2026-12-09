@@ -166,6 +166,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'Awon Anfaani',
     'LBL_CASES_SUBPANEL_TITLE' => 'Isele',
     'LBL_BUGS_SUBPANEL_TITLE' => 'Awon kokoro',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Awon iwe ase',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'Yorisi',
 
     'LBL_AOS_CONTRACTS' => 'Awon adehun',
 
