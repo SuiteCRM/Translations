@@ -2436,7 +2436,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Powered door SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM is geschreven en samengesteld door <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. Het programma wordt geleverd AS IS, zonder garantie. Licentie verkregen onder AGPLv3.',
     'LBL_SUITE_DESC2' => 'Dit programma is vrije software; u kunt het herdistribueren en/of aanpassen onder de voorwaarden van de GNU Affero General Public License, versie 3, zoals gepubliceerd door de Free Software Foundation, met inbegrip van de aanvullende machtiging uiteengezet in de koptekst van de bron-code.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is een handelsmerk van SuiteCRM Ltd<. Alle andere bedrijfs- en productnamen kunnen handelsmerken zijn van de betreffende bedrijven waarmee ze verbonden zijn.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is een handelsmerk van SuiteCRM Ltd. Alle andere bedrijfs- en productnamen kunnen handelsmerken zijn van de betreffende bedrijven waarmee ze verbonden zijn.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Reset wachtwoord',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Verzenden opt-in email bevestigen',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Opt-In E-mail verzenden alleen voor Accounts/contactpersonen/Leads/vooruitzichten bevestigen',
@@ -2475,6 +2475,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'Authenticatie in twee stappen is uitgeschakeld',
     'LBL_FACTOR_AUTH_SUCCESS' => 'Authenticatie in twee stappen is geslaagd',
     'LBL_FACTOR_AUTH_FAIL' => "Authenticatie in twee stappen mislukt. Probeer het opnieuw.",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Te veel onjuiste codes. Probeer het later opnieuw.',
 
     'LBL_VERIFY_2FA' => 'Verifieer code',
     'LBL_TWO_FACTOR_AUTH' => 'Authenticatie in twee stappen',
@@ -4472,6 +4473,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Kan de te verwijderen documentrevis
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Weet u zeker dat u deze revisie wil vewijderen?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Document niet gevonden.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'Een of meer bijgevoegde documenten zijn verwijderd en kunnen niet worden verzonden.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'U hebt geen toegang tot een of meer van de bijlagen, daarom is de e-mail niet verzonden.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'Dit record kan niet worden afgewezen terwijl het nog bezig is.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Afwijzen mislukt. Probeer het opnieuw.';
