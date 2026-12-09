@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => '部门：',
     'LBL_DESCRIPTION' => '说明',
     'LBL_DO_NOT_CALL' => '请勿致电：',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => '文档',
     'LBL_DUPLICATE' => '类似或重复',
     'LBL_EMAIL_ADDRESS' => '邮箱地址：',
     'LBL_EMAIL_OPT_OUT' => '拒收邮件：',
