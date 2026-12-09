@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => '부서:',
     'LBL_DESCRIPTION' => '상세설명:',
     'LBL_DO_NOT_CALL' => 'Do Not Call:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => '문서',
     'LBL_DUPLICATE' => '유사한 관심고객목록',
     'LBL_EMAIL_ADDRESS' => 'Email Address:',
     'LBL_EMAIL_OPT_OUT' => '이메일 송신 제외:',
