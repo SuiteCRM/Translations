@@ -2474,6 +2474,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'A autenticação de dois fatores foi desativada',
     'LBL_FACTOR_AUTH_SUCCESS' => 'A autenticação de dois fatores foi bem-sucedida',
     'LBL_FACTOR_AUTH_FAIL' => "Falha na autenticação de dois fatores. Tente novamente.",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Demasiados códigos incorretos. Tente novamente mais tarde.',
 
     'LBL_VERIFY_2FA' => 'Verificar código',
     'LBL_TWO_FACTOR_AUTH' => 'Autenticação de dois fatores',
@@ -4471,6 +4472,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Não foi possível encontrar a revi
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Tem a certeza de que pretende eliminar esta revisão?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Documento não encontrado.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'Um ou mais documentos anexados foram eliminados e não podem ser enviados.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'Não tem acesso a um ou mais anexos, pelo que o email não foi enviado.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'Este registo não pode ser descartado enquanto ainda estiver em curso.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Falha ao descartar. Tente novamente.';
