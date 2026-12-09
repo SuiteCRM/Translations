@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'Multi Pilih Daftar',
     'COLUMN_TITLE_PRECISION' => 'Presisi',
     'LBL_MODULE' => 'Module',
+    'LBL_RELATIONSHIP' => 'Hubungan',
     'COLUMN_TITLE_MASS_UPDATE' => 'Mass Update',
     'COLUMN_TITLE_IMPORTABLE' => 'Yg diimpor',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'Gabung Duplikat',
