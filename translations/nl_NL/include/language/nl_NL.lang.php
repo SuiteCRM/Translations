@@ -2213,7 +2213,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Powered door SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM is geschreven en samengesteld door <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. Het programma wordt geleverd AS IS, zonder garantie. Licentie verkregen onder AGPLv3.',
     'LBL_SUITE_DESC2' => 'Dit programma is vrije software; u kunt het herdistribueren en/of aanpassen onder de voorwaarden van de GNU Affero General Public License, versie 3, zoals gepubliceerd door de Free Software Foundation, met inbegrip van de aanvullende machtiging uiteengezet in de koptekst van de bron-code.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is een handelsmerk van SuiteCRM Ltd. Alle andere bedrijfs- en productnamen kunnen handelsmerken zijn van de betreffende bedrijven waarmee ze verbonden zijn.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Reset wachtwoord',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Verzenden opt-in email bevestigen',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Opt-In E-mail verzenden alleen voor Accounts/contactpersonen/Leads/vooruitzichten bevestigen',
