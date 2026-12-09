@@ -2434,7 +2434,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'بواسطة SugarCRM',
     'LBL_SUITE_DESC1' => 'تم تأليف SuiteCRM وتجميعه بواسطة <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. يتم توفير البرنامج كما هو، دون أي ضمان. مرخص بموجب AGPLv3.',
     'LBL_SUITE_DESC2' => 'هذا البرنامج مجاني؛ و يمكنك إعادة توزيعه و/أو التعديل عليه تحت شروط GNU Affero General Public الخاصة بترخيص الإصدار الثالث التي تم نشرها بواسطة مؤسسة البرامج المجانية.، بما في ذالك الإذن الإضافي المبينة في رأس شفرة المصدر.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM علامة تجارية لشركة SuiteCRM Ltd<. جميع أسماء الشركات والمنتجات الأخرى قد تكون علامات تجارية للشركات المالكة لها.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'إعادة تعيين كلمة المرور',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'إرسال تأكيد اشتراك البريد الإلكتروني',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'تأكيد اشتراك البريد الإلكتروني يتم إرساله فقط للحسابات/جهات الاتصال/قيادة/آفق',
@@ -2473,6 +2473,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'تم تعطيل المصادقة الثنائية',
     'LBL_FACTOR_AUTH_SUCCESS' => 'نجحت المصادقة الثنائية',
     'LBL_FACTOR_AUTH_FAIL' => "فشلت المصادقة الثنائية. حاول مرة أخرى.",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'رموز غير صحيحة كثيرة جدًا. حاول مرة أخرى لاحقًا.',
 
     'LBL_VERIFY_2FA' => 'التحقق من الرمز',
     'LBL_TWO_FACTOR_AUTH' => 'المصادقة الثنائية',
@@ -4470,6 +4471,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'تعذر العثور على مرا
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'هل أنت متأكد من حذف هذه المراجعة؟';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'لم يتم العثور على المستند.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'تم حذف مستند مرفق واحد أو أكثر ولا يمكن إرسالها.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'ليس لديك صلاحية الوصول إلى مرفق واحد أو أكثر، لذلك لم يتم إرسال البريد الإلكتروني.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'لا يمكن تجاهل هذا السجل أثناء قيد التنفيذ.';
 $app_strings['LBL_DISMISS_FAILED'] = 'فشل التجاهل. الرجاء المحاولة مرة أخرى.';
