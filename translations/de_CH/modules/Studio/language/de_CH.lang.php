@@ -43,7 +43,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_EDIT_LAYOUT' => 'Edit Layout',
+    'LBL_EDIT_LAYOUT' => 'Layout bearbeiten',
     'LBL_EDIT_FIELDS' => 'Benutzerdefinierte Felder bearbeiten',
     'LBL_SELECT_FILE' => 'Datei auswählen',
     'LBL_MODULE_TITLE' => 'Studio',
@@ -53,15 +53,15 @@ $mod_strings = array(
     'LBL_FAILED_TO_SAVE' => 'Fehler beim Speichern',
     'LBL_CONFIRM_UNSAVE' => 'Änderungen werden nicht gespeichert. Möchten Sie wirklich fortfahren?',
     'LBL_PUBLISHING' => 'Veröffentlichen ...',
-    'LBL_PUBLISHED' => 'Published',
+    'LBL_PUBLISHED' => 'Veröffentlicht',
     'LBL_FAILED_PUBLISHED' => 'Fehler beim Veröffentlichen',
     'LBL_DROP_HERE' => '[Hierher ziehen]',
 
 //CUSTOM FIELDS
     'LBL_NAME' => 'Name',
-    'LBL_LABEL' => 'Label',
+    'LBL_LABEL' => 'Bezeichnung',
     'LBL_MASS_UPDATE' => 'Massenänderung',
-    'LBL_DEFAULT_VALUE' => 'Default Value',
+    'LBL_DEFAULT_VALUE' => 'Standardwert',
     'LBL_REQUIRED' => 'Erforderlich',
     'LBL_DATA_TYPE' => 'Typ:',
 
@@ -82,8 +82,8 @@ $mod_strings = array(
     'LBL_SW_MIGRATE_CUSTOMFIELDS' => 'Benutzerdefinierte Felder migrieren',
 
 // JS LABELS
-    'LBL_REBUILD_JAVASCRIPT_LANG_DESC_SHORT' => 'Rebuilds javascript versions of language files',
-    'LBL_REBUILD_JAVASCRIPT_LANG_DESC' => 'Removing javascript versions of language files, will rebuild when needed.',
+    'LBL_REBUILD_JAVASCRIPT_LANG_DESC_SHORT' => 'Erstellt JavaScript-Versionen der Sprachdateien neu',
+    'LBL_REBUILD_JAVASCRIPT_LANG_DESC' => 'Die JavaScript-Versionen der Sprachdateien werden entfernt und bei Bedarf neu erstellt.',
 
 
 //Manager Backups History
@@ -93,14 +93,14 @@ $mod_strings = array(
     'LBL_ED_CREATE_DROPDOWN' => 'Auswahlmenü erstellen',
     'LBL_DROPDOWN_NAME' => 'Auswahlmenü Name:',
     'LBL_DROPDOWN_LANGUAGE' => 'Auswahlmenü Sprache:',
-    'LBL_TABGROUP_LANGUAGE' => 'Language:',
+    'LBL_TABGROUP_LANGUAGE' => 'Sprache:',
 
 //END WIZARDS
 
 //DROP DOWN EDITOR
     'LBL_DD_DISPALYVALUE' => 'Wert anzeigen',
     'LBL_DD_DATABASEVALUE' => 'Datenbankwert',
-    'LBL_DD_ALL' => 'All',
+    'LBL_DD_ALL' => 'Alle',
 
 //BUTTONS
     'LBL_BTN_SAVE' => 'Speichern',
@@ -108,7 +108,7 @@ $mod_strings = array(
     'LBL_BTN_SAVEPUBLISH' => 'Speichern & Einspielen',
     'LBL_BTN_HISTORY' => 'Verlauf',
     'LBL_BTN_ADDROWS' => 'Zeilen hinzufügen',
-    'LBL_BTN_UNDO' => 'Undo',
+    'LBL_BTN_UNDO' => 'Rückgängig',
     'LBL_BTN_REDO' => 'Wiederholen',
     'LBL_BTN_ADDCUSTOMFIELD' => 'Benutzerdefiniertes Feld hinzufügen',
     'LBL_BTN_TABINDEX' => 'Reihenfolge der Reiter bearbeiten',
@@ -126,20 +126,20 @@ $mod_strings = array(
     'LBL_RENAME_TABS' => 'Module umbenennen',
 
 //ERRORS
-    'ERROR_INVALID_KEY_VALUE' => "Error: Invalid Key Value: [']",
+    'ERROR_INVALID_KEY_VALUE' => "Fehler: Ungültiger Schlüsselwert: [']",
 
 //SUGAR PORTAL
     'LBL_SAVE' => 'Speichern' /*for 508 compliance fix*/,
-    'LBL_UNDO' => 'Undo' /*for 508 compliance fix*/,
+    'LBL_UNDO' => 'Rückgängig' /*for 508 compliance fix*/,
     'LBL_REDO' => 'Wiederholen' /*for 508 compliance fix*/,
     'LBL_INLINE' => 'Inline' /*for 508 compliance fix*/,
     'LBL_DELETE' => 'Löschen' /*for 508 compliance fix*/,
-    'LBL_ADD_FIELD' => 'Add Field' /*for 508 compliance fix*/,
+    'LBL_ADD_FIELD' => 'Feld hinzufügen' /*for 508 compliance fix*/,
     'LBL_MAXIMIZE' => 'Maximieren' /*for 508 compliance fix*/,
     'LBL_MINIMIZE' => 'Minimieren' /*for 508 compliance fix*/,
     'LBL_PUBLISH' => 'Veröffentlichen' /*for 508 compliance fix*/,
     'LBL_ADDROWS' => 'Zeilen hinzufügen' /*for 508 compliance fix*/,
-    'LBL_ADDFIELD' => 'Add Field' /*for 508 compliance fix*/,
+    'LBL_ADDFIELD' => 'Feld hinzufügen' /*for 508 compliance fix*/,
     'LBL_EDIT' => 'Bearbeiten' /*for 508 compliance fix*/,
 
     'LBL_LANGUAGE_TOOLTIP' => 'Zu bearbeitende Sprache auswählen.',
