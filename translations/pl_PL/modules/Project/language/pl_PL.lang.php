@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Lista Zasobów',
     'LBL_REMOVE' => 'Usuń',
     'LBL_VIEW_DETAIL' => 'Zobacz szczegóły',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Użyj godzin urzędowania',
 
     'LBL_IMPORT_PROJECTS' => 'Importuj projekty',
 
