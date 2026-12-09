@@ -2423,7 +2423,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Propulsé par SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM a été écrit et assemblé par <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. Le programme est fourni TEL QUEL, sans garantie. Sous licence AGPLv3.',
     'LBL_SUITE_DESC2' => 'Ce programme est un logiciel libre ; vous pouvez le redistribuer et/ou le modifier sous les termes de la GNU Affero General Public License version 3 telle que publiée par la Free Software Foundation, y compris l’autorisation supplémentaire énoncée dans l’en-tête du code source.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM est une marque de SuiteCRM Ltd<. Tous les autres noms de sociétés et de produits peuvent être des marques déposées de leurs sociétés respectives.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Réinitialiser Mot de passe',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Envoyer Email Confirmation Inscription',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Email de Confirmation Inscription envoi uniquement pour les Comptes/Contacts/Prospects/Cibles',
@@ -2462,6 +2462,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'L\'authentification à deux facteurs a été désactivée',
     'LBL_FACTOR_AUTH_SUCCESS' => 'L\'authentification à deux facteurs a réussi',
     'LBL_FACTOR_AUTH_FAIL' => "L'authentification à deux facteurs a échoué. Réessayez.",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Trop de codes incorrects. Réessayez plus tard.',
 
     'LBL_VERIFY_2FA' => 'Vérifier le code',
     'LBL_TWO_FACTOR_AUTH' => 'Authentification à deux facteurs',
@@ -4459,6 +4460,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Impossible de trouver la révision 
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Voulez-vous vraiment supprimer cette révision?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Document introuvable.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'Un ou plusieurs documents joints ont été supprimés et ne peuvent pas être envoyés.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'Vous n\'avez pas accès à une ou plusieurs pièces jointes; le courriel n\'a donc pas été envoyé.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'Cet enregistrement ne peut pas être ignoré tant qu\'il est en cours.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Impossible d\'ignorer. Veuillez réessayer.';
