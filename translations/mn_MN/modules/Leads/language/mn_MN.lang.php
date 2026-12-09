@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => 'Хэлтэс:',
     'LBL_DESCRIPTION' => 'Тайлбар:',
     'LBL_DO_NOT_CALL' => 'Бүү Залга:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Баримтууд',
     'LBL_DUPLICATE' => 'Similar Leads',
     'LBL_EMAIL_ADDRESS' => 'Мэйл Хаяг:',
     'LBL_EMAIL_OPT_OUT' => 'Мэйл илгээж болохгүй:',
