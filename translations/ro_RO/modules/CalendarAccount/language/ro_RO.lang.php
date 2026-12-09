@@ -152,7 +152,7 @@ $mod_strings = [
     'LBL_NO_ACCESS' => 'Nu aveți permisiunea de a efectua această acțiune.',
     'LBL_ALREADY_HAS_PERSONAL_ACCOUNT' => 'Acest utilizator are deja un cont personal de calendar.',
     'LBL_ADMIN_ONLY_GROUP_ACCOUNT' => 'Doar administratorii pot crea conturi de calendar de grup.',
-    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => 'Only administrators can create or edit calendar accounts for other users.',
+    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => 'Numai administratorii pot crea sau edita conturi de calendar pentru alți utilizatori.',
 
     // Authentication validation messages
     'LBL_OAUTH_CONNECTION_REQUIRED' => 'Vă rugăm să selectați mai întâi o conexiune OAuth.',
