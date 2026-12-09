@@ -2431,7 +2431,7 @@ Dies ist das Muster eines importierten Dokuments, um den zu erwartenden Inhalt e
     'LBL_SUITE_POWERED_BY' => 'Powered by SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM wurde von <a href="https://suitecrm.com/">SuiteCRM Ltd</a> entwickelt und zusammengestellt. Das Programm wird OHNE MÄNGELGEWÄHR und ohne jegliche Garantie bereitgestellt. Lizenziert unter AGPLv3.',
     'LBL_SUITE_DESC2' => 'Dieses Programm ist freie Software; Sie können sie unter den Bedingungen der GNU Affero General Public License Version 3, wie sie von der Free Software Foundation veröffentlicht wurde, weiter verteilen und / oder anpassen, einschließlich der zusätzlichen Berechtigung, die im Quellcode-Header angegeben ist.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM ist eine Marke von SuiteCRM Ltd<. Alle anderen Firmen- und Produktnamen können Marken der jeweiligen Unternehmen sein, mit denen sie verbunden sind.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM ist eine Marke von SuiteCRM Ltd. Alle anderen Firmen- und Produktnamen können Marken der jeweiligen Unternehmen sein, mit denen sie verbunden sind.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Passwort zurücksetzen',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Bestätigungsemail für Opt-In senden',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Bestätigen Sie Opt-In E-Mail Versand nur für Konten/Kontakte/Leads/Interessenten',
@@ -2470,6 +2470,7 @@ Dies ist das Muster eines importierten Dokuments, um den zu erwartenden Inhalt e
     'LBL_FACTOR_AUTH_DISABLE' => 'Zwei-Faktor-Authentifizierung wurde deaktiviert',
     'LBL_FACTOR_AUTH_SUCCESS' => 'Zwei-Faktor-Authentifizierung war erfolgreich',
     'LBL_FACTOR_AUTH_FAIL' => "Zwei-Faktor-Authentifizierung fehlgeschlagen. Versuchen Sie es erneut.",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Zu viele falsche Codes. Versuchen Sie es später erneut.',
 
     'LBL_VERIFY_2FA' => 'Code verifizieren',
     'LBL_TWO_FACTOR_AUTH' => 'Zwei-Faktor-Authentifizierung',
@@ -4467,6 +4468,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Die zu löschende Dokumentrevision 
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Sind Sie sicher, dass Sie diese Revision löschen möchten?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Dokument nicht gefunden.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'Ein oder mehrere angehängte Dokumente wurden gelöscht und können nicht gesendet werden.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'Sie haben keinen Zugriff auf einen oder mehrere der Anhänge, daher wurde die E-Mail nicht gesendet.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'Dieser Datensatz kann nicht verworfen werden, solange er in Bearbeitung ist.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Verwerfen fehlgeschlagen. Bitte versuchen Sie es erneut.';
