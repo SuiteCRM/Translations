@@ -2438,7 +2438,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Creat de SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM a fost scris și asamblat de <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. Programul este furnizat ASA CUM ESTE, fără garanție. Licențiat sub AGPLv3.',
     'LBL_SUITE_DESC2' => 'SuiteCRM a fost scris și asamblat de <a href="https://salesagility. com"> SalesAgility </a>. Programul este furnizat ca atare, fără garanție. Licențiată în conformitate cu AGPLv3.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM este o marcă comercială a SuiteCRM Ltd<. Toate celelalte nume de companii și produse pot fi mărci comerciale ale companiilor respective cu care sunt asociate.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Resetare parolă',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Send Confirm Opt In Email',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Confirmați opțiunea Opt In a e-mailului numai pentru Conturi / Persoane de contact / Persoane / Perspective',
@@ -2477,6 +2477,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'Autentificarea în Doi Pași a fost dezactivată',
     'LBL_FACTOR_AUTH_SUCCESS' => 'Autentificarea în Doi Pași a reușit',
     'LBL_FACTOR_AUTH_FAIL' => "Autentificarea în Doi Pași a eșuat. Încercați din nou.",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Prea multe coduri incorecte. Încercați din nou mai târziu.',
 
     'LBL_VERIFY_2FA' => 'Verifică codul',
     'LBL_TWO_FACTOR_AUTH' => 'Autentificare în Doi Pași',
@@ -4474,6 +4475,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Nu se găsește revizia documentulu
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Sigur doriți să ștergeți această revizie?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Documentul nu a fost găsit.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'Unul sau mai multe documente atașate au fost șterse și nu pot fi trimise.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'Nu aveți acces la unul sau mai multe dintre atașamente, deci e-mailul nu a fost trimis.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'Această înregistrare nu poate fi închisă cât timp este încă în curs.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Închiderea a eșuat. Încercați din nou.';
