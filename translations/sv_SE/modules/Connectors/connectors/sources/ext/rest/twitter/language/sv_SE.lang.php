@@ -45,8 +45,8 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $connector_strings = array(
     //Vardef labels
     'LBL_LICENSING_INFO' => '<table border="0" cellspacing="1"><tr><th valign="top" width="35%" class="dataLabel">Information om Twitter-applikationen </th></tr>
-                                    <tr><td width="35%" class="dataLabel">Du måste skapa ett Twitter-utvecklarkonto och en applikation <a href=https://dev.twitter.com/>Registrera dig</a></td></tr></table>',
+                                    <tr><td width="35%" class="dataLabel">Du måste skapa ett Twitter-utvecklarkonto och en applikation <a href=https://dev.twitter.com/> Registrera dig</a></td></tr></table>',
     //Configuration labels
-    'consumer_key' => 'Konsument-nyckel',
+    'consumer_key' => 'Konsumentnyckel',
     'consumer_secret' => 'Konsumenthemlighet',
 );
