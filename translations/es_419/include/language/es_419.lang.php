@@ -2422,7 +2422,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Desarrollado por SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM ha sido escrito y ensamblado por <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. El programa se proporciona TAL CUAL, sin garantía. Con licencia AGPLv3.',
     'LBL_SUITE_DESC2' => 'Este programa es software libre; puede redistribuirlo y/o modificarlo bajo los términos de la GNU Affero General Public License versión 3 publicada por la Free Software Foundation, incluyendo el permiso adicional en la cabecera del código fuente.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM es una marca comercial de SuiteCRM Ltd. Todos los demás nombres de empresas y productos pueden ser marcas comerciales de las respectivas empresas con las que están asociados.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM es una marca registrada de SuiteCRM Ltd. Todos los demás nombres de empresas y productos pueden ser marcas registradas de las respectivas empresas con las que están asociados.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Restablecer Contraseña',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Enviar e-mail de confirmación de autorización',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Envío de correo de confirmación de autorización solo para Cuentas/Contactos/Clientes potenciales/Público objetivo',
@@ -2461,6 +2461,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'La autenticación en dos factores se ha desactivado',
     'LBL_FACTOR_AUTH_SUCCESS' => 'La autenticación en dos factores se ha completado correctamente',
     'LBL_FACTOR_AUTH_FAIL' => "Error en la autenticación en dos factores. Inténtalo de nuevo.",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Demasiados códigos incorrectos. Inténtelo de nuevo más tarde.',
 
     'LBL_VERIFY_2FA' => 'Verificar código',
     'LBL_TWO_FACTOR_AUTH' => 'Autenticación en dos factores',
@@ -4458,6 +4459,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'No se encuentra la revisión del do
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = '¿Seguro que deseas eliminar esta revisión?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Documento no encontrado.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'Uno o más documentos adjuntos han sido eliminados y no se pueden enviar.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'No tiene acceso a uno o más de los adjuntos, por lo que no se envió el correo.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'Este registro no se puede descartar mientras siga en curso.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Error al descartar. Inténtalo de nuevo.';
