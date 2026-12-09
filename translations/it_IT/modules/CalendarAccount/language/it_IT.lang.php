@@ -152,7 +152,7 @@ $mod_strings = [
     'LBL_NO_ACCESS' => 'Non hai il permesso di eseguire questa azione.',
     'LBL_ALREADY_HAS_PERSONAL_ACCOUNT' => 'Questo utente ha già un Account calendario personale.',
     'LBL_ADMIN_ONLY_GROUP_ACCOUNT' => 'Solo gli amministratori possono creare Account calendario di gruppo.',
-    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => 'Only administrators can create or edit calendar accounts for other users.',
+    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => 'Solo gli amministratori possono creare o modificare gli account calendario di altri utenti.',
 
     // Authentication validation messages
     'LBL_OAUTH_CONNECTION_REQUIRED' => 'Seleziona prima una connessione OAuth.',
