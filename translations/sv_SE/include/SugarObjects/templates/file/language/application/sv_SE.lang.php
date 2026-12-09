@@ -52,9 +52,9 @@ $app_list_strings = array(
 
     strtolower($object_name) . '_subcategory_dom' => array(
         '' => '',
-        'Marketing Collateral' => 'Marknad Collateral',
+        'Marketing Collateral' => 'Marknadsföringsmaterial',
         'Product Brochures' => 'Produktbroschyrer',
-        'FAQ' => 'FAQ',
+        'FAQ' => 'Vanliga frågor',
     ),
 
     strtolower($object_name) . '_status_dom' => array(
@@ -63,6 +63,6 @@ $app_list_strings = array(
         'FAQ' => 'Vanliga frågor',
         'Expired' => 'Utgången',
         'Under Review' => 'Under granskning',
-        'Pending' => 'Väntar',
+        'Pending' => 'Väntande',
     ),
 );
