@@ -2200,7 +2200,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Basiert auf SugarCRM Technik',
     'LBL_SUITE_DESC1' => 'SuiteCRM wurde von <a href="https://suitecrm.com/">SuiteCRM Ltd</a> entwickelt und zusammengestellt. Das Programm wird OHNE MÄNGELGEWÄHR und ohne jegliche Garantie bereitgestellt. Lizenziert unter AGPLv3.',
     'LBL_SUITE_DESC2' => 'Dieses Programm ist freie Software; Sie können sie unter den Bedingungen der GNU Affero General Public License Version 3, wie sie von der Free Software Foundation veröffentlicht wurde, weiter verteilen und / oder anpassen, einschließlich der zusätzlichen Berechtigung, die im Quellcode-Header angegeben ist.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM ist eine Marke von SuiteCRM Ltd. Alle anderen Firmen- und Produktnamen können Marken der jeweiligen Unternehmen sein, mit denen sie verbunden sind.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Zurücksetzen von Passwörtern',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Opt-in Bestätigungs-E-Mail senden',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Bestätigen Sie den Opt-In E-Mail Versand nur für Firmen/Kontakte/Leads/Interessenten',
