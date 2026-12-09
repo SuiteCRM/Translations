@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'زیادہ متعدد فہرست چنا',
     'COLUMN_TITLE_PRECISION' => 'درستي',
     'LBL_MODULE' => 'ماڈیول',
+    'LBL_RELATIONSHIP' => 'Relationship',
     'COLUMN_TITLE_MASS_UPDATE' => 'بڑے پیمانے پر تازہ کاری',
     'COLUMN_TITLE_IMPORTABLE' => 'قابل درآمد',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'نقلیں ملانا',
