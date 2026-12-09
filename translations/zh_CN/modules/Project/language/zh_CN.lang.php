@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => '计划安排列表',
     'LBL_REMOVE' => '删除',
     'LBL_VIEW_DETAIL' => '查看详情',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => '使用上班时间',
 
     'LBL_IMPORT_PROJECTS' => '导入项目',
 
