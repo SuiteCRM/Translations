@@ -2199,7 +2199,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Desarrollado por SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM ha sido escrito y ensamblado por <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. El programa se proporciona TAL CUAL, sin garantía. Con licencia AGPLv3.',
     'LBL_SUITE_DESC2' => 'Este programa es software libre; puede redistribuirlo y/o modificarlo bajo los términos de la GNU Affero General Public License versión 3 publicada por la Free Software Foundation, incluyendo el permiso adicional en la cabecera del código fuente.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM es una marca registrada de SuiteCRM Ltd. Todos los demás nombres de empresas y productos pueden ser marcas registradas de las respectivas empresas con las que están asociados.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Restablecer Contraseña',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Enviar e-mail de confirmación de autorización',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Envío de correo de confirmación de autorización solo para Cuentas/Contactos/Clientes potenciales/Público objetivo',
