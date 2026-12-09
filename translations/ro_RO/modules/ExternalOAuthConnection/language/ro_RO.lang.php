@@ -45,16 +45,16 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = [
 
     'LBL_ASSIGNED_TO_ID' => 'Id atribuit utilizatorului',
-    'LBL_ASSIGNED_TO_NAME' => 'Atrbuit lui',
+    'LBL_ASSIGNED_TO_NAME' => 'Atribuit lui',
     'LBL_ID' => 'ID-ul',
     'LBL_DATE_ENTERED' => 'Data intrare',
     'LBL_DATE_MODIFIED' => 'Data modificare',
     'LBL_MODIFIED' => 'Modificat de',
     'LBL_MODIFIED_NAME' => 'Modificat de Nume',
     'LBL_CREATED' => 'Creat de',
-    'LBL_DESCRIPTION' => 'Descriere: ',
+    'LBL_DESCRIPTION' => 'Descriere',
     'LBL_DELETED' => 'Șters',
-    'LBL_NAME' => 'Nume: ',
+    'LBL_NAME' => 'Nume',
     'LBL_CREATED_USER' => 'Creat de utilizator',
     'LBL_MODIFIED_USER' => 'Modificat de utilizator',
     'LBL_LIST_NAME' => 'Prenume',
@@ -69,7 +69,7 @@ $mod_strings = [
     'LNK_LIST' => 'Conexiuni OAuth externe',
     'LBL_SEARCH_FORM_TITLE' => 'Caută conexiuni OAuth externe',
     'LBL_HISTORY_SUBPANEL_TITLE' => 'Vezi istoric',
-    'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Activitati',
+    'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Activități',
     'LBL_NEW_FORM_TITLE' => 'Nouă conexiune OAuth externă',
 
     'LBL_LIST_DELETE' => 'Ștergeți',
