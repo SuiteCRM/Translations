@@ -152,7 +152,7 @@ $mod_strings = [
     'LBL_NO_ACCESS' => 'आपको यह कार्य करने की अनुमति नहीं है।',
     'LBL_ALREADY_HAS_PERSONAL_ACCOUNT' => 'इस उपयोगकर्ता के पास पहले से ही एक व्यक्तिगत कैलेंडर खाता है।',
     'LBL_ADMIN_ONLY_GROUP_ACCOUNT' => 'केवल प्रशासक ही समूह कैलेंडर खाते बना सकते हैं।',
-    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => 'Only administrators can create or edit calendar accounts for other users.',
+    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => 'केवल व्यवस्थापक ही अन्य उपयोगकर्ताओं के लिए कैलेंडर खाते बना या संपादित कर सकते हैं।',
 
     // Authentication validation messages
     'LBL_OAUTH_CONNECTION_REQUIRED' => 'कृपया पहले एक OAuth कनेक्शन चुनें।',
