@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Hulpmiddellijst',
     'LBL_REMOVE' => 'Verwijder',
     'LBL_VIEW_DETAIL' => 'Bekijk details',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Kantooruren gebruiken',
 
     'LBL_IMPORT_PROJECTS' => 'Importeer projecten',
 
