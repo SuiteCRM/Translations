@@ -43,11 +43,11 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_ASSIGNED_TO_ID' => 'Tilldelat användar-id',
+    'LBL_ASSIGNED_TO_ID' => 'Tilldelad användar-id',
     'LBL_ASSIGNED_TO_NAME' => 'Tilldelad till',
-    'LBL_ID' => 'ID',
-    'LBL_DATE_ENTERED' => 'Datum Skapad',
-    'LBL_DATE_MODIFIED' => 'Ändringsdatum',
+    'LBL_ID' => 'Id',
+    'LBL_DATE_ENTERED' => 'Skapat datum',
+    'LBL_DATE_MODIFIED' => 'Ändrat datum',
     'LBL_MODIFIED' => 'Ändrad av',
     'LBL_MODIFIED_NAME' => 'Ändrad av namn',
     'LBL_CREATED' => 'Skapad av',
@@ -60,9 +60,9 @@ $mod_strings = array(
     'LBL_EDIT_BUTTON' => 'Redigera',
     'LBL_REMOVE' => 'Ta bort',
     'LBL_LIST_FORM_TITLE' => 'Lista över ärendehändelser',
-    'LBL_MODULE_NAME' => 'Händelse event',
-    'LBL_MODULE_TITLE' => 'Händelse event',
-    'LBL_HOMEPAGE_TITLE' => 'Mina Ärendehändelser',
+    'LBL_MODULE_NAME' => 'Ärendehändelser',
+    'LBL_MODULE_TITLE' => 'Ärendehändelser',
+    'LBL_HOMEPAGE_TITLE' => 'Mina ärendehändelser',
     'LNK_NEW_RECORD' => 'Skapa ärendehändelser',
     'LNK_LIST' => 'Visa ärendehändelser',
     'LBL_SEARCH_FORM_TITLE' => 'Sök ärendehändelser',
