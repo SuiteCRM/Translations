@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'Listahan ng maramihang pagpili',
     'COLUMN_TITLE_PRECISION' => 'Katumpakan',
     'LBL_MODULE' => 'Modyul',
+    'LBL_RELATIONSHIP' => 'Relasyon',
     'COLUMN_TITLE_MASS_UPDATE' => 'Mass Update',
     'COLUMN_TITLE_IMPORTABLE' => 'Importable',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'Pagsamahin ang duplicate',
