@@ -115,9 +115,9 @@
 </p>
 <!-- BEGIN: Meeting_Links -->
 <p>---</p>
-<p><a href={ACCEPT_URL}&accept_status=accept>قبول هذا الاجتماع</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=tentative>قبول هذا الاجتماع مبدئياً</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=decline>رفض هذا الاجتماع</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=accept&token={ACCEPT_TOKEN_ACCEPT}>Accept this meeting</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=tentative&token={ACCEPT_TOKEN_TENTATIVE}>Tentatively Accept this meeting</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=decline&token={ACCEPT_TOKEN_DECLINE}>Decline this meeting</a>.</p>
 <!-- END: Meeting_Links -->
 <!-- END: Meeting -->
 
@@ -244,9 +244,9 @@
 </p>
 <!-- BEGIN: Call_Links -->
 <p>---</p>
-<p><a href={ACCEPT_URL}&accept_status=accept>قبول هذه المكالمة</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=tentative>قبول هذه المكالمة مبدئياً</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=decline>رفض هذه المكالمة</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=accept&token={ACCEPT_TOKEN_ACCEPT}>Accept this call</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=tentative&token={ACCEPT_TOKEN_TENTATIVE}>Tentatively Accept this call</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=decline&token={ACCEPT_TOKEN_DECLINE}>Decline this call</a>.</p>
 <!-- END: Call_Links -->
 <!-- END: Call -->
 
