@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Prisegtukai:',
 
     'LBL_AOP_CASE_EVENTS' => 'Atvejo įvykiai',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Bylų failai:',
     'LBL_ADD_CASE_FILE' => 'Pridėti failą',
     'LBL_REMOVE_CASE_FILE' => 'Pašalinti failą',
     'LBL_SELECT_CASE_DOCUMENT' => 'Pasirinkti dokumentą',
