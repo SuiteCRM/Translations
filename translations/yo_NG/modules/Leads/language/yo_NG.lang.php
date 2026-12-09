@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => 'Eka:',
     'LBL_DESCRIPTION' => 'Apejuwe:',
     'LBL_DO_NOT_CALL' => 'Ma ṣe pe:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Awon iwe ase',
     'LBL_DUPLICATE' => 'Itọsọna irufẹ',
     'LBL_EMAIL_ADDRESS' => 'Adiresi emaili:',
     'LBL_EMAIL_OPT_OUT' => 'Email Opt Out:',
