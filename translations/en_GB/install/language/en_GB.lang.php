@@ -135,7 +135,7 @@ $mod_strings = array(
     'ERR_URL_BLANK' => 'Provide the base URL for the SuiteCRM instance.',
     'ERR_UW_NO_UPDATE_RECORD' => 'Could not locate installation record of',
     'ERROR_MANIFEST_TYPE' => 'Manifest file must specify the package type.',
-    'ERROR_PACKAGE_TYPE' => 'Manifest file specifies an unrecognized package type',
+    'ERROR_PACKAGE_TYPE' => 'Manifest file specifies an unrecognised package type',
     'ERROR_VERSION_INCOMPATIBLE' => 'The uploaded file is not compatible with this version of SuiteCRM: ',
 
     'LBL_BACK' => 'Back',
@@ -504,7 +504,7 @@ $contact_user_link_guid',
     // Branding
 
     'LBL_WIZARD_SYSTEM_TITLE' => 'Branding',
-    'LBL_WIZARD_SYSTEM_DESC' => 'Provide your organization\'s name and logo in order to brand your SuiteCRM.',
+    'LBL_WIZARD_SYSTEM_DESC' => 'Provide your organisation\'s name and logo in order to brand your SuiteCRM.',
     'SYSTEM_NAME_WIZARD' => 'Name:',
     'SYSTEM_NAME_HELP' => 'This is the name that displays in the title bar of your browser.',
     'NEW_LOGO' => 'Select Logo:',
