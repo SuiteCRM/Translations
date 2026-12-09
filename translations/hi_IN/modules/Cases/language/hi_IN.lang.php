@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'संलग्नक:',
 
     'LBL_AOP_CASE_EVENTS' => 'केस घटनाक्रम',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'सभी का विस्तार',
     'LBL_ADD_CASE_FILE' => 'फ़ाइल जोड़ें',
     'LBL_REMOVE_CASE_FILE' => 'फ़ाइल निकालें',
     'LBL_SELECT_CASE_DOCUMENT' => 'सभी का विस्तार',
