@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Liste Ressources',
     'LBL_REMOVE' => 'Supprimer',
     'LBL_VIEW_DETAIL' => 'Retour à la Campagne',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Utiliser les heures de travail',
 
     'LBL_IMPORT_PROJECTS' => 'Importer des projets',
 
