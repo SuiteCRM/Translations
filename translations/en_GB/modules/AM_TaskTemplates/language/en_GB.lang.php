@@ -82,7 +82,7 @@ $mod_strings = array(
     'LBL_TASK_NUMBER' => 'Task Number',
     'LBL_ORDER_NUMBER' => 'Order ',
     'LBL_ESTIMATED_EFFORT' => 'Estimated Effort (hrs)',
-    'LBL_UTILIZATION' => 'Utilization (%)',
+    'LBL_UTILIZATION' => 'Utilisation (%)',
     'LBL_DURATION' => 'Duration (days)',
     'LBL_AM_TASKTEMPLATES_AM_PROJECTTEMPLATES_FROM_AM_PROJECTTEMPLATES_TITLE' => 'Project Templates',
 
