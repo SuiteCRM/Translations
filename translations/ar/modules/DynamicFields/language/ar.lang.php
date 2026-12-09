@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'قائمة اختيار متعددة',
     'COLUMN_TITLE_PRECISION' => 'الدقة',
     'LBL_MODULE' => 'نظام فرعي',
+    'LBL_RELATIONSHIP' => 'العلاقة',
     'COLUMN_TITLE_MASS_UPDATE' => 'تحديث جماعي',
     'COLUMN_TITLE_IMPORTABLE' => 'قابل للاستيراد',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'دمج التكرار',
