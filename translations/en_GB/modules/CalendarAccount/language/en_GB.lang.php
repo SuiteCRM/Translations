@@ -134,19 +134,19 @@ $mod_strings = [
 
     // Sync Actions
     'LBL_SYNC_NOW' => 'Sync Now',
-    'LBL_SYNC_NOW_TITLE' => 'Synchronize this calendar account now',
+    'LBL_SYNC_NOW_TITLE' => 'Synchronise this calendar account now',
     'LBL_SYNC_NOW_CONFIRM' => 'Are you sure you want to sync this calendar account now?',
     'LBL_NO_ACCOUNT_ID' => 'No calendar account ID provided',
     'LBL_SYNCING' => 'Syncing...',
     'LBL_NETWORK_ERROR' => 'Network error occurred while syncing the calendar account. Please try again.',
     'LBL_UNKNOWN' => 'Unknown',
     'LBL_NOW' => 'now',
-    'LBL_SYNC_SUCCESS' => 'Calendar synchronization completed successfully',
+    'LBL_SYNC_SUCCESS' => 'Calendar synchronisation completed successfully',
     'LBL_SYNC_FAILED' => 'Sync failed',
-    'LBL_SYNC_FAILED_DEFAULT' => 'Calendar synchronization failed. Please check the logs for details.',
+    'LBL_SYNC_FAILED_DEFAULT' => 'Calendar synchronisation failed. Please check the logs for details.',
     'LBL_SYNC_RESPONSE_ERROR' => 'An error occurred while processing the sync response. Please check the logs for details.',
     'LBL_SYNC_IN_PROGRESS' => 'Sync already in progress. Please wait...',
-    'LBL_SYNC_IN_PROGRESS_MESSAGE' => 'Synchronizing calendar events. This may take a while...',
+    'LBL_SYNC_IN_PROGRESS_MESSAGE' => 'Synchronising calendar events. This may take a while...',
     'LBL_PLEASE_WAIT' => 'Please Wait',
     // Permission and validation messages
     'LBL_NO_ACCESS' => 'You do not have permission to perform this action.',
