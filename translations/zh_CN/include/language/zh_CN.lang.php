@@ -2153,7 +2153,7 @@ $app_strings = array(
     'LBL_FIRST_INPUT_SEARCH_KEY' => '9',
 
     'ERR_CONNECTOR_NOT_ARRAY' => '连接器中的 {0} 配置不正确或无法使用。',
-    'ERR_SUHOSIN' => '',
+    'ERR_SUHOSIN' => '上传流被 Suhosin 阻止，请将 &quot;upload&quot; 添加到 suhosin.executor.include.whitelist（更多信息请参见 suitecrm.log）',
     'ERR_BAD_RESPONSE_FROM_SERVER' => '服务器未正确响应',
     'LBL_ACCOUNT_PRODUCT_QUOTE_LINK' => '报价',
     'LBL_ACCOUNT_PRODUCT_SALE_PRICE' => '成交单价',
