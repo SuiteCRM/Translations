@@ -46,9 +46,9 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = array(
     'LBL_BLANK' => ' ',
     'LBL_MODULE_NAME' => 'Chamadas',
-    'LBL_MODULE_TITLE' => 'Telefonemas: entrada',
-    'LBL_SEARCH_FORM_TITLE' => 'Pesquisar telefonemas',
-    'LBL_LIST_FORM_TITLE' => 'Listar telefonemas',
+    'LBL_MODULE_TITLE' => 'Chamadas: entrada',
+    'LBL_SEARCH_FORM_TITLE' => 'Pesquisar chamadas',
+    'LBL_LIST_FORM_TITLE' => 'Listar chamadas',
     'LBL_NEW_FORM_TITLE' => 'Marcar compromisso',
     'LBL_LIST_CLOSE' => 'Fechar',
     'LBL_LIST_SUBJECT' => 'Assunto',
@@ -109,7 +109,7 @@ $mod_strings = array(
     'LBL_MEMBER_OF' => 'Membro de',
     'LBL_HISTORY_SUBPANEL_TITLE' => 'Notas',
     'LBL_LIST_ASSIGNED_TO_NAME' => 'Atribuído a',
-    'LBL_LIST_MY_CALLS' => 'Meus telefonemas',
+    'LBL_LIST_MY_CALLS' => 'As minhas chamadas',
     'LBL_ASSIGNED_TO_NAME' => 'Atribuído a',
     'LBL_ASSIGNED_TO_ID' => 'Utilizador atribuído',
     'NOTICE_DURATION_TIME' => 'A duração tem de ser superior a 0',
@@ -135,7 +135,7 @@ $mod_strings = array(
     'LBL_REPEAT_PARENT_ID' => 'Repetir ID hospedeiro',
     'LBL_RECURRING_SOURCE' => 'Fonte recorrente',
 
-    'LBL_SYNCED_RECURRING_MSG' => 'Telefonema originado noutro sistema e sincronizado com o CRM. Para efetuar alterações, aceda ao telefonema no sistema original. As alterações efetuadas no sistema original podem ser sincronizadas com este registo.',
+    'LBL_SYNCED_RECURRING_MSG' => 'Chamada criada noutro sistema e sincronizada com o CRM. Para efetuar alterações, aceda à chamada no sistema original. As alterações efetuadas no sistema original podem ser sincronizadas com este registo.',
 
     // for reminders
     'LBL_REMINDERS' => 'Lembretes',
@@ -154,7 +154,7 @@ $mod_strings = array(
     'LBL_RESCHEDULE_ERROR1' => 'Selecione uma data válida',
     'LBL_RESCHEDULE_ERROR2' => 'Selecione um motivo',
     'LBL_RESCHEDULE_PANEL' => 'Reagendar',
-    'LBL_RESCHEDULE_HISTORY' => 'Histórico de tentativas de telefonemas',
+    'LBL_RESCHEDULE_HISTORY' => 'Histórico de tentativas de chamadas',
     'LBL_CANCEL' => 'Cancelar',
     'LBL_SAVE' => 'Guardar',
 
