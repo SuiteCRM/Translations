@@ -201,7 +201,7 @@ $mod_strings = array(
     'LBL_VCAL_PERIOD' => 'Período de tempo das atualizações vCal:',
     'LBL_IMPORT_MAX_RECORDS' => 'Importar — Número máximo de linhas:',
     'LBL_IMPORT_MAX_RECORDS_HELP' => 'Especifica quantas linhas são permitidas nos ficheiros importados.<br>Se o número de linhas num ficheiro importado for superior a este valor, o utilizador será alertado.<br>Se não for indicado um valor, será permitido um número ilimitado de linhas.',
-    'vCAL_HELP' => 'Utilize esta configuração para determinar o número de meses, por antecedência à data atual, para que seja publicada a informação de Disponível/Ocupado para telefonemas e reuniões.<BR>Para desligar a publicação Disponível/Ocupado, introduza "0". O mínimo é 1 mês e o máximo são 12 meses.',
+    'vCAL_HELP' => 'Utilize esta configuração para determinar o número de meses, por antecedência à data atual, para que seja publicada a informação de Disponível/Ocupado para chamadas e reuniões.<BR>Para desligar a publicação Disponível/Ocupado, introduza "0". O mínimo é 1 mês e o máximo são 12 meses.',
 
 // Wizard
     //Wizard Scenarios
