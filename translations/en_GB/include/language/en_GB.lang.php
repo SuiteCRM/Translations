@@ -818,7 +818,7 @@ $app_list_strings = array(
         '' => '',
         'queueing' => 'Queueing',
         'processing' => 'Processing',
-        'finalizing' => 'Finalizing',
+        'finalizing' => 'Finalising',
         'completed' => 'Completed',
     ],
 
@@ -1501,7 +1501,7 @@ $app_strings = array(
     'LBL_EMAIL_SETTINGS_FULL_SYNC' => 'Synchronise All Mail Accounts',
     'LBL_EMAIL_TEST_NOTIFICATION_SENT' => 'An email was sent to the specified email address using the provided outgoing mail settings. Please check to see if the email was received to verify the settings are correct.',
     'LBL_EMAIL_TEST_SEE_FULL_SMTP_LOG' => 'See full SMTP Log',
-    'LBL_EMAIL_SETTINGS_FULL_SYNC_WARN' => 'Perform a full synchronization?\nLarge mail accounts may take a few minutes.',
+    'LBL_EMAIL_SETTINGS_FULL_SYNC_WARN' => 'Perform a full synchronisation?\nLarge mail accounts may take a few minutes.',
     'LBL_EMAIL_SUBSCRIPTION_FOLDER_HELP' => 'Click the Shift key or the Ctrl key to select multiple folders.',
     'LBL_EMAIL_SETTINGS_GENERAL' => 'General',
     'LBL_EMAIL_SETTINGS_GROUP_FOLDERS_CREATE' => 'Create Group Folders',
@@ -1565,7 +1565,7 @@ $app_strings = array(
     'ERR_INVALID_EMAIL_ADDRESS' => 'not a valid email address.',
     'ERR_INVALID_FILE_REFERENCE' => 'Invalid File Reference',
     'ERR_NO_HEADER_ID' => 'This feature is unavailable in this theme.',
-    'ERR_NOT_ADMIN' => 'Unauthorized access to administration.',
+    'ERR_NOT_ADMIN' => 'Unauthorised access to administration.',
     'ERR_UNAUTHORIZED_PAGE_ACCESS' => 'You are not authorised to view this page. Please contact your system administrator.',
     'ERR_UNAUTHORIZED_PAGE_ACCESS_TO_HOME_PAGE' => 'You are not authorised to view this page. Redirecting to Home Page...',
     'ERR_MISSING_REQUIRED_FIELDS' => 'Missing required field:',
@@ -1758,7 +1758,7 @@ $app_strings = array(
     'LBL_DISMISS_SUCCESS' => 'Successfully Dismissed',
     'LBL_VERIFY' => 'Verify',
     'LBL_RESEND' => 'Resend',
-    'LBL_RECORD_DOES_NOT_EXIST' => 'Error retrieving record. This record may be deleted or you may not be authorized to view it.',
+    'LBL_RECORD_DOES_NOT_EXIST' => 'Error retrieving record. This record may be deleted or you may not be authorised to view it.',
     'LBL_PROFILE' => 'Profile',
     'LBL_PROFILE_EDIT' => 'Edit Profile',
     'LBL_MAILMERGE' => 'Mail Merge',
@@ -2022,7 +2022,7 @@ $app_strings = array(
     'NTC_WELCOME' => 'Welcome',
     'NTC_YEAR_FORMAT' => '(yyyy)',
     'WARN_UNSAVED_CHANGES' => 'You are about to leave this record without saving any changes you may have made to the record. Are you sure you want to navigate away from this record?',
-    'ERROR_NO_RECORD' => 'Error retrieving record. This record may be deleted or you may not be authorized to view it.',
+    'ERROR_NO_RECORD' => 'Error retrieving record. This record may be deleted or you may not be authorised to view it.',
     'LBL_TEMPLATE_CONFIRMATION' => 'Apply new Email Template? (This will override your current email body and subject field)',
     'WARN_BROWSER_VERSION_WARNING' => '<b>Warning:</b> Your browser version is no longer supported or you are using an unsupported browser.<p></p>The following browser versions are recommended:<p></p><ul><li>Internet Explorer 10 (compatibility view not supported)<li>Firefox 32.0<li>Safari 5.1<li>Chrome 37</ul>',
     'WARN_BROWSER_IE_COMPATIBILITY_MODE_WARNING' => '<b>Warning:</b> Your browser is in IE compatibility view which is not supported.',
@@ -2161,7 +2161,7 @@ $app_strings = array(
     'LBL_COPY_ADDRESS_FROM_LEFT' => 'Copy address from left:',
     'LBL_SAVE_AND_CONTINUE' => 'Save and Continue',
 
-    'LBL_SEARCH_HELP_TEXT' => '<p><br /><strong>Multiselect controls</strong></p><ul><li>Click on the values to select an attribute.</li><li>Ctrl-click&nbsp;to&nbsp;select multiple. Mac users use CMD-click.</li><li>To select all values between two attributes,&nbsp; click first value&nbsp;and then shift-click last value.</li></ul><p><strong>Advanced Search & Layout Options</strong><br><br>Using the <b>Saved Search & Layout</b> option, you can save a set of search parameters and/or a custom List View layout in order to quickly obtain the desired search results in the future. You can save an unlimited number of custom searches and layouts. All saved searches appear by name in the Saved Searches list, with the last loaded saved search appearing at the top of the list.<br><br>To customize the List View layout, use the Hide Columns and Display Columns boxes to select which fields to display in the search results. For example, you can view or hide details such as the record name, and assigned user, and assigned team in the search results. To add a column to List View, select the field from the Hide Columns list and use the left arrow to move it to the Display Columns list. To remove a column from List View, select it from the Display Columns list and use the right arrow to move it to the Hide Columns list.<br><br>If you save layout settings, you will be able to load them at any time to view the search results in the custom layout.<br><br>To save and update a search and/or layout:<ol><li>Enter a name for the search results in the <b>Save this search as</b> field and click <b>Save</b>.The name now displays in the Saved Searches list adjacent to the <b>Clear</b> button.</li><li>To view a saved search, select it from the Saved Searches list. The search results are displayed in the List View.</li><li>To update the properties of a saved search, select the saved search from the list, enter the new search criteria and/or layout options in the Advanced Search area, and click <b>Update</b> next to <b>Modify Current Search</b>.</li><li>To delete a saved search, select it in the Saved Searches list, click <b>Delete</b> next to <b>Modify Current Search</b>, and then click <b>OK</b> to confirm the deletion.</li></ol><p><strong>Tips</strong><br><br>By using the % as a wildcard operator you can make your search more broad. For example instead of just searching for results that equal "Apples" you could change your search to "Apples%" which would match all results that start with the word Apples but could contain other characters as well.</p>',
+    'LBL_SEARCH_HELP_TEXT' => '<p><br /><strong>Multiselect controls</strong></p><ul><li>Click on the values to select an attribute.</li><li>Ctrl-click&nbsp;to&nbsp;select multiple. Mac users use CMD-click.</li><li>To select all values between two attributes,&nbsp; click first value&nbsp;and then shift-click last value.</li></ul><p><strong>Advanced Search & Layout Options</strong><br><br>Using the <b>Saved Search & Layout</b> option, you can save a set of search parameters and/or a custom List View layout in order to quickly obtain the desired search results in the future. You can save an unlimited number of custom searches and layouts. All saved searches appear by name in the Saved Searches list, with the last loaded saved search appearing at the top of the list.<br><br>To customise the List View layout, use the Hide Columns and Display Columns boxes to select which fields to display in the search results. For example, you can view or hide details such as the record name, and assigned user, and assigned team in the search results. To add a column to List View, select the field from the Hide Columns list and use the left arrow to move it to the Display Columns list. To remove a column from List View, select it from the Display Columns list and use the right arrow to move it to the Hide Columns list.<br><br>If you save layout settings, you will be able to load them at any time to view the search results in the custom layout.<br><br>To save and update a search and/or layout:<ol><li>Enter a name for the search results in the <b>Save this search as</b> field and click <b>Save</b>.The name now displays in the Saved Searches list adjacent to the <b>Clear</b> button.</li><li>To view a saved search, select it from the Saved Searches list. The search results are displayed in the List View.</li><li>To update the properties of a saved search, select the saved search from the list, enter the new search criteria and/or layout options in the Advanced Search area, and click <b>Update</b> next to <b>Modify Current Search</b>.</li><li>To delete a saved search, select it in the Saved Searches list, click <b>Delete</b> next to <b>Modify Current Search</b>, and then click <b>OK</b> to confirm the deletion.</li></ol><p><strong>Tips</strong><br><br>By using the % as a wildcard operator you can make your search more broad. For example instead of just searching for results that equal "Apples" you could change your search to "Apples%" which would match all results that start with the word Apples but could contain other characters as well.</p>',
 
     //resource management
     'ERR_QUERY_LIMIT' => 'Error: Query limit of $limit reached for $module module.',
@@ -4316,10 +4316,10 @@ $app_strings['LBL_COLOR_PATRIARCH_PURPLE'] = 'Patriarch Purple';
 $app_strings['LBL_COLOR_VIOLET_PURPLE'] = 'Violet Purple';
 $app_strings['LBL_COLOR_PLUM'] = 'Plum';
 $app_strings['LBL_COLOR_LAVENDER'] = 'Lavender';
-$app_strings['LBL_COLOR_DIM_GRAY'] = 'Dim Gray';
-$app_strings['LBL_COLOR_GRAY'] = 'Gray';
-$app_strings['LBL_COLOR_DARK_GRAY'] = 'Dark Gray';
-$app_strings['LBL_COLOR_LIGHT_GRAY'] = 'Light Gray';
+$app_strings['LBL_COLOR_DIM_GRAY'] = 'Dim Grey';
+$app_strings['LBL_COLOR_GRAY'] = 'Grey';
+$app_strings['LBL_COLOR_DARK_GRAY'] = 'Dark Grey';
+$app_strings['LBL_COLOR_LIGHT_GRAY'] = 'Light Grey';
 $app_strings['LBL_COLOR_WHITE'] = 'White';
 
 $app_strings['LBL_BOLD'] = 'Bold';
@@ -4329,7 +4329,7 @@ $app_strings['LBL_UNDERLINE'] = 'Underline';
 $app_strings['LBL_STRIKETHROUGH'] = 'Strikethrough';
 $app_strings['LBL_FONT_FACE'] = 'Font Face';
 $app_strings['LBL_TEXT_SIZE'] = 'Text Size';
-$app_strings['LBL_TEXT_COLOR'] = 'Text Color';
+$app_strings['LBL_TEXT_COLOR'] = 'Text Colour';
 $app_strings['LBL_TEXT_HIGHLIGHT'] = 'Text Highlight';
 $app_strings['LBL_LINK'] = 'Link';
 $app_strings['LBL_UNORDERED_LIST'] = 'Unordered List';
@@ -4338,7 +4338,7 @@ $app_strings['LBL_QUOTE'] = 'Quote';
 $app_strings['LBL_UNQUOTE'] = 'Unquote';
 $app_strings['LBL_ALIGN'] = 'Align';
 $app_strings['LBL_ALIGN_LEFT'] = 'Left';
-$app_strings['LBL_ALIGN_CENTER'] = 'Center';
+$app_strings['LBL_ALIGN_CENTER'] = 'Centre';
 $app_strings['LBL_ALIGN_RIGHT'] = 'Right';
 $app_strings['LBL_JUSTIFY'] = 'Justify';
 $app_strings['LBL_TEXT_LEFT_TO_RIGHT'] = 'Text Direction: Left to Right';
@@ -4508,7 +4508,7 @@ $app_list_strings['email_import_timeframe_start_dom'] = [
     '0 days' => '0 Days',
 ];
 
-$app_strings['LBL_NOT_AUTHORIZED'] = 'Not authorized';
+$app_strings['LBL_NOT_AUTHORIZED'] = 'Not authorised';
 
 $app_strings['LBL_AUTOFILL_MISSING_RELATE_MODULE'] = 'Autofill failed: related module is not configured.';
 $app_strings['LBL_AUTOFILL_MISSING_RELATE_ID'] = 'Autofill failed: no related record selected.';
