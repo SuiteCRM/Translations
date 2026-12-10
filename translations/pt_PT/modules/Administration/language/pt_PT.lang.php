@@ -574,7 +574,7 @@ $mod_strings = array(
     'LBL_REPAIR_ROLES_DESC' => 'Reparar funções acrescentando todos os novos módulos que suportem controlos de acesso, adicionando igualmente quaisquer novos controlos de acesso a módulos existentes',
     'LBL_REPAIR_ROLES' => 'Reparar funções',
     'LBL_REPAIR_XSS' => 'Remover XSS',
-    'LBL_REPAIR_ACTIVITIES_DESC' => 'Reparar data final de atividade (Contactos Telefónicos, Reuniões).',
+    'LBL_REPAIR_ACTIVITIES_DESC' => 'Reparar data final de atividade (Chamadas, Reuniões).',
     'LBL_REPAIR_ACTIVITIES' => 'Reparar atividades',
 
     'LBL_ALL' => 'Tudo',
