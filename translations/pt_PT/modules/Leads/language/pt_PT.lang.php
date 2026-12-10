@@ -222,8 +222,8 @@ $mod_strings = array(
 
     'LBL_ACTIVITIES_MOVE' => 'Mover atividades para',
     'LBL_ACTIVITIES_COPY' => 'Copiar atividades para',
-    'LBL_ACTIVITIES_MOVE_HELP' => "Selecione o registo para o qual pretende mover as atividades da pista. Tarefas, telefonemas, reuniões, notas e emails serão movidos para o registo selecionado.",
-    'LBL_ACTIVITIES_COPY_HELP' => "Selecione o(s) registo(s) para o(s) qual(is) pretende copiar as atividades da pista. Novas tarefas, telefonemas, reuniões e notas serão criadas para cada registo selecionado. Os emails serão relacionados com os registos selecionados.",
+    'LBL_ACTIVITIES_MOVE_HELP' => "Selecione o registo para o qual pretende mover as atividades da pista. Tarefas, chamadas, reuniões, notas e emails serão movidos para o registo selecionado.",
+    'LBL_ACTIVITIES_COPY_HELP' => "Selecione o(s) registo(s) para o(s) qual(is) pretende copiar as atividades da pista. Novas tarefas, chamadas, reuniões e notas serão criadas para cada registo selecionado. Os emails serão relacionados com os registos selecionados.",
     //For export labels
     'LBL_CAMPAIGN_ID' => 'ID da campanha',
     'LBL_EDITLAYOUT' => 'Editar disposição' /*for 508 compliance fix*/,
