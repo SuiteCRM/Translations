@@ -48,6 +48,6 @@ $connector_strings = array(
                                     <tr><td width="35%" class="dataLabel">Du måste skapa en Facebook-applikation. Skaffa en <a href=https://developers.facebook.com/?ref=pf">här</a>  </td></tr></table>',
 
     //Configuration labels
-    'appid' => 'Facebook App ID ',
-    'secret' => 'Facebook-apphemlighet ',
+    'appid' => 'Facebook applikations-id ',
+    'secret' => 'Facebook applikationshemlighet ',
 );

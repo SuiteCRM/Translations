@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'רשימה לבחירה מרובה',
     'COLUMN_TITLE_PRECISION' => 'דיוק',
     'LBL_MODULE' => 'Module',
+    'LBL_RELATIONSHIP' => 'Relationship',
     'COLUMN_TITLE_MASS_UPDATE' => 'עדכון המוני',
     'COLUMN_TITLE_IMPORTABLE' => 'ניתן לייבוא',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'אחד רשומות כפולות',

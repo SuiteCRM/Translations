@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'Lista višestrukog odabira',
     'COLUMN_TITLE_PRECISION' => 'Precision',
     'LBL_MODULE' => 'Module',
+    'LBL_RELATIONSHIP' => 'Veza',
     'COLUMN_TITLE_MASS_UPDATE' => 'Mass Update',
     'COLUMN_TITLE_IMPORTABLE' => 'Importable',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'Dupliciraj spajanje',

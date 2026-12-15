@@ -76,7 +76,7 @@ $mod_strings = [
     'LBL_TYPE' => 'النوع',
     'LBL_CONNECTOR' => 'موصل',
     'LBL_REDIRECT_URI' => 'رابط إعادة التوجيه',
-    'LBL_REDIRECT_URI_TYPE' => 'Redirect URI Type',
+    'LBL_REDIRECT_URI_TYPE' => 'نوع عنوان إعادة التوجيه',
 
     'LBL_CLIENT_ID' => 'معرف العميل',
     'LBL_CLIENT_SECRET' => 'المفتاح السري للعميل',

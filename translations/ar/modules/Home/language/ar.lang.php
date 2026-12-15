@@ -183,12 +183,12 @@ $mod_strings = array(
     'LBL_REMOVE_ALL_RECURRENCES' => 'حذف كل التواترات',
     'LBL_CONFIRM_REMOVE' => 'هل أنت متأكد من رغبتك بإزالة السجل؟',
     
-    'LBL_MAINTAINER_SUITECRM' => 'SuiteCRM is written and maintained by SuiteCRM Ltd',
+    'LBL_MAINTAINER_SUITECRM' => 'SuiteCRM من تطوير وصيانة SuiteCRM Ltd',
     'LBL_CONTRIBUTOR_SUITECRM' => 'SuiteCRM - نظام علاقات العملاء مفتوح المصدر للعالم',
     'LBL_CONTRIBUTOR_SECURITY_SUITE' => 'SecuritySuite بواسطة جاسون إيغرز',
     'LBL_CONTRIBUTOR_JJW_GMAPS' => 'خرائط جوجل JWDesign بواسطة جفري والترز',
-    'LBL_CONTRIBUTOR_CONSCIOUS' => 'SuiteCRM Logo Design contributed by Conscious Solutions',
-    'LBL_CONTRIBUTOR_RESPONSETAP' => 'Contribution to SuiteCRM by ResponseTap',
+    'LBL_CONTRIBUTOR_CONSCIOUS' => 'تصميم شعار SuiteCRM بمساهمة من Conscious Solutions',
+    'LBL_CONTRIBUTOR_RESPONSETAP' => 'مساهمة في SuiteCRM من ResponseTap',
     'LBL_CONTRIBUTOR_GMBH' => 'حقول سير العمل المحسوبة مساهمة من diligent technology & business consulting GmbH',
 
     'LBL_LANGUAGE_ABOUT' => 'حول ترجمات SuiteCRM',
@@ -252,7 +252,7 @@ $mod_strings = array(
     'LBL_ELASTIC_SEARCH_DEFAULT' => 'لا توجد نتائج مطابقة لمعايير البحث الخاصة بك. حاول توسيع نطاق بحثك.',
 
     // Portal Labels
-    'LBL_AOP_DISABLED' => 'AOP is disabled, please enable via settings',
+    'LBL_AOP_DISABLED' => 'AOP معطل، الرجاء تفعيله من الإعدادات',
     'LBL_CREATE_PORTAL_USER_FAILED' => 'فشل إنشاء مستخدم البوابة',
     'LBL_ENABLE_PORTAL_USER_FAILED' => 'فشل تفعيل مستخدم البوابة',
     'LBL_DISABLE_PORTAL_USER_FAILED' => 'فشل تعطيل مستخدم البوابة',

@@ -36,34 +36,34 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = [
 
     // Module naming
-    'LBL_LIST_FORM_TITLE' => 'Migrations List',
-    'LBL_MODULE_NAME' => 'Migrations',
-    'LBL_MODULE_TITLE' => 'Migrations',
-    'LBL_HOMEPAGE_TITLE' => 'My Migrations',
-    'LNK_NEW_RECORD' => 'Create Migrations',
-    'LNK_LIST' => 'View Migrations',
-    'LBL_SEARCH_FORM_TITLE' => 'Search Migrations',
-    'LBL_NEW_FORM_TITLE' => 'New Migrations',
+    'LBL_LIST_FORM_TITLE' => 'Lista de migraciones',
+    'LBL_MODULE_NAME' => 'Migraciones',
+    'LBL_MODULE_TITLE' => 'Migraciones',
+    'LBL_HOMEPAGE_TITLE' => 'Mis migraciones',
+    'LNK_NEW_RECORD' => 'Crear migraciones',
+    'LNK_LIST' => 'Ver migraciones',
+    'LBL_SEARCH_FORM_TITLE' => 'Buscar migraciones',
+    'LBL_NEW_FORM_TITLE' => 'Nuevas migraciones',
 
     // Module-specific trigger action
-    'LBL_RUN_MIGRATION' => 'Run Migration',
-    'LBL_RUN_MIGRATION_CONFIRMATION' => 'Are you sure you want to run this migration?',
+    'LBL_RUN_MIGRATION' => 'Ejecutar migración',
+    'LBL_RUN_MIGRATION_CONFIRMATION' => '¿Está seguro de que desea ejecutar esta migración?',
 
     // Rerun/dismiss confirmation messages (reference this module by name)
-    'LBL_RERUN_CONFIRMATION' => 'Are you sure you want to re-run this migration from scratch? All existing items will be removed and the migration will restart.',
-    'LBL_RERUN_SUCCESS' => 'Migration has been re-queued and will restart from the beginning.',
-    'LBL_DISMISS_CONFIRMATION' => 'Are you sure you want to dismiss this migration task? This will remove it and all associated data.',
-    'LBL_DISMISS_SUCCESS' => 'Migration task dismissed successfully.',
+    'LBL_RERUN_CONFIRMATION' => '¿Está seguro de que desea volver a ejecutar esta migración desde cero? Se eliminarán todos los elementos existentes y la migración se reiniciará.',
+    'LBL_RERUN_SUCCESS' => 'La migración se ha vuelto a poner en cola y se reiniciará desde el principio.',
+    'LBL_DISMISS_CONFIRMATION' => '¿Está seguro de que desea descartar esta tarea de migración? Se eliminará junto con todos sus datos asociados.',
+    'LBL_DISMISS_SUCCESS' => 'Tarea de migración descartada correctamente.',
 
     // Type footnotes
-    'LBL_TYPE_BACKGROUND_HELP' => 'This migration runs in the background via the message queue worker. It processes items in batches and does not block the UI.',
-    'LBL_TYPE_IMMEDIATE_HELP' => 'This migration runs immediately when triggered. It processes all items in a single request and may take longer for large datasets.',
+    'LBL_TYPE_BACKGROUND_HELP' => 'Esta migración se ejecuta en segundo plano mediante el proceso de trabajo de la cola de mensajes. Procesa los elementos por lotes y no bloquea la interfaz.',
+    'LBL_TYPE_IMMEDIATE_HELP' => 'Esta migración se ejecuta inmediatamente al activarse. Procesa todos los elementos en una sola solicitud y puede tardar más con grandes volúmenes de datos.',
 
 
     // Messenger setup widget
-    'LBL_MESSENGER_SETUP' => 'Background Task Configuration',
-    'LBL_MESSENGER_SETUP_DESC1' => 'Migration tasks are processed in the background.',
-    'LBL_MESSENGER_SETUP_DESC2' => 'To ensure these tasks complete successfully, please ensure a Symfony Messenger worker is running.',
-    'LBL_MESSENGER_SETUP_DESC3' => 'Without an active worker, tasks will stay in a "Pending" state.',
-    'LBL_MESSENGER_SETUP_DOC_LINK' => 'View Setup Guide (Supervisor, systemd, Cron)',
+    'LBL_MESSENGER_SETUP' => 'Configuración de tareas en segundo plano',
+    'LBL_MESSENGER_SETUP_DESC1' => 'Las tareas de migración se procesan en segundo plano.',
+    'LBL_MESSENGER_SETUP_DESC2' => 'Para garantizar que estas tareas se completen correctamente, asegúrese de que haya un proceso de trabajo de Symfony Messenger en ejecución.',
+    'LBL_MESSENGER_SETUP_DESC3' => 'Sin un proceso de trabajo activo, las tareas permanecerán en estado "Pendiente".',
+    'LBL_MESSENGER_SETUP_DOC_LINK' => 'Ver guía de configuración (Supervisor, systemd, Cron)',
 ];

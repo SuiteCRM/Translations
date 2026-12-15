@@ -45,24 +45,24 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $app_list_strings = array(
     strtolower($object_name) . '_category_dom' => array(
         '' => '',
-        'Marketing' => 'Marketing',
+        'Marketing' => 'Mercadeo',
         'Knowledege Base' => 'Base de conocimientos',
         'Sales' => 'Ventas',
     ),
 
     strtolower($object_name) . '_subcategory_dom' => array(
         '' => '',
-        'Marketing Collateral' => 'Impresos de Marketing',
-        'Product Brochures' => 'Folletos de Producto',
-        'FAQ' => 'Preguntas Frecuentes',
+        'Marketing Collateral' => 'Material promocional',
+        'Product Brochures' => 'Folletos de productos',
+        'FAQ' => 'Preguntas frecuentes',
     ),
 
     strtolower($object_name) . '_status_dom' => array(
-        'Active' => 'Activas',
+        'Active' => 'Activo',
         'Draft' => 'Borrador',
-        'FAQ' => 'Preguntas Frecuentes',
+        'FAQ' => 'Preguntas frecuentes',
         'Expired' => 'Caducado',
-        'Under Review' => 'En Revisión',
+        'Under Review' => 'En revisión',
         'Pending' => 'Pendiente',
     ),
 );

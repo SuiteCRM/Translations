@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'マルチセレクトフィールド',
     'COLUMN_TITLE_PRECISION' => '精度',
     'LBL_MODULE' => 'Module',
+    'LBL_RELATIONSHIP' => '関係',
     'COLUMN_TITLE_MASS_UPDATE' => 'Mass Update',
     'COLUMN_TITLE_IMPORTABLE' => 'インポート可',
     'COLUMN_TITLE_DUPLICATE_MERGE' => '重複マージ',

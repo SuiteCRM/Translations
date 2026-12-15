@@ -76,7 +76,7 @@ $mod_strings = [
     'LBL_TYPE' => 'Typ',
     'LBL_CONNECTOR' => 'Konektor',
     'LBL_REDIRECT_URI' => 'Przekieruj URI',
-    'LBL_REDIRECT_URI_TYPE' => 'Redirect URI Type',
+    'LBL_REDIRECT_URI_TYPE' => 'Typ URI przekierowania',
 
     'LBL_CLIENT_ID' => 'Identyfikator klienta',
     'LBL_CLIENT_SECRET' => 'Tajny klucz klienta',

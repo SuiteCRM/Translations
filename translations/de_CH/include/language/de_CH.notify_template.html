@@ -42,48 +42,48 @@
 <p>SuiteCRM Angebot - {QUOTE_SUBJECT}</p>
 <!-- END: Quote_Subject -->
 <!-- BEGIN: Quote -->
-<p><b>{ASSIGNER}</b> has assigned a Quote to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> ein Angebot zugewiesen.</p>
 <p>
 Betreff: {QUOTE_SUBJECT}<br/>
 Status: {QUOTE_STATUS}<br/>
 Voraussichtliches Abschlussdatum: {QUOTE_CLOSEDATE}<br/>
 Beschreibung: {QUOTE_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Quote</a>.</p>
+<p>Sie können <a href={URL}>dieses Angebot prüfen</a>.</p>
 <!-- END: Quote -->
 
 <!-- BEGIN: Account_Subject -->
 <p>SuiteCRM-Konto - {ACCOUNT_NAME}</p>
 <!-- END: Account_Subject -->
 <!-- BEGIN: Account -->
-<p><b>{ASSIGNER}</b> has assigned an Account to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> eine Firma zugewiesen.</p>
 <p>
 Name: {ACCOUNT_NAME}<br/>
 Typ: {ACCOUNT_TYPE}<br/>
 Beschreibung: {ACCOUNT_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Account</a>.</p>
+<p>Sie können <a href={URL}>diese Firma prüfen</a>.</p>
 <!-- END: Account -->
 
 <!-- BEGIN: Case_Subject -->
 <p>SuiteCRM Fall - {CASE_SUBJECT}</p>
 <!-- END: Case_Subject -->
 <!-- BEGIN: Case -->
-<p><b>{ASSIGNER}</b> has assigned a Case to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> einen Fall zugewiesen.</p>
 <p>
 Betreff: {CASE_SUBJECT}<br/>
 Priorität: {CASE_PRIORITY}<br/>
 Status: {CASE_STATUS}<br/>
 Beschreibung: {CASE_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Case</a>.</p>
+<p>Sie können <a href={URL}>diesen Fall prüfen</a>.</p>
 <!-- END: Case -->
 
 <!-- BEGIN: Task_Subject -->
 <p>SuiteCRM Aufgabe - {TASK_SUBJECT}</p>
 <!-- END: Task_Subject -->
 <!-- BEGIN: Task -->
-<p><b>{ASSIGNER}</b> has assigned a Task to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> eine Aufgabe zugewiesen.</p>
 <p>
 Betreff: {TASK_SUBJECT}<br/>
 Priorität: {TASK_PRIORITY}<br/>
@@ -91,7 +91,7 @@ Fälligkeitsdatum: {TASK_DUEDATE}<br/>
 Status: {TASK_STATUS}<br/>
 Beschreibung: {TASK_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Task</a>.</p>
+<p>Sie können <a href={URL}>diese Aufgabe prüfen</a>.</p>
 <!-- END: Task -->
 
 <!-- BEGIN: Meeting_Subject -->
@@ -115,9 +115,9 @@ Besprechung URL: {MEETING_URL}
 </p>
 <!-- BEGIN: Meeting_Links -->
 <p>---</p>
-<p><a href={ACCEPT_URL}&accept_status=accept>Accept this meeting</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=tentative>Tentatively Accept this meeting</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=decline>Decline this meeting</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=accept&token={ACCEPT_TOKEN_ACCEPT}>Accept this meeting</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=tentative&token={ACCEPT_TOKEN_TENTATIVE}>Tentatively Accept this meeting</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=decline&token={ACCEPT_TOKEN_DECLINE}>Decline this meeting</a>.</p>
 <!-- END: Meeting_Links -->
 <!-- END: Meeting -->
 
@@ -125,7 +125,7 @@ Besprechung URL: {MEETING_URL}
 <p>SuiteCRM Besprechung - {MEETING_SUBJECT}</p>
 <!-- END: MeetingSpecial_Subject -->
 <!-- BEGIN: MeetingSpecial -->
-<p><b>{ASSIGNER}</b> has assigned a Meeting to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> eine Besprechung zugewiesen.</p>
 <p>
 Betreff: {MEETING_SUBJECT}<br/>
 Ort: {MEETING_LOCATION}<br/>
@@ -134,7 +134,7 @@ Startdatum: {MEETING_STARTDATE}<br/>
 Enddatum: {MEETING_ENDDATE}<br/>
 Beschreibung: {MEETING_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Meeting</a>.</p>
+<p>Sie können <a href={URL}>diese Besprechung prüfen</a>.</p>
 <!-- END: MeetingSpecial -->
 
 <!-- BEGIN: MeetingReminder_Subject -->
@@ -153,45 +153,45 @@ Erstellt von: {MEETING_CREATED_BY}
 <p>SuiteCRM E-Mail - {EMAIL_SUBJECT}</p>
 <!-- END: Email_Subject -->
 <!-- BEGIN: Email -->
-<p><b>{ASSIGNER}</b> has assigned an Email to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> eine E-Mail zugewiesen.</p>
 <p>
 Betreff: {EMAIL_SUBJECT}<br/>
 Gesendet am: {EMAIL_DATESENT}
 </p>
-<p>You may <a href={URL}>review this Email</a>.</p>
+<p>Sie können <a href={URL}>diese E-Mail prüfen</a>.</p>
 <!-- END: Email -->
 
 <!-- BEGIN: Contact_Subject -->
 <p>SuiteCRM-Kontakt - {CONTACT_NAME}</p>
 <!-- END: Contact_Subject -->
 <!-- BEGIN: Contact -->
-<p><b>{ASSIGNER}</b> has assigned a Contact to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> einen Kontakt zugewiesen.</p>
 <p>
 Name: {CONTACT_NAME}<br/>
 Beschreibung: {CONTACT_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Contact</a>.</p>
+<p>Sie können <a href={URL}>diesen Kontakt prüfen</a>.</p>
 <!-- END: Contact -->
 
 <!-- BEGIN: Lead_Subject -->
 <p>SuiteCRM Lead - {LEAD_NAME}</p>
 <!-- END: Lead_Subject -->
 <!-- BEGIN: Lead -->
-<p><b>{ASSIGNER}</b> has assigned a Lead to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> einen Interessenten zugewiesen.</p>
 <p>
 Name: {LEAD_NAME}<br/>
 Lead Quelle: {LEAD_SOURCE}<br/>
 Status: {LEAD_STATUS}<br/>
 Beschreibung: {LEAD_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Lead</a>.</p>
+<p>Sie können <a href={URL}>diesen Interessenten prüfen</a>.</p>
 <!-- END: Lead -->
 
 <!-- BEGIN: Opportunity_Subject -->
 <p>SuiteCRM Gelegenheit - {OPPORTUNITY_NAME}</p>
 <!-- END: Opportunity_Subject -->
 <!-- BEGIN: Opportunity -->
-<p><b>{ASSIGNER}</b> has assigned an Opportunity to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> eine Verkaufschance zugewiesen.</p>
 <p>
 Name: {OPPORTUNITY_NAME}<br/>
 Betrag: {OPPORTUNITY_AMOUNT}<br/>
@@ -199,14 +199,14 @@ Erwartetes Abschlussdatum: {OPPORTUNITY_CLOSEDATE}<br/>
 Verkaufsphase: {OPPORTUNITY_STAGE}<br/>
 Beschreibung: {OPPORTUNITY_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Opportunity</a>.</p>
+<p>Sie können <a href={URL}>diese Verkaufschance prüfen</a>.</p>
 <!-- END: Opportunity -->
 
 <!-- BEGIN: Bug_Subject -->
 <p>SuiteCRM Bug - {BUG_SUBJECT}</p>
 <!-- END: Bug_Subject -->
 <!-- BEGIN: Bug -->
-<p><b>{ASSIGNER}</b> has assigned a Bug to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> einen Fehler zugewiesen.</p>
 <p>
 Fehlernummer: {BUG_BUG_NUMBER}<br/>
 Betreff: {BUG_SUBJECT}<br/>
@@ -218,15 +218,15 @@ Release: {BUG_RELEASE}<br/>
 Beschreibung: {BUG_DESCRIPTION}<br/>
 Arbeitsprotokoll: {BUG_WORK_LOG}
 </p>
-<p>You may <a href={URL}>review this Bug</a>.</p>
+<p>Sie können <a href={URL}>diesen Fehler prüfen</a>.</p>
 <!-- END: Bug -->
 
 <!-- BEGIN: Default_Subject -->
 <p>SuiteCRM - {OBJECT} zugewiesen</p>
 <!-- END: Default_Subject -->
 <!-- BEGIN: Default -->
-<p><b>{ASSIGNER}</b> has assigned a(n) {OBJECT} to <b>{ASSIGNED_USER}</b>.</p>
-<p>You may <a href={URL}>review this {OBJECT}</a>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> ein Objekt vom Typ {OBJECT} zugewiesen.</p>
+<p>Sie können <a href={URL}>dieses Objekt ({OBJECT}) prüfen</a>.</p>
 <!-- END: Default -->
 
 <!-- BEGIN: Call_Subject -->
@@ -244,9 +244,9 @@ Beschreibung: {CALL_DESCRIPTION}<br/>
 </p>
 <!-- BEGIN: Call_Links -->
 <p>---</p>
-<p><a href={ACCEPT_URL}&accept_status=accept>Accept this call</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=tentative>Tentatively Accept this call</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=decline>Decline this call</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=accept&token={ACCEPT_TOKEN_ACCEPT}>Accept this call</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=tentative&token={ACCEPT_TOKEN_TENTATIVE}>Tentatively Accept this call</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=decline&token={ACCEPT_TOKEN_DECLINE}>Decline this call</a>.</p>
 <!-- END: Call_Links -->
 <!-- END: Call -->
 
@@ -254,7 +254,7 @@ Beschreibung: {CALL_DESCRIPTION}<br/>
 <p>SuiteCRM Anruf - {CALL_SUBJECT}</p>
 <!-- END: CallSpecial_Subject -->
 <!-- BEGIN: CallSpecial -->
-<p><b>{ASSIGNER}</b> has assigned a Call to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> einen Anruf zugewiesen.</p>
 <p>
 Betreff: {CALL_SUBJECT}<br/>
 Status: {CALL_STATUS}<br/>
@@ -262,7 +262,7 @@ Startdatum: {CALL_STARTDATE}<br/>
 Dauer: {CALL_HOURS}h, {CALL_MINUTES}m<br/>
 Beschreibung: {CALL_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Call</a>.</p>
+<p>Sie können <a href={URL}>diesen Anruf prüfen</a>.</p>
 <!-- END: CallSpecial -->
 
 <!-- BEGIN: CallReminder_Subject -->
@@ -280,7 +280,7 @@ Erstellt von: {CALL_CREATED_BY}
 <p>SuiteCRM-Kampagne - {CAMPAIGN_NAME}</p>
 <!-- END: Campaign_Subject -->
 <!-- BEGIN: Campaign -->
-<p><b>{ASSIGNER}</b> has assigned a Campaign to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> eine Kampagne zugewiesen.</p>
 <p>
 Betrifft: {CAMPAIGN_NAME}<br/>
 Betrag: {CAMPAIGN_AMOUNT}<br/>
@@ -288,19 +288,19 @@ Schliessungsdatum: {CAMPAIGN_CLOSEDATE}<br/>
 Status: {CAMPAIGN_STATUS}<br/>
 Beschreibung: {CAMPAIGN_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Campaign</a>.</p>
+<p>Sie können <a href={URL}>diese Kampagne prüfen</a>.</p>
 <!-- END: Campaign -->
 
 <!-- BEGIN: Quota_Subject -->
 <p>SuiteCRM Angebote - Ihr Angebote während {QUOTA_TIMEPERIOD}</p>
 <!-- END: Quota_Subject -->
 <!-- BEGIN: Quota -->
-<p><b>{ASSIGNER}</b> has assigned a Quota to <b>{ASSIGNED_USER}</b>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> eine Quote zugewiesen.</p>
 <p>
     Betrag: {QUOTA_AMOUNT}<br/>
     Zeitraum: {QUOTA_TIMEPERIOD}
 </p>
-<p>You may <a href={QUOTA_URL}>review this Quota assignment</a>.</p>
+<p>Sie können <a href={QUOTA_URL}>diese Quotenzuweisung prüfen</a>.</p>
 <!-- END: Quota -->
 
 <!-- BEGIN: KBDocument_Subject -->
@@ -316,15 +316,15 @@ Erstellt von: {KBDOCUMENT_CREATED_BY}<br/>
 Status: {KBDOCUMENT_STATUS}<br/>
 Beschreibung: {KBDOCUMENT_DESCRIPTION}
 </p>
-<p>You may <a href={URL}>review this Document</a>.</p>
+<p>Sie können <a href={URL}>dieses Dokument prüfen</a>.</p>
 <!-- END: KBDocument -->
 
 <!-- BEGIN: Contract_Subject -->
 <p>SuiteCRM-Kontakt - {CONTRACT_NAME}</p>
 <!-- END: Contract_Subject -->
 <!-- BEGIN: Contract-->
-<p><b>{ASSIGNER}</b> has assigned a Contract to <b>{ASSIGNED_USER}</b>.</p>
-<p>You may <a href={URL}>review this Contract</a>.</p>
+<p><b>{ASSIGNER}</b> hat <b>{ASSIGNED_USER}</b> einen Vertrag zugewiesen.</p>
+<p>Sie können <a href={URL}>diesen Vertrag prüfen</a>.</p>
 <!-- END:Contract-->
 
 <!-- BEGIN: ContractSpecial_Subject -->
@@ -332,5 +332,5 @@ Beschreibung: {KBDOCUMENT_DESCRIPTION}
 <!-- END: ContractSpecial_Subject -->
 <!-- BEGIN: ContractSpecial -->
 <p>Ihr Vertrag: {CONTRACT_NAME} wird am {CONTRACT_END_DATE} ablaufen.</p>
-<p>You may <a href={URL}>review this Contract</a>.</p>
+<p>Sie können <a href={URL}>diesen Vertrag prüfen</a>.</p>
 <!-- END:ContractSpecial-->

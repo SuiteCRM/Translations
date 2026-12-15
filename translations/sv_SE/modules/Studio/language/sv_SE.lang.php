@@ -48,11 +48,11 @@ $mod_strings = array(
     'LBL_SELECT_FILE' => 'Välj fil',
     'LBL_MODULE_TITLE' => 'Studio',
     'LBL_TOOLBOX' => 'Verktygslåda',
-    'LBL_SUITE_FIELDS_STAGE' => 'SuiteCRM-fält (klicka på objekt för att lägga till dem i arbetsområdet)',
-    'LBL_VIEW_SUITE_FIELDS' => 'Visa SuiteCRM-fält',
+    'LBL_SUITE_FIELDS_STAGE' => 'SuiteCRM fält (klicka på objekt för att lägga till dem i mellanlagringsområdet)',
+    'LBL_VIEW_SUITE_FIELDS' => 'Visa SuiteCRM fält',
     'LBL_FAILED_TO_SAVE' => 'Det gick inte att spara',
-    'LBL_CONFIRM_UNSAVE' => 'Förändringar kommer inte sparas. Är du säker på att du vill fortsätta?',
-    'LBL_PUBLISHING' => 'Publicerar...',
+    'LBL_CONFIRM_UNSAVE' => 'Alla ändringar sparas inte. Är du säker på att du vill fortsätta?',
+    'LBL_PUBLISHING' => 'Publicerar…',
     'LBL_PUBLISHED' => 'Publicerad',
     'LBL_FAILED_PUBLISHED' => 'Det gick inte att publicera',
     'LBL_DROP_HERE' => '[Släpp här]',
@@ -71,59 +71,59 @@ $mod_strings = array(
 //WIZARDS
 
 //STUDIO WIZARD
-    'LBL_SW_WELCOME' => '<h2>Välkommen till Studio!</h2><br> Wad skulle du vlija göra idag?<br><b> Vänligen välj från valen nedanför.</b>',
-    'LBL_SW_EDIT_MODULE' => 'Ändra en Modul',
-    'LBL_SW_EDIT_DROPDOWNS' => 'Ändra Rullgardins menyer',
-    'LBL_SW_EDIT_TABS' => 'Konfigurera Flikar',
-    'LBL_SW_RENAME_TABS' => 'Döpa om Flikar',
-    'LBL_SW_EDIT_GROUPTABS' => 'Konfigurera Flikgrupperingar',
-    'LBL_SW_EDIT_PORTAL' => 'Ändra Portal',
-    'LBL_SW_REPAIR_CUSTOMFIELDS' => 'Reparera Egna Fält',
+    'LBL_SW_WELCOME' => '<h2>Välkommen till Studio!</h2><br> Vad vill du göra i dag?<br><b> Välj ett av alternativen nedan.</b>',
+    'LBL_SW_EDIT_MODULE' => 'Redigera en modul',
+    'LBL_SW_EDIT_DROPDOWNS' => 'Redigera listrutor',
+    'LBL_SW_EDIT_TABS' => 'Konfigurera flikar',
+    'LBL_SW_RENAME_TABS' => 'Byt namn på flikar',
+    'LBL_SW_EDIT_GROUPTABS' => 'Konfigurera gruppflikar',
+    'LBL_SW_EDIT_PORTAL' => 'Redigera portal',
+    'LBL_SW_REPAIR_CUSTOMFIELDS' => 'Reparera anpassade fält',
     'LBL_SW_MIGRATE_CUSTOMFIELDS' => 'Migrera anpassade fält',
 
 // JS LABELS
-    'LBL_REBUILD_JAVASCRIPT_LANG_DESC_SHORT' => 'Återskapar JavaScript-versioner av språkfiler',
-    'LBL_REBUILD_JAVASCRIPT_LANG_DESC' => 'Tar bort JavaScript-versioner av språkfiler; de återskapas vid behov.',
+    'LBL_REBUILD_JAVASCRIPT_LANG_DESC_SHORT' => 'Bygger om JavaScript versioner av språkfiler',
+    'LBL_REBUILD_JAVASCRIPT_LANG_DESC' => 'Tar bort JavaScript versioner av språkfiler och bygger om dem vid behov.',
 
 
 //Manager Backups History
     'LBL_MB_DELETE' => 'Ta bort',
 
 //EDIT DROP DOWNS
-    'LBL_ED_CREATE_DROPDOWN' => 'Skapa en Rullgardins meny',
-    'LBL_DROPDOWN_NAME' => 'Rullgardins Namn:',
-    'LBL_DROPDOWN_LANGUAGE' => 'Rullgardins Språk:',
+    'LBL_ED_CREATE_DROPDOWN' => 'Skapa en listruta',
+    'LBL_DROPDOWN_NAME' => 'Listrutans namn:',
+    'LBL_DROPDOWN_LANGUAGE' => 'Listrutans språk:',
     'LBL_TABGROUP_LANGUAGE' => 'Språk:',
 
 //END WIZARDS
 
 //DROP DOWN EDITOR
-    'LBL_DD_DISPALYVALUE' => 'Visa Värden',
-    'LBL_DD_DATABASEVALUE' => 'Database Värden',
+    'LBL_DD_DISPALYVALUE' => 'Visningsvärde',
+    'LBL_DD_DATABASEVALUE' => 'Databasvärde',
     'LBL_DD_ALL' => 'Alla',
 
 //BUTTONS
     'LBL_BTN_SAVE' => 'Spara',
     'LBL_BTN_CANCEL' => 'Avbryt',
-    'LBL_BTN_SAVEPUBLISH' => 'Spara och distribuera',
+    'LBL_BTN_SAVEPUBLISH' => 'Spara och driftsätt',
     'LBL_BTN_HISTORY' => 'Historik',
     'LBL_BTN_ADDROWS' => 'Lägg till rader',
     'LBL_BTN_UNDO' => 'Ångra',
     'LBL_BTN_REDO' => 'Gör om',
     'LBL_BTN_ADDCUSTOMFIELD' => 'Lägg till anpassat fält',
-    'LBL_BTN_TABINDEX' => 'Ändra Flik Edit Tabbing Ordning',
+    'LBL_BTN_TABINDEX' => 'Redigera tabbordning',
 
 //TABS
     'LBL_MODULES' => 'Moduler',
     'LBL_MODULE_NAME' => 'Administration',
     'LBL_CONFIGURE_GROUP_TABS' => 'Konfigurera modulmenyfilter',
-    'LBL_GROUP_TAB_WELCOME' => 'Gruppfliks layouten nedan kommer att användas när en användare väljer att använda gruppflikar istället för vanliga modulflikar i Mitt Konto>Layout Val.',
-    'LBL_RENAME_TAB_WELCOME' => 'Klicka på en flik Visa Värde i tabellen nedan för att döpa om fliken.',
+    'LBL_GROUP_TAB_WELCOME' => 'Filtren nedan visas i merlistan i modulmenyn så att användare kan visa grupper av moduler i menyn. Dra och släpp moduler till och från filtren. Observera: tomma filter visas inte i menyn.',
+    'LBL_RENAME_TAB_WELCOME' => 'Klicka på en fliks visningsvärde i tabellen nedan för att byta namn på fliken.',
     'LBL_DELETE_MODULE' => 'Ta bort&nbsp;modul<br />från&nbsp;filter',
-    'LBL_TAB_GROUP_LANGUAGE_HELP' => 'Välj ett tillgängligt språk, ändra grupp labels och klicka på "Spara & distribuera" för att lägga till labels i valt språk.',
+    'LBL_TAB_GROUP_LANGUAGE_HELP' => 'Välj ett tillgängligt språk, redigera gruppetiketterna och klicka på Spara och driftsätt för att använda etiketterna för det valda språket.',
     'LBL_ADD_GROUP' => 'Lägg till filter',
-    'LBL_NEW_GROUP' => 'Ny Grupp',
-    'LBL_RENAME_TABS' => 'Döp om moduler',
+    'LBL_NEW_GROUP' => 'Ny grupp',
+    'LBL_RENAME_TABS' => 'Byt namn på moduler',
 
 //ERRORS
     'ERROR_INVALID_KEY_VALUE' => "Fel: Ogiltigt nyckelvärde: [']",
@@ -132,7 +132,7 @@ $mod_strings = array(
     'LBL_SAVE' => 'Spara' /*for 508 compliance fix*/,
     'LBL_UNDO' => 'Ångra' /*for 508 compliance fix*/,
     'LBL_REDO' => 'Gör om' /*for 508 compliance fix*/,
-    'LBL_INLINE' => 'Inline' /*for 508 compliance fix*/,
+    'LBL_INLINE' => 'Inbäddad' /*for 508 compliance fix*/,
     'LBL_DELETE' => 'Ta bort' /*for 508 compliance fix*/,
     'LBL_ADD_FIELD' => 'Lägg till fält' /*for 508 compliance fix*/,
     'LBL_MAXIMIZE' => 'Maximera' /*for 508 compliance fix*/,
@@ -142,9 +142,9 @@ $mod_strings = array(
     'LBL_ADDFIELD' => 'Lägg till fält' /*for 508 compliance fix*/,
     'LBL_EDIT' => 'Redigera' /*for 508 compliance fix*/,
 
-    'LBL_LANGUAGE_TOOLTIP' => 'Välj språket du vill redigera.',
-    'LBL_SINGULAR' => 'Enskild etikett',
-    'LBL_PLURAL' => 'Plural-etikett',
+    'LBL_LANGUAGE_TOOLTIP' => 'Välj språket som ska redigeras.',
+    'LBL_SINGULAR' => 'Etikett i singular',
+    'LBL_PLURAL' => 'Etikett i plural',
     'LBL_RENAME_MOD_SAVE_HELP' => 'Klicka på <b>Spara</b> för att tillämpa ändringarna.'
 
 );

@@ -166,6 +166,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'Cơ hội',
     'LBL_CASES_SUBPANEL_TITLE' => 'Các Vụ việc',
     'LBL_BUGS_SUBPANEL_TITLE' => 'Lỗi',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Tài liệu',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'Đầu mối',
 
     'LBL_AOS_CONTRACTS' => 'Hợp đồng',
 

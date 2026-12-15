@@ -55,7 +55,7 @@ $mod_strings = array(
     'LBL_DESCRIPTION' => 'Descrição',
     'LBL_DELETED' => 'Eliminado',
     'LBL_NONINHERITABLE' => 'Não herdável',
-    'LBL_LIST_NONINHERITABLE' => 'Not Inheritable',
+    'LBL_LIST_NONINHERITABLE' => 'Não herdável',
     'LBL_NAME' => 'Nome',
     'LBL_CREATED_USER' => 'Criado pelo utilizador',
     'LBL_MODIFIED_USER' => 'Alterado pelo utilizador',
@@ -65,7 +65,7 @@ $mod_strings = array(
     'LNK_NEW_RECORD' => 'Novo grupo de segurança',
     'LNK_LIST' => 'Vista em lista',
     'LBL_SEARCH_FORM_TITLE' => 'Gestão de grupos de segurança — Pesquisa',
-    'LBL_HISTORY_SUBPANEL_TITLE' => 'History',
+    'LBL_HISTORY_SUBPANEL_TITLE' => 'Histórico',
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Atividades',
     'LBL_SECURITYGROUPS_SUBPANEL_TITLE' => 'Grupos de segurança — Gestão',
     'LBL_USERS' => 'Utilizadores',
@@ -101,18 +101,18 @@ $mod_strings = array(
     'LBL_MODULE' => 'Módulo:',
 
     'LBL_MASS_ASSIGN' => 'Grupos de segurança: atribuição em lote',
-    'LBL_ASSIGN' => 'Assign',
+    'LBL_ASSIGN' => 'Atribuir',
     'LBL_REMOVE' => 'Remover',
     'LBL_ASSIGN_CONFIRM' => 'Tem a certeza de que pretende adicionar este grupo a(o) ',
     'LBL_REMOVE_CONFIRM' => 'Tem a certeza de que pretende remover este grupo da(o) ',
-    'LBL_CONFIRM_END' => ' selected record(s)?',
+    'LBL_CONFIRM_END' => ' registo(s) selecionado(s)?',
 
     'LBL_SECURITYGROUP_USER_FORM_TITLE' => 'Grupo de Segurança/Utilizador',
     'LBL_USER_NAME' => 'Nome de utilizador',
     'LBL_SECURITYGROUP_NAME' => 'Nome do grupo de segurança',
     'LBL_HOMEPAGE_TITLE' => 'Mensagens do grupo',
     'LBL_TITLE' => 'Título',
-    'LBL_ROWS' => 'Rows',
+    'LBL_ROWS' => 'Linhas',
     'LBL_POST' => 'Publicar',
     'LBL_SELECT_GROUP_ERROR' => 'Por favor, selecione um grupo e tente novamente.',
 
@@ -122,7 +122,7 @@ $mod_strings = array(
 
     'LBL_INBOUND_EMAIL' => 'Conta de entrada de correio',
     'LBL_INBOUND_EMAIL_DESC' => 'Só permitir o acesso a uma conta de correio se o utilizador pertencer a um grupo que esteja atribuído à conta de correio.',
-    'LBL_PRIMARY_GROUP' => 'Primary Group',
+    'LBL_PRIMARY_GROUP' => 'Grupo principal',
     'LBL_CHECKMARK' => 'Marca de verificação',
 
 );

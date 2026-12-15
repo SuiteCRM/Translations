@@ -63,7 +63,7 @@ $mod_strings = array(
     'LBL_REMOVE' => 'Usuń',
     'LBL_LIST_FORM_TITLE' => 'Lista kategorii Bazy Wiedzy',
     'LBL_MODULE_NAME' => 'Kategorie Bazy Wiedzy',
-    'LBL_MODULE_TITLE' => 'KB Categories',
+    'LBL_MODULE_TITLE' => 'Kategorie bazy wiedzy',
     'LBL_HOMEPAGE_TITLE' => 'Moje kategorie Bazy Wiedzy',
     'LNK_NEW_RECORD' => 'Utwórz kategorie Bazy Wiedzy',
     'LNK_LIST' => 'Przeglądaj kategorie Bazy Wiedzy',
@@ -71,7 +71,7 @@ $mod_strings = array(
     'LBL_SEARCH_FORM_TITLE' => 'Szukaj kategorii Bazy Wiedzy',
     'LBL_HISTORY_SUBPANEL_TITLE' => 'Przeglądaj historię',
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Działania',
-    'LBL_AOK_KB_CATEGORIES_SUBPANEL_TITLE' => 'KB Categories',
+    'LBL_AOK_KB_CATEGORIES_SUBPANEL_TITLE' => 'Kategorie bazy wiedzy',
     'LBL_NEW_FORM_TITLE' => 'Nowe kategorie Bazy Wiedzy',
 );
 

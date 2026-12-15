@@ -81,7 +81,7 @@ $mod_strings = array(
     'LBL_PRODUCT_TOTAL_PRICE' => 'Preço total',
     'LBL_PRODUCT_NOTE' => 'Nota',
     'Quote' => '',
-    'LBL_FLEX_RELATE' => 'Related to',
+    'LBL_FLEX_RELATE' => 'Relacionado com',
     'LBL_PRODUCT' => 'Produto',
 
     'LBL_SERVICE_MODULE_NAME' => 'Serviços',

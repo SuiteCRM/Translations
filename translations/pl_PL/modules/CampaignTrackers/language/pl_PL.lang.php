@@ -48,7 +48,7 @@ $mod_strings = array(
     'LBL_TRACKER_URL' => 'Adres śledzenia',
     'LBL_TRACKER_NAME' => 'Nazwa śledzenia',
     'LBL_CAMPAIGN_ID' => 'ID Kampanii',
-    'LBL_DATE_ENTERED' => 'Date Entered',
+    'LBL_DATE_ENTERED' => 'Data wprowadzenia',
     'LBL_DATE_MODIFIED' => 'Data Modyfikacji',
     'LBL_MODIFIED_USER_ID' => 'ID użytkownika modyfikującego',
     'LBL_CREATED_BY' => 'Utworzone przez',
@@ -67,6 +67,6 @@ $mod_strings = array(
     'LBL_EDIT_MESSAGE_URL' => 'Adres dla wiadomości kampanii:',
     'LBL_EDIT_TRACKER_KEY' => 'Klucz śledzenia:',
     'LBL_EDIT_OPT_OUT' => 'Klucz wycofania się?',
-    'LNK_CAMPAIGN_LIST' => 'Campaigns',
+    'LNK_CAMPAIGN_LIST' => 'Kampanie',
     'LBL_EDIT_LAYOUT' => 'Edycja szablonu' /*for 508 compliance fix*/,
 );

@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'Multi Select List',
     'COLUMN_TITLE_PRECISION' => 'Precision',
     'LBL_MODULE' => 'Модул',
+    'LBL_RELATIONSHIP' => 'Врска',
     'COLUMN_TITLE_MASS_UPDATE' => 'Масовно Ажурирање',
     'COLUMN_TITLE_IMPORTABLE' => 'Importable',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'Duplicate Merge',

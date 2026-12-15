@@ -43,11 +43,11 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_ASSIGNED_TO_ID' => 'Tilldelat användar-id',
+    'LBL_ASSIGNED_TO_ID' => 'Tilldelad användar-id',
     'LBL_ASSIGNED_TO_NAME' => 'Tilldelad till',
-    'LBL_ID' => 'ID',
-    'LBL_DATE_ENTERED' => 'Datum Skapad',
-    'LBL_DATE_MODIFIED' => 'Ändringsdatum',
+    'LBL_ID' => 'Id',
+    'LBL_DATE_ENTERED' => 'Skapat datum',
+    'LBL_DATE_MODIFIED' => 'Ändrat datum',
     'LBL_MODIFIED' => 'Ändrad av',
     'LBL_MODIFIED_NAME' => 'Ändrad av namn',
     'LBL_CREATED' => 'Skapad av',
@@ -59,7 +59,7 @@ $mod_strings = array(
     'LBL_LIST_NAME' => 'Namn',
     'LBL_EDIT_BUTTON' => 'Redigera',
     'LBL_REMOVE' => 'Ta bort',
-    'LBL_LIST_FORM_TITLE' => 'Produktkategorilista',
+    'LBL_LIST_FORM_TITLE' => 'Lista över produktkategorier',
     'LBL_MODULE_NAME' => 'Produktkategorier',
     'LBL_MODULE_TITLE' => 'Produktkategorier',
     'LBL_HOMEPAGE_TITLE' => 'Mina produktkategorier',
@@ -73,7 +73,7 @@ $mod_strings = array(
     'LBL_IS_PARENT' => "Är överordnad kategori",
     'LBL_SUB_CATEGORIES' => "Underkategorier",
     'LBL_PRODUCT_CATEGORYS_NAME' => "Överordnad kategori",
-    'LBL_PARENT_CATEGORY_ID' => "Överordnad kategori-ID",
+    'LBL_PARENT_CATEGORY_ID' => "Id för överordnad kategori",
 
-    'LBL_AOS_PRODUCT_CATEGORIES_AOS_PRODUCTS_FROM_AOS_PRODUCTS_TITLE' => 'Produktkategorier: Produkt från produkttitel',
+    'LBL_AOS_PRODUCT_CATEGORIES_AOS_PRODUCTS_FROM_AOS_PRODUCTS_TITLE' => 'Produktkategorier: produkt från produkttitel',
 );

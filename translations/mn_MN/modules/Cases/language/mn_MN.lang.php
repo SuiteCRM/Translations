@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Хавсралтууд:',
 
     'LBL_AOP_CASE_EVENTS' => 'Кейс үйл явдал',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Кейсын хавсралт:',
     'LBL_ADD_CASE_FILE' => 'Файл нэмэх',
     'LBL_REMOVE_CASE_FILE' => 'Файл хасах',
     'LBL_SELECT_CASE_DOCUMENT' => 'Баримт сонгох',

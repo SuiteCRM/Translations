@@ -45,7 +45,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = array(
     //module
     'LBL_MODULE_NAME' => 'Version Document',
-    'LBL_NEW_REVISION' => 'Add Revision',
+    'LBL_NEW_REVISION' => 'Ajouter une révision',
 
     'LNK_NEW_DOCUMENT' => 'Créer Document',
     'LNK_DOCUMENT_LIST' => 'Liste Documents',
@@ -66,12 +66,12 @@ $mod_strings = array(
     'LBL_FILE_EXTENSION' => 'Extension du fichier',
 
     'LBL_DOC_NAME' => 'Nom du Document:',
-    'LBL_DOC_VERSION' => 'Revision:',
+    'LBL_DOC_VERSION' => 'Révision :',
 
     //document revisions.
     'LBL_REV_LIST_REVISION' => 'Révision',
     'LBL_REV_LIST_ENTERED' => 'Date Création',
-    'LBL_REV_LIST_CREATED' => 'Created by',
+    'LBL_REV_LIST_CREATED' => 'Créé par',
     'LBL_REV_LIST_LOG' => 'Journal Modifications',
     'LBL_REV_LIST_FILENAME' => 'Fichier',
 

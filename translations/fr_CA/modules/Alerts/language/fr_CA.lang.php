@@ -61,7 +61,7 @@ $mod_strings = array(
     'LBL_REMOVE' => 'Supprimer',
     'LBL_LIST_FORM_TITLE' => 'Liste Alerte',
     'LBL_MODULE_NAME' => 'Alerte',
-    'LBL_MODULE_TITLE' => 'Alert',
+    'LBL_MODULE_TITLE' => 'Alerte',
     'LBL_HOMEPAGE_TITLE' => 'Mon Alerte',
     'LNK_NEW_RECORD' => 'Créer Alerte',
     'LNK_LIST' => 'Voir Alerte',
@@ -73,5 +73,5 @@ $mod_strings = array(
     'LBL_DATE_START' => 'Date de début',
 
     'LBL_TYPE' => 'Type',
-    'LBL_STATUS' => 'Etat',
+    'LBL_STATUS' => 'Statut',
 );

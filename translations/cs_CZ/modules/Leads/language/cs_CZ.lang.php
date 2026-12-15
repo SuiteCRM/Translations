@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => 'Department:',
     'LBL_DESCRIPTION' => 'Popis:',
     'LBL_DO_NOT_CALL' => 'Do Not Call:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Dokumenty',
     'LBL_DUPLICATE' => 'Podobné iniciativy',
     'LBL_EMAIL_ADDRESS' => 'Emailová adresa:',
     'LBL_EMAIL_OPT_OUT' => 'Email Opt Out:',

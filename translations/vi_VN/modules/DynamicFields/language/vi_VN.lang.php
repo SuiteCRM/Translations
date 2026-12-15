@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'Danh sách chọn nhiều',
     'COLUMN_TITLE_PRECISION' => 'Tính chính xác',
     'LBL_MODULE' => 'Chức năng',
+    'LBL_RELATIONSHIP' => 'Mối quan hệ',
     'COLUMN_TITLE_MASS_UPDATE' => 'Khối lượng Cập Nhật',
     'COLUMN_TITLE_IMPORTABLE' => 'Có thể nhập',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'Hợp nhất trùng lặp',

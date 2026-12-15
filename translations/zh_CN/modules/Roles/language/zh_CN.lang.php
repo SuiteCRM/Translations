@@ -44,7 +44,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 
 $mod_strings = array(
     'LBL_ROLE' => '角色',
-    'LBL_LANGUAGE' => 'Language:',
+    'LBL_LANGUAGE' => '语言：',
     'LBL_MODULE_NAME' => '查看角色',
     'LBL_MODULE_TITLE' => '角色',
     'LBL_SEARCH_FORM_TITLE' => '搜索',

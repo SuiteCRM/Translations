@@ -55,7 +55,7 @@ $mod_strings = array(
     'LBL_LIST_ORDER' => 'Bestellung:',
     'LBL_LIST_STATUS' => 'Status',
     'LBL_STATUS' => 'Status:',
-    'LNK_NEW_RELEASE' => 'Release List',
+    'LNK_NEW_RELEASE' => 'Release-Liste',
     'NTC_DELETE_CONFIRMATION' => 'Wollen Sie diesen Eintrag wirklich löschen?',
     'NTC_SNOOZE_CONFIRMATION' => 'Sind Sie sicher, dass Sie Stumm schalten wollen?',
     'ERR_DELETE_RECORD' => 'Die Datensatznummer muss angegeben werden, um diese Version zu löschen.',
@@ -66,5 +66,5 @@ $mod_strings = array(
             'Active' => 'Aktiv',
             'Inactive' => 'Inaktiv',
         ),
-    'LBL_EDITLAYOUT' => 'Edit Layout' /*for 508 compliance fix*/,
+    'LBL_EDITLAYOUT' => 'Layout bearbeiten' /*for 508 compliance fix*/,
 );

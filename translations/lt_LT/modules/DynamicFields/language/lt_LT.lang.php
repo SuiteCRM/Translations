@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'Daugiamatis sąrašas',
     'COLUMN_TITLE_PRECISION' => 'Tikslumas',
     'LBL_MODULE' => 'Module',
+    'LBL_RELATIONSHIP' => 'Relationship',
     'COLUMN_TITLE_MASS_UPDATE' => 'Mass Update',
     'COLUMN_TITLE_IMPORTABLE' => 'Importuojamas',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'Dublikatų apjungimas',

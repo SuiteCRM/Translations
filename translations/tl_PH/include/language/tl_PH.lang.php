@@ -2478,7 +2478,7 @@ i-click Kanselahin upang bumalik sa modyul nang hindi nililikha ang {0}.',
     'LBL_SUITE_POWERED_BY' => 'Pinapatakbo Ng SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Ang porgramang ito ay software na libre; maaaring mo itong mai-distribyut muli at/o mamodipika ito sa ilalim ng mga termino ng GNU Affero Pangkalahatang Pampublikong Lisensya bersyong 3 sa pagkakalathala ng Free Software Foundation, kasama na ang karagdagang permisyong naipahayag sa header ng kodigong pinagmumulan.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'I-reset ang password',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Kumpirmahin at ipadala sa Opt email',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Kumpirmahin ang pagpapadala lamang ng Email na Naka-opt in para sa mga Account/Kontak/Namumuno/Inaasahan',
@@ -2517,6 +2517,7 @@ i-click Kanselahin upang bumalik sa modyul nang hindi nililikha ang {0}.',
     'LBL_FACTOR_AUTH_DISABLE' => 'Two Factor Authentication was Disabled',
     'LBL_FACTOR_AUTH_SUCCESS' => 'Two Factor Authentication was Successful',
     'LBL_FACTOR_AUTH_FAIL' => "Two Factor Authentication failed. Try again.",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Too many incorrect codes. Try again later.',
 
     'LBL_VERIFY_2FA' => 'Verify Code',
     'LBL_TWO_FACTOR_AUTH' => 'Two Factor Authentication',
@@ -4555,6 +4556,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Cannot find docuemnt revision to de
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Are you sure you want to delete this revision?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Document not found.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'One or more attached documents have been deleted and cannot be sent.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'You do not have access to one or more of the attachments, so the email was not sent.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'This record cannot be dismissed while it is still in progress.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Failed to dismiss. Please try again.';

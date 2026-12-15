@@ -78,5 +78,5 @@ $mod_strings = array(
     'LBL_MULTIPLE_RUNS' => 'Powtarzające się uruchomienia',
     'LBL_RUN_WHEN' => 'Uruchom',
     'LBL_RUN_ON_IMPORT' => 'Uruchom przy imporcie',
-    'LBL_ACTION_NAME_NOT_ALLOWED' => 'Action name not allowed.',
+    'LBL_ACTION_NAME_NOT_ALLOWED' => 'Nazwa akcji niedozwolona.',
 );

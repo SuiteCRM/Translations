@@ -36,22 +36,22 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = [
 
     // Module naming
-    'LBL_LIST_FORM_TITLE' => 'Processes List',
-    'LBL_MODULE_NAME' => 'Processes',
-    'LBL_MODULE_TITLE' => 'Processes',
-    'LBL_HOMEPAGE_TITLE' => 'My Processes',
-    'LNK_NEW_RECORD' => 'Create Process',
-    'LNK_LIST' => 'View Processes',
-    'LBL_SEARCH_FORM_TITLE' => 'Search Processes',
-    'LBL_NEW_FORM_TITLE' => 'New Process',
+    'LBL_LIST_FORM_TITLE' => 'Lista de procesos',
+    'LBL_MODULE_NAME' => 'Procesos',
+    'LBL_MODULE_TITLE' => 'Procesos',
+    'LBL_HOMEPAGE_TITLE' => 'Mis procesos',
+    'LNK_NEW_RECORD' => 'Crear proceso',
+    'LNK_LIST' => 'Ver procesos',
+    'LBL_SEARCH_FORM_TITLE' => 'Buscar procesos',
+    'LBL_NEW_FORM_TITLE' => 'Nuevo proceso',
 
     // Rerun/dismiss confirmation messages (reference this module by name)
-    'LBL_RERUN_CONFIRMATION' => 'Are you sure you want to re-run this process from scratch? All existing items will be removed and the process will restart.',
-    'LBL_RERUN_SUCCESS' => 'Process has been re-queued and will restart from the beginning.',
-    'LBL_DISMISS_CONFIRMATION' => 'Are you sure you want to dismiss this process? This will remove it and all associated data.',
-    'LBL_DISMISS_SUCCESS' => 'Process dismissed successfully.',
+    'LBL_RERUN_CONFIRMATION' => '¿Está seguro de que desea volver a ejecutar este proceso desde cero? Se eliminarán todos los elementos existentes y el proceso se reiniciará.',
+    'LBL_RERUN_SUCCESS' => 'El proceso se ha vuelto a poner en cola y se reiniciará desde el principio.',
+    'LBL_DISMISS_CONFIRMATION' => '¿Está seguro de que desea descartar este proceso? Se eliminará junto con todos sus datos asociados.',
+    'LBL_DISMISS_SUCCESS' => 'Proceso descartado correctamente.',
 
     // Type footnotes
-    'LBL_TYPE_BACKGROUND_HELP' => 'This process runs in the background via the message queue worker. It processes items in batches and does not block the UI.',
-    'LBL_TYPE_IMMEDIATE_HELP' => 'This process runs immediately when triggered. It processes all items in a single request and may take longer for large datasets.',
+    'LBL_TYPE_BACKGROUND_HELP' => 'Este proceso se ejecuta en segundo plano mediante el proceso de trabajo de la cola de mensajes. Procesa los elementos por lotes y no bloquea la interfaz.',
+    'LBL_TYPE_IMMEDIATE_HELP' => 'Este proceso se ejecuta inmediatamente al activarse. Procesa todos los elementos en una sola solicitud y puede tardar más con grandes volúmenes de datos.',
 ];

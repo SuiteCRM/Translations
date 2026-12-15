@@ -61,48 +61,48 @@ $mod_strings = [
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Atividades',
 
     // Async task field labels
-    'LBL_DATA' => 'Data',
+    'LBL_DATA' => 'Dados',
     'LBL_TYPE' => 'Tipo',
-    'LBL_ESTIMATED_RUN_TIME' => 'Run time estimate',
+    'LBL_ESTIMATED_RUN_TIME' => 'Estimativa do tempo de execução',
     'LBL_STATUS' => 'Situação',
-    'LBL_SERVICE_KEY' => 'Service Key',
-    'LBL_LAST_RUN_DATETIME' => 'Last Run',
-    'LBL_ATTACHMENTS' => 'Attachments',
-    'LBL_PHASE' => 'Phase',
-    'LBL_OWNER' => 'Owner',
+    'LBL_SERVICE_KEY' => 'Chave de serviço',
+    'LBL_LAST_RUN_DATETIME' => 'Última execução',
+    'LBL_ATTACHMENTS' => 'Anexos',
+    'LBL_PHASE' => 'Fase',
+    'LBL_OWNER' => 'Proprietário',
 
     // Progress field labels
-    'LBL_PROGRESS' => 'Progress',
-    'LBL_PROGRESS_PERCENT' => 'Percent',
+    'LBL_PROGRESS' => 'Progresso',
+    'LBL_PROGRESS_PERCENT' => 'Percentagem',
     'LBL_PROGRESS_COMPLETED' => 'Concluído',
-    'LBL_PROGRESS_FAILED' => 'Failed',
+    'LBL_PROGRESS_FAILED' => 'Falhou',
     'LBL_PROGRESS_PERCENT_TPL' => '{{fields.progress.attributes.percent|default:-}}% ({{fields.progress.attributes.completed|default:-}} successful, {{fields.progress.attributes.failed|default:-}} failed / {{fields.progress.attributes.total|default:-}} total)',
-    'LBL_PROGRESS_NOT_STARTED' => 'Not started',
-    'LBL_PROGRESS_QUEUING_TPL' => 'Queueing: {{fields.progress.attributes.total|default:0}} items enqueued',
+    'LBL_PROGRESS_NOT_STARTED' => 'Não iniciado',
+    'LBL_PROGRESS_QUEUING_TPL' => 'Em fila: {{fields.progress.attributes.total|default:0}} itens na fila',
 
     // Action labels — button text (shared across modules)
-    'LBL_RETRY' => 'Retry',
-    'LBL_RERUN' => 'Re-run',
+    'LBL_RETRY' => 'Tentar novamente',
+    'LBL_RERUN' => 'Executar novamente',
     'LBL_DISMISS' => 'Rejeitar',
     'LBL_DELETE' => 'Eliminar',
-    'LBL_DELETE_COMPLETED_CONFIRMATION' => 'Are you sure you want to delete this completed task?',
-    'LBL_DELETE_COMPLETED_WITH_FAILURES_CONFIRMATION' => 'This task completed with failures. Deleting it will remove all task data including failed item details. Are you sure you want to proceed?',
-    'LBL_DELETE_FAILED_CONFIRMATION' => 'This task has failed. Deleting it will remove all task data including error details. Are you sure you want to proceed?',
+    'LBL_DELETE_COMPLETED_CONFIRMATION' => 'Tem a certeza de que pretende eliminar esta tarefa concluída?',
+    'LBL_DELETE_COMPLETED_WITH_FAILURES_CONFIRMATION' => 'Esta tarefa foi concluída com falhas. Eliminá-la irá remover todos os dados da tarefa, incluindo os detalhes dos itens que falharam. Tem a certeza de que pretende continuar?',
+    'LBL_DELETE_FAILED_CONFIRMATION' => 'Esta tarefa falhou. Eliminá-la irá remover todos os dados da tarefa, incluindo os detalhes do erro. Tem a certeza de que pretende continuar?',
 
     // Retry action messages (shared — generic phrasing)
-    'LBL_RETRY_CONFIRMATION' => 'Are you sure you want to retry? This will re-queue all failed items for processing.',
-    'LBL_RETRY_SUCCESS' => 'Failed items have been re-queued for processing.',
+    'LBL_RETRY_CONFIRMATION' => 'Tem a certeza de que pretende tentar novamente? Isto irá recolocar na fila todos os itens que falharam para processamento.',
+    'LBL_RETRY_SUCCESS' => 'Os itens que falharam foram recolocados na fila para processamento.',
 
     // Retry-failed action messages (shared)
-    'LBL_RETRY_FAILED' => 'Retry Failed',
-    'LBL_RETRY_FAILED_CONFIRMATION' => 'Are you sure you want to retry? This will re-queue all failed items for processing.',
-    'LBL_RETRY_FAILED_SUCCESS' => 'Failed items have been re-queued for processing.',
+    'LBL_RETRY_FAILED' => 'Repetir os que falharam',
+    'LBL_RETRY_FAILED_CONFIRMATION' => 'Tem a certeza de que pretende tentar novamente? Isto irá recolocar na fila todos os itens que falharam para processamento.',
+    'LBL_RETRY_FAILED_SUCCESS' => 'Os itens que falharam foram recolocados na fila para processamento.',
 
     // Capability flag field labels
-    'LBL_ALLOW_FAILURE_RETRY_ACTION' => 'Allow Failure Retry Action',
-    'LBL_ALLOW_FAILURE_RERUN_ACTION' => 'Allow Failure Rerun Action',
+    'LBL_ALLOW_FAILURE_RETRY_ACTION' => 'Permitir a ação de repetição após falha',
+    'LBL_ALLOW_FAILURE_RERUN_ACTION' => 'Permitir a ação de nova execução após falha',
 
     // Subpanel
-    'LBL_FAILED_ITEMS' => 'Failed Items',
-    'LBL_COMPLETED_ITEMS' => 'Completed Items',
+    'LBL_FAILED_ITEMS' => 'Itens que falharam',
+    'LBL_COMPLETED_ITEMS' => 'Itens concluídos',
 ];

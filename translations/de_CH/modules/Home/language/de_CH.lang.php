@@ -106,8 +106,8 @@ $mod_strings = array(
         'Miscellaneous' => 'Verschiedenes'
     ),
     'LBL_ADDING_DASHLET' => 'SuiteCRM Dashlet wird hinzugefügt ...',
-    'LBL_ADDED_DASHLET' => 'SuiteCRM Dashlet Added',
-    'LBL_REMOVE_DASHLET_CONFIRM' => 'Are you sure you want to remove this SuiteCRM Dashlet?',
+    'LBL_ADDED_DASHLET' => 'SuiteCRM Dashlet hinzugefügt',
+    'LBL_REMOVE_DASHLET_CONFIRM' => 'Sind Sie sicher, dass Sie dieses SuiteCRM Dashlet entfernen möchten?',
     'LBL_REMOVING_DASHLET' => 'Dashlet wird entfernt ...',
     'LBL_REMOVED_DASHLET' => 'SuiteCRM Dashlet removed',
     'LBL_DASHLET_CONFIGURE_GENERAL' => 'Allgemein',
@@ -183,12 +183,12 @@ $mod_strings = array(
     'LBL_REMOVE_ALL_RECURRENCES' => 'Alle Wiederholungen löschen',
     'LBL_CONFIRM_REMOVE' => 'Sind Sie sicher, dass Sie den Eintrag entfernen möchten?',
     
-    'LBL_MAINTAINER_SUITECRM' => 'SuiteCRM is written and maintained by SuiteCRM Ltd',
+    'LBL_MAINTAINER_SUITECRM' => 'SuiteCRM wird von SuiteCRM Ltd entwickelt und gepflegt',
     'LBL_CONTRIBUTOR_SUITECRM' => 'SuiteCRM - Open Source CRM für die Welt',
     'LBL_CONTRIBUTOR_SECURITY_SUITE' => 'SecuritySuite von Jason Eggers',
     'LBL_CONTRIBUTOR_JJW_GMAPS' => 'JJWDesign Google Maps von Jeffrey J. Walters',
-    'LBL_CONTRIBUTOR_CONSCIOUS' => 'SuiteCRM Logo Design contributed by Conscious Solutions',
-    'LBL_CONTRIBUTOR_RESPONSETAP' => 'Contribution to SuiteCRM by ResponseTap',
+    'LBL_CONTRIBUTOR_CONSCIOUS' => 'SuiteCRM Logo-Design beigesteuert von Conscious Solutions',
+    'LBL_CONTRIBUTOR_RESPONSETAP' => 'Beitrag zu SuiteCRM von ResponseTap',
     'LBL_CONTRIBUTOR_GMBH' => 'Workflow berechnete Felder entwickelt von diligent technology & business consulting GmbH',
 
     'LBL_LANGUAGE_ABOUT' => 'Über SuiteCRM Übersetzungen',
@@ -252,13 +252,13 @@ $mod_strings = array(
     'LBL_ELASTIC_SEARCH_DEFAULT' => 'Keine Ergebnisse, die Ihren Suchkriterien entsprechen. Versuchen Sie, Ihre Suche zu erweitern.',
 
     // Portal Labels
-    'LBL_AOP_DISABLED' => 'AOP is disabled, please enable via settings',
-    'LBL_CREATE_PORTAL_USER_FAILED' => 'Failed to create portal user',
-    'LBL_ENABLE_PORTAL_USER_FAILED' => 'Failed to enable portal user',
-    'LBL_DISABLE_PORTAL_USER_FAILED' => 'Failed to disable portal user',
-    'LBL_CREATE_PORTAL_USER_SUCCESS' => 'Created portal user',
-    'LBL_ENABLE_PORTAL_USER_SUCCESS' => 'Enabled portal user',
-    'LBL_DISABLE_PORTAL_USER_SUCCESS' => 'Disabled portal user',
+    'LBL_AOP_DISABLED' => 'AOP ist deaktiviert, bitte über die Einstellungen aktivieren',
+    'LBL_CREATE_PORTAL_USER_FAILED' => 'Portalbenutzer konnte nicht erstellt werden',
+    'LBL_ENABLE_PORTAL_USER_FAILED' => 'Portalbenutzer konnte nicht aktiviert werden',
+    'LBL_DISABLE_PORTAL_USER_FAILED' => 'Portalbenutzer konnte nicht deaktiviert werden',
+    'LBL_CREATE_PORTAL_USER_SUCCESS' => 'Portalbenutzer erstellt',
+    'LBL_ENABLE_PORTAL_USER_SUCCESS' => 'Portalbenutzer aktiviert',
+    'LBL_DISABLE_PORTAL_USER_SUCCESS' => 'Portalbenutzer deaktiviert',
 
     'LNK_TASK_VIEW' => 'Aufgabe ansehen',
 );

@@ -54,9 +54,9 @@ $mod_strings = array(
     'LBL_ORDER_BY_COLUMNS' => 'Trier par colonne',
     'LBL_DIRECTION' => 'Direction',
     'LBL_SAVE_SEARCH_AS' => 'Enregistrer Filtre comme:',
-    'LBL_ASCENDING' => 'Ascending',
-    'LBL_DESCENDING' => 'Descending',
-    'LBL_MODIFY_CURRENT_FILTER' => 'Modify current filter',
+    'LBL_ASCENDING' => 'Croissant',
+    'LBL_DESCENDING' => 'Décroissant',
+    'LBL_MODIFY_CURRENT_FILTER' => 'Modifier le filtre actuel',
 
     'LBL_CREATED_BY' => 'Créée par:',
     'LBL_QUICK_FILTER' => 'Filtre Rapide',

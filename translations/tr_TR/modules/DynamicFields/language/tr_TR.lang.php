@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'Çoklu seçim listesi',
     'COLUMN_TITLE_PRECISION' => 'Doğruluk',
     'LBL_MODULE' => 'Modül',
+    'LBL_RELATIONSHIP' => 'İlişki',
     'COLUMN_TITLE_MASS_UPDATE' => 'Toplu güncelleme',
     'COLUMN_TITLE_IMPORTABLE' => 'İçe aktarılabilir',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'Çift birleştirme',

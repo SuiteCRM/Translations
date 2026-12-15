@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Daftar Sumber',
     'LBL_REMOVE' => 'Remove',
     'LBL_VIEW_DETAIL' => 'View Details',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Pertimbangkan hari Kerja',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
 
     'LBL_IMPORT_PROJECTS' => 'Import Projects',
 

@@ -43,14 +43,14 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $connector_strings = array(
-    'LBL_GET_STARTED' => 'Kom igång!',
+    'LBL_GET_STARTED' => 'Kom i gång!',
     'LBL_TOS1' => 'Användarvillkor',
     'LBL_TOS3' => 'Integritetspolicy',
-    'iv_description0' => 'Genom att klicka på ”Kom igång” godkänner du InsideViews',
-    'LBL_OPP' => 'Hitta möjligheter',
-    'LBL_OPP_SUB' => 'för att nå ut till kunder',
+    'iv_description0' => 'Genom att klicka på ”Kom i gång” godkänner du InsideViews',
+    'LBL_OPP' => 'Hitta affärsmöjligheter',
+    'LBL_OPP_SUB' => 'för att kontakta kunder',
     'LBL_REFERRAL' => 'Få rekommendationer',
     'LBL_REFERRAL_SUB' => 'till viktiga beslutsfattare',
     'LBL_ENGAGE' => 'Engagera kunder',
-    'LBL_ENGAGE_SUB' => 'med samtalsöppnare',
+    'LBL_ENGAGE_SUB' => 'med samtalsstartare',
 );

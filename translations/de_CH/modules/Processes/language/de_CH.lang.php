@@ -36,22 +36,22 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = [
 
     // Module naming
-    'LBL_LIST_FORM_TITLE' => 'Processes List',
-    'LBL_MODULE_NAME' => 'Processes',
-    'LBL_MODULE_TITLE' => 'Processes',
-    'LBL_HOMEPAGE_TITLE' => 'My Processes',
-    'LNK_NEW_RECORD' => 'Create Process',
-    'LNK_LIST' => 'View Processes',
-    'LBL_SEARCH_FORM_TITLE' => 'Search Processes',
-    'LBL_NEW_FORM_TITLE' => 'New Process',
+    'LBL_LIST_FORM_TITLE' => 'Prozessliste',
+    'LBL_MODULE_NAME' => 'Prozesse',
+    'LBL_MODULE_TITLE' => 'Prozesse',
+    'LBL_HOMEPAGE_TITLE' => 'Meine Prozesse',
+    'LNK_NEW_RECORD' => 'Prozess erstellen',
+    'LNK_LIST' => 'Prozesse anzeigen',
+    'LBL_SEARCH_FORM_TITLE' => 'Prozesse suchen',
+    'LBL_NEW_FORM_TITLE' => 'Neuer Prozess',
 
     // Rerun/dismiss confirmation messages (reference this module by name)
-    'LBL_RERUN_CONFIRMATION' => 'Are you sure you want to re-run this process from scratch? All existing items will be removed and the process will restart.',
-    'LBL_RERUN_SUCCESS' => 'Process has been re-queued and will restart from the beginning.',
-    'LBL_DISMISS_CONFIRMATION' => 'Are you sure you want to dismiss this process? This will remove it and all associated data.',
-    'LBL_DISMISS_SUCCESS' => 'Process dismissed successfully.',
+    'LBL_RERUN_CONFIRMATION' => 'Sind Sie sicher, dass Sie diesen Prozess von Grund auf erneut ausführen möchten? Alle vorhandenen Elemente werden entfernt und der Prozess wird neu gestartet.',
+    'LBL_RERUN_SUCCESS' => 'Der Prozess wurde erneut in die Warteschlange gestellt und wird von Anfang an neu gestartet.',
+    'LBL_DISMISS_CONFIRMATION' => 'Sind Sie sicher, dass Sie diesen Prozess verwerfen möchten? Er wird mit allen zugehörigen Daten entfernt.',
+    'LBL_DISMISS_SUCCESS' => 'Prozess erfolgreich verworfen.',
 
     // Type footnotes
-    'LBL_TYPE_BACKGROUND_HELP' => 'This process runs in the background via the message queue worker. It processes items in batches and does not block the UI.',
-    'LBL_TYPE_IMMEDIATE_HELP' => 'This process runs immediately when triggered. It processes all items in a single request and may take longer for large datasets.',
+    'LBL_TYPE_BACKGROUND_HELP' => 'Dieser Prozess läuft im Hintergrund über den Worker der Nachrichtenwarteschlange. Er verarbeitet Elemente in Stapeln und blockiert die Benutzeroberfläche nicht.',
+    'LBL_TYPE_IMMEDIATE_HELP' => 'Dieser Prozess wird sofort ausgeführt, wenn er ausgelöst wird. Er verarbeitet alle Elemente in einer einzigen Anfrage und kann bei großen Datenmengen länger dauern.',
 ];

@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'Multi selectie lijst',
     'COLUMN_TITLE_PRECISION' => 'Precisie',
     'LBL_MODULE' => 'Module',
+    'LBL_RELATIONSHIP' => 'Relatie',
     'COLUMN_TITLE_MASS_UPDATE' => 'Groepsgewijs bijwerken',
     'COLUMN_TITLE_IMPORTABLE' => 'Importeerbaar',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'Dubbelen samenvoegen',

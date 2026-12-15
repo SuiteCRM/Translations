@@ -113,7 +113,7 @@ $mod_strings = array(
     'LBL_SUBJECT' => 'Subiect',
     'LBL_TIME' => 'Ora Începere:',
     'LBL_USERS_SUBPANEL_TITLE' => 'Utilizatori',
-    'LBL_CALENDAR_ACCOUNTS' => 'Calendar Accounts',
+    'LBL_CALENDAR_ACCOUNTS' => 'Conturi calendar',
     'LBL_PARENT_TYPE' => 'Tip Părinte',
     'LBL_PARENT_ID' => 'ID Părinte',
     'LNK_MEETING_LIST' => 'Vezi întâlniri',
@@ -157,10 +157,10 @@ $mod_strings = array(
 
     // for reminders
     'LBL_REMINDERS' => 'Memento',
-    'LBL_REMINDERS_ACTIONS' => 'Actions:',
+    'LBL_REMINDERS_ACTIONS' => 'Acțiuni:',
     'LBL_REMINDERS_POPUP' => 'Fereastră Popup',
     'LBL_REMINDERS_EMAIL' => 'Email invitaților',
-    'LBL_REMINDERS_WHEN' => 'When:',
+    'LBL_REMINDERS_WHEN' => 'Când:',
     'LBL_REMINDERS_REMOVE_REMINDER' => 'Șterge memento',
     'LBL_REMINDERS_ADD_ALL_INVITEES' => 'Adăugați Toți Invitații',
     'LBL_REMINDERS_ADD_REMINDER' => 'Adăugați memento',

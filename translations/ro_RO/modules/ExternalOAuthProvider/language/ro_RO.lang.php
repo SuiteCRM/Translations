@@ -76,7 +76,7 @@ $mod_strings = [
     'LBL_TYPE' => 'Tip',
     'LBL_CONNECTOR' => 'Conector',
     'LBL_REDIRECT_URI' => 'URL-ul de redirecționare',
-    'LBL_REDIRECT_URI_TYPE' => 'Redirect URI Type',
+    'LBL_REDIRECT_URI_TYPE' => 'Tip URI de redirecționare',
 
     'LBL_CLIENT_ID' => 'Id client',
     'LBL_CLIENT_SECRET' => 'Secret client',

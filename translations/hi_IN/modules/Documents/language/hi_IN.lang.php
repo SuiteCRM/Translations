@@ -166,6 +166,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'अवसर',
     'LBL_CASES_SUBPANEL_TITLE' => 'मांमले ',
     'LBL_BUGS_SUBPANEL_TITLE' => 'Galatiya',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'दस्तावेज',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'नेतृत्व',
 
     'LBL_AOS_CONTRACTS' => 'अनुबंध',
 

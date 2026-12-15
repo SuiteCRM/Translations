@@ -152,6 +152,7 @@ $mod_strings = [
     'LBL_NO_ACCESS' => 'Du har inte behörighet att utföra den här åtgärden.',
     'LBL_ALREADY_HAS_PERSONAL_ACCOUNT' => 'Den här användaren har redan ett personligt kalenderkonto.',
     'LBL_ADMIN_ONLY_GROUP_ACCOUNT' => 'Endast administratörer kan skapa kalenderkonton för grupper.',
+    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => 'Only administrators can create or edit calendar accounts for other users.',
 
     // Authentication validation messages
     'LBL_OAUTH_CONNECTION_REQUIRED' => 'Välj först en OAuth anslutning.',

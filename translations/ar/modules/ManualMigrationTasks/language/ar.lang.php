@@ -36,34 +36,34 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = [
 
     // Module naming
-    'LBL_LIST_FORM_TITLE' => 'Migrations List',
-    'LBL_MODULE_NAME' => 'Migrations',
-    'LBL_MODULE_TITLE' => 'Migrations',
-    'LBL_HOMEPAGE_TITLE' => 'My Migrations',
-    'LNK_NEW_RECORD' => 'Create Migrations',
-    'LNK_LIST' => 'View Migrations',
-    'LBL_SEARCH_FORM_TITLE' => 'Search Migrations',
-    'LBL_NEW_FORM_TITLE' => 'New Migrations',
+    'LBL_LIST_FORM_TITLE' => 'قائمة الترحيلات',
+    'LBL_MODULE_NAME' => 'عمليات الترحيل',
+    'LBL_MODULE_TITLE' => 'عمليات الترحيل',
+    'LBL_HOMEPAGE_TITLE' => 'ترحيلاتي',
+    'LNK_NEW_RECORD' => 'إنشاء ترحيلات',
+    'LNK_LIST' => 'عرض الترحيلات',
+    'LBL_SEARCH_FORM_TITLE' => 'بحث في الترحيلات',
+    'LBL_NEW_FORM_TITLE' => 'ترحيلات جديدة',
 
     // Module-specific trigger action
-    'LBL_RUN_MIGRATION' => 'Run Migration',
-    'LBL_RUN_MIGRATION_CONFIRMATION' => 'Are you sure you want to run this migration?',
+    'LBL_RUN_MIGRATION' => 'تشغيل الترحيل',
+    'LBL_RUN_MIGRATION_CONFIRMATION' => 'هل أنت متأكد من تشغيل هذا الترحيل؟',
 
     // Rerun/dismiss confirmation messages (reference this module by name)
-    'LBL_RERUN_CONFIRMATION' => 'Are you sure you want to re-run this migration from scratch? All existing items will be removed and the migration will restart.',
-    'LBL_RERUN_SUCCESS' => 'Migration has been re-queued and will restart from the beginning.',
-    'LBL_DISMISS_CONFIRMATION' => 'Are you sure you want to dismiss this migration task? This will remove it and all associated data.',
-    'LBL_DISMISS_SUCCESS' => 'Migration task dismissed successfully.',
+    'LBL_RERUN_CONFIRMATION' => 'هل أنت متأكد من إعادة تشغيل هذا الترحيل من البداية؟ ستتم إزالة جميع العناصر الحالية وسيعاد بدء الترحيل.',
+    'LBL_RERUN_SUCCESS' => 'تمت إعادة الترحيل إلى قائمة الانتظار وسيبدأ من البداية.',
+    'LBL_DISMISS_CONFIRMATION' => 'هل أنت متأكد من تجاهل مهمة الترحيل هذه؟ سيؤدي ذلك إلى إزالتها وجميع البيانات المرتبطة بها.',
+    'LBL_DISMISS_SUCCESS' => 'تم تجاهل مهمة الترحيل بنجاح.',
 
     // Type footnotes
-    'LBL_TYPE_BACKGROUND_HELP' => 'This migration runs in the background via the message queue worker. It processes items in batches and does not block the UI.',
-    'LBL_TYPE_IMMEDIATE_HELP' => 'This migration runs immediately when triggered. It processes all items in a single request and may take longer for large datasets.',
+    'LBL_TYPE_BACKGROUND_HELP' => 'يعمل هذا الترحيل في الخلفية عبر عامل قائمة انتظار الرسائل. يعالج العناصر على دفعات ولا يحجب واجهة المستخدم.',
+    'LBL_TYPE_IMMEDIATE_HELP' => 'يعمل هذا الترحيل فور تشغيله. يعالج جميع العناصر في طلب واحد وقد يستغرق وقتاً أطول مع مجموعات البيانات الكبيرة.',
 
 
     // Messenger setup widget
-    'LBL_MESSENGER_SETUP' => 'Background Task Configuration',
-    'LBL_MESSENGER_SETUP_DESC1' => 'Migration tasks are processed in the background.',
-    'LBL_MESSENGER_SETUP_DESC2' => 'To ensure these tasks complete successfully, please ensure a Symfony Messenger worker is running.',
-    'LBL_MESSENGER_SETUP_DESC3' => 'Without an active worker, tasks will stay in a "Pending" state.',
-    'LBL_MESSENGER_SETUP_DOC_LINK' => 'View Setup Guide (Supervisor, systemd, Cron)',
+    'LBL_MESSENGER_SETUP' => 'إعدادات المهام الخلفية',
+    'LBL_MESSENGER_SETUP_DESC1' => 'تتم معالجة مهام الترحيل في الخلفية.',
+    'LBL_MESSENGER_SETUP_DESC2' => 'لضمان اكتمال هذه المهام بنجاح، الرجاء التأكد من تشغيل عامل Symfony Messenger.',
+    'LBL_MESSENGER_SETUP_DESC3' => 'بدون عامل نشط، ستبقى المهام في حالة "Pending".',
+    'LBL_MESSENGER_SETUP_DOC_LINK' => 'عرض دليل الإعداد (Supervisor, systemd, Cron)',
 ];

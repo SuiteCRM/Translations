@@ -55,14 +55,14 @@ $mod_strings = array(
     'LBL_GRANT_TYPE'=> 'Type Subvention',
     'LBL_SCOPES'=> 'Étendues',
     'LBL_REVOKE_TOKEN'=> 'Révoque le jeton',
-    'LBL_REVOKE_TOKENS'=> 'Revoke Tokens',
+    'LBL_REVOKE_TOKENS'=> 'Révoquer les jetons',
     'LBL_CLIENT_NAME'=> 'Nom Client',
     'LBL_USER' => 'Utilisateur Associé',
     'LBL_IS_ACTIVE' => 'Jetons actifs seulement',
 
     'LNK_OAUTH2_TOKEN_LIST'=> 'Liste Jetons OAuth2',
     'LNK_OAUTH2_CLIENT_LIST' => 'Liste Clients OAuth2',
-    'LNK_OAUTH2_AUTHCODE_LIST' => 'List OAuth2 Authorization Codes',
+    'LNK_OAUTH2_AUTHCODE_LIST' => 'Liste des codes d\'autorisation OAuth2',
     
     'LNK_NEW_OAUTH2_CLIENT' => 'Créer un client OAuth2',
     'LNK_NEW_OAUTH2_PASSWORD_CLIENT' => 'Nouveau Mot de passe Client',
@@ -72,6 +72,6 @@ $mod_strings = array(
 
     'LBL_ACCESS_TOKEN' => 'Jeton d’accès',
     'LBL_REFRESH_TOKEN' => 'Jeton de rafraichissement',
-    'LBL_DELETE_CONFIRMATION' => 'Are you sure you want to delete this record? The client will not be granted an authorization code any more.',
-    'LBL_REVOKE_AND_DELETE_BUTTON_LABEL' => 'Revoke and Delete',
+    'LBL_DELETE_CONFIRMATION' => 'Voulez-vous vraiment supprimer cet enregistrement ? Le client ne se verra plus accorder de code d\'autorisation.',
+    'LBL_REVOKE_AND_DELETE_BUTTON_LABEL' => 'Révoquer et supprimer',
 );

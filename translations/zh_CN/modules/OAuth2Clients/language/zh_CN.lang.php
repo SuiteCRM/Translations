@@ -66,7 +66,7 @@ $mod_strings = [
 
     'LNK_OAUTH2_TOKEN_LIST'=> '列出OAuth2令牌',
     'LNK_OAUTH2_CLIENT_LIST' => '列出Oauth2 客户端',
-    'LNK_OAUTH2_AUTHCODE_LIST' => 'List OAuth2 Authorization Codes',
+    'LNK_OAUTH2_AUTHCODE_LIST' => 'OAuth2 授权码列表',
 
     'LNK_NEW_OAUTH2_CLIENT' => '创建OAuth2客户端',
     'LNK_NEW_OAUTH2_PASSWORD_CLIENT' => '新密码客户端',

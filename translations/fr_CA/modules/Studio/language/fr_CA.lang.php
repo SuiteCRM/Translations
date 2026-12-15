@@ -53,9 +53,9 @@ $mod_strings = array(
     'LBL_FAILED_TO_SAVE' => 'Échec Sauvegarde',
     'LBL_CONFIRM_UNSAVE' => 'Toutes les modifications seront perdues. Êtes-vous sûr de vouloir continuer ?',
     'LBL_PUBLISHING' => 'Publication ...',
-    'LBL_PUBLISHED' => 'Published',
+    'LBL_PUBLISHED' => 'Publié',
     'LBL_FAILED_PUBLISHED' => 'Échec Publication',
-    'LBL_DROP_HERE' => '[Drop Here]',
+    'LBL_DROP_HERE' => '[Déposez ici]',
 
 //CUSTOM FIELDS
     'LBL_NAME' => 'Nom',
@@ -82,7 +82,7 @@ $mod_strings = array(
     'LBL_SW_MIGRATE_CUSTOMFIELDS' => 'Migrer Champs Personnalisés',
 
 // JS LABELS
-    'LBL_REBUILD_JAVASCRIPT_LANG_DESC_SHORT' => 'Rebuilds javascript versions of language files',
+    'LBL_REBUILD_JAVASCRIPT_LANG_DESC_SHORT' => 'Reconstruit les versions javascript des fichiers de langue',
     'LBL_REBUILD_JAVASCRIPT_LANG_DESC' => 'Les fichiers de cache des fichiers de langues ont été supprimés : ils seront reconstruits automatiquement lorsque necessaire.',
 
 

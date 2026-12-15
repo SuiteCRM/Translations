@@ -43,9 +43,9 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_ID' => 'ID',
-    'LBL_DATE_ENTERED' => 'Datum Skapad',
-    'LBL_DATE_MODIFIED' => 'Ändringsdatum',
+    'LBL_ID' => 'Id',
+    'LBL_DATE_ENTERED' => 'Skapat datum',
+    'LBL_DATE_MODIFIED' => 'Ändrat datum',
     'LBL_MODIFIED' => 'Ändrad av',
     'LBL_MODIFIED_NAME' => 'Ändrad av namn',
     'LBL_CREATED' => 'Skapad av',
@@ -57,7 +57,7 @@ $mod_strings = array(
     'LBL_LIST_NAME' => 'Namn',
     'LBL_EDIT_BUTTON' => 'Redigera',
     'LBL_REMOVE' => 'Ta bort',
-    'LBL_ASSIGNED_TO_ID' => 'Tilldelat användar-id',
+    'LBL_ASSIGNED_TO_ID' => 'Tilldelad användar-id',
     'LBL_ASSIGNED_TO_NAME' => 'Tilldelad till',
     'LBL_LIST_FORM_TITLE' => 'Fältlista',
     'LBL_MODULE_NAME' => 'Fält',
@@ -72,8 +72,8 @@ $mod_strings = array(
     'LBL_ORDER' => 'Ordning',
     'LBL_MODULE_PATH' => 'Modul',
     'LBL_FIELD' => 'Fält',
-    'LBL_DISPLAY' => 'Visning',
-    'LBL_LINK' => 'Länka',
+    'LBL_DISPLAY' => 'Visa',
+    'LBL_LINK' => 'Länk',
     'LBL_LABEL' => 'Etikett',
     'LBL_FUNCTION' => 'Funktion',
     'LBL_SORT' => 'Sortera',

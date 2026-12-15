@@ -46,7 +46,7 @@ $mod_strings = array(
 
     'LBL_NAME' => 'Nom',
     'LBL_NUMBER' => 'Numéro :',
-    'LBL_STATUS' => 'Status:',
+    'LBL_STATUS' => 'Statut :',
     'LBL_PRIORITY' => 'Priorité :',
     'LBL_DESCRIPTION' => 'Description :',
     'LBL_RESOLUTION' => 'Résolution',

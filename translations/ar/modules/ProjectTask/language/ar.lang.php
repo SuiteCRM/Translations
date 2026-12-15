@@ -83,7 +83,7 @@ $mod_strings = array(
 
     'LBL_LIST_NAME' => 'الاسم',
     'LBL_LIST_PARENT_NAME' => 'مشروع',
-    'LBL_SEARCH_FORM_TITLE' => 'Project Task Search',
+    'LBL_SEARCH_FORM_TITLE' => 'بحث مهام المشروع',
     'LBL_LIST_PERCENT_COMPLETE' => '٪ الإنجاز',
     'LBL_LIST_STATUS' => 'الحالة',
     'LBL_LIST_ASSIGNED_USER_ID' => 'أسند إلى',
@@ -91,7 +91,7 @@ $mod_strings = array(
     'LBL_LIST_PRIORITY' => 'الأولوية',
     'LBL_LIST_CLOSE' => 'إغلاق',
     'LBL_PROJECT_NAME' => 'اسم المشروع',
-    'LBL_LIST_FORM_TITLE' => 'Project Task List',
+    'LBL_LIST_FORM_TITLE' => 'قائمة مهام المشروع',
 
     'LNK_NEW_PROJECT' => 'إنشاء مشروع',
     'LNK_PROJECT_LIST' => 'قائمة المشاريع',

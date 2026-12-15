@@ -43,7 +43,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_NAME' => 'Job Name',
+    'LBL_NAME' => '任务名称',
     'LBL_EXECUTE_TIME' => '执行时间',
     'LBL_SCHEDULER_ID' => 'Scheduler',
     'LBL_STATUS' => '状态',

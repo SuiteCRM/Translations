@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => '다중선택 리스트',
     'COLUMN_TITLE_PRECISION' => '정밀도',
     'LBL_MODULE' => '모듈',
+    'LBL_RELATIONSHIP' => 'Relationship',
     'COLUMN_TITLE_MASS_UPDATE' => '일괄 변경',
     'COLUMN_TITLE_IMPORTABLE' => '가져오기 가능',
     'COLUMN_TITLE_DUPLICATE_MERGE' => '중복 병합',

@@ -137,7 +137,7 @@ $mod_strings = array(
     'LBL_NO_ACCESS' => 'ليس لديك صلاحية لإنشاء $module',
     'LBL_SCHEDULING_FORM_TITLE' => 'قائمة الموارد',
     'LBL_NONE' => 'لاشئ',
-    'LBL_TASKS_NOT_FOUND' => 'There are no Tasks to build the Gantt Table',
+    'LBL_TASKS_NOT_FOUND' => 'لا توجد مهام لإنشاء جدول جانت',
 
     'LBL_AM_PROJECTTEMPLATES_PROJECT_1_FROM_PROJECT_TITLE' => 'قوالب المشروع: المشروع من عنوان المشروع',
 

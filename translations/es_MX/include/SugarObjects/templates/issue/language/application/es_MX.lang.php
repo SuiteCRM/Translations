@@ -66,8 +66,8 @@ $app_list_strings = array(
     $object_name . '_resolution_dom' => array(
         '' => '',
         'Accepted' => 'Aceptado',
-        'Duplicate' => 'Duplicate',
-        'Closed' => 'Closed',
+        'Duplicate' => 'Duplicado',
+        'Closed' => 'Cerrado',
         'Out of Date' => 'Expirada',
         'Invalid' => 'Inválido',
     ),

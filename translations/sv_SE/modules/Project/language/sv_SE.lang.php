@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Resurslista',
     'LBL_REMOVE' => 'Ta bort',
     'LBL_VIEW_DETAIL' => 'Visa detaljer',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Ta hänsyn till arbetsdagar',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
 
     'LBL_IMPORT_PROJECTS' => 'Importera projekt',
 

@@ -45,7 +45,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = array(
     'LBL_MODULE_NAME' => 'Kontrahenci',
     'LBL_MODULE_TITLE' => 'Kontrahenci: Strona główna',
-    'LBL_SEARCH_FORM_TITLE' => 'Account Search',
+    'LBL_SEARCH_FORM_TITLE' => 'Szukaj kontrahentów',
     'LBL_LIST_FORM_TITLE' => 'Lista kontrahentów',
     'LBL_NEW_FORM_TITLE' => 'Utwórz Kontrahenta',
     'LNK_NEW_CONTACT' => 'Utwórz Kontakt',

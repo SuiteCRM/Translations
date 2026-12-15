@@ -969,12 +969,12 @@ $app_list_strings = array(
     'dom_meeting_accept_options' => array(
         'accept' => 'Kabul et',
         'decline' => 'Reddet',
-        'tentative' => 'Belki',
+        'tentative' => 'Belirsiz',
     ),
     'dom_meeting_accept_status' => array(
         'accept' => 'Onaylandı',
         'decline' => 'Reddedilmiş',
-        'tentative' => 'Kesin değil',
+        'tentative' => 'Belirsiz',
         'none' => 'Yok',
     ),
     'duration_intervals' => array(
@@ -2438,7 +2438,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'SugarCRM tarafından sunuluyor',
     'LBL_SUITE_DESC1' => 'SuiteCRM <a href="https://suitecrm.com/">SuiteCRM Ltd</a> tarafından geliştirilmiş ve bir araya getirilmiştir. Bu program herhangi bir garanti verilmeden OLDUĞU GİBİ sunulmaktadır. AGPLv3 koşulları altında lisanslanmıştır.',
     'LBL_SUITE_DESC2' => 'Bu program özgür ve ücretsiz bir yazılımdır. Yeniden dağıtılabilir ve Özgür Yazılım Vakfı tarafından yayınlanan GNU Affero Genel Kamu Lisansı sürüm 3 koşulları altında, kaynak kodu üst bilgisinde belirtilen ek izin ile birlikte değiştirilebilir.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM, SuiteCRM Ltd kuruluşunun ticari markasıdır. Diğer tüm kuruluş ve ürün adları ilgili kuruluşların ticari markaları olabilir.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM, SuiteCRM Ltd. kuruluşunun ticari markasıdır. Diğer tüm kuruluş ve ürün adları ilgili kuruluşların ticari markaları olabilir.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Parolayı sıfırla',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Abone olma onayı e-postası gönderildi',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Abone olma onayı e-postası yalnızca Hesaplar/İlgililer/Potansiyeller/Adaylara gönderilsin',
@@ -2477,6 +2477,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'İki adımlı doğrulama kapalı',
     'LBL_FACTOR_AUTH_SUCCESS' => 'İki adımlı doğrulama başarılı',
     'LBL_FACTOR_AUTH_FAIL' => "İki adımlı doğrulama yapılamadı. Yeniden deneyin.",
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Too many incorrect codes. Try again later.',
 
     'LBL_VERIFY_2FA' => 'Kodu doğrula',
     'LBL_TWO_FACTOR_AUTH' => 'İki adımlı doğrulama',
@@ -4474,6 +4475,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Silinecek belge sürümü bulunamad
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Bu sürümü silmek istediğinize emin misiniz?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Belge bulunamadı.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'Eklenmiş bir ya da birkaç belge silinmiş ve gönderilemez.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'You do not have access to one or more of the attachments, so the email was not sent.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'Bu kayıt henüz işlenirken yok sayılamaz.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Yok sayılamadı. Lütfen yeniden deneyin.';

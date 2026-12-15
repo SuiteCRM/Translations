@@ -106,5 +106,5 @@ $mod_strings = array(
     'LBL_SUBMIT' => '提交',
     'LBL_STARS' => '星标',
     'LBL_SURVEY_CLOSE_RESPONSE' => '感谢您的兴趣，但这个调查现在已经结束。',
-    'LBL_SURVEY_THANKS' => 'Thanks for completing this survey.',
+    'LBL_SURVEY_THANKS' => '感谢您完成本次调查。',
 );

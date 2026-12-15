@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => '多選清單',
     'COLUMN_TITLE_PRECISION' => '精確度',
     'LBL_MODULE' => 'Module',
+    'LBL_RELATIONSHIP' => 'Relationship',
     'COLUMN_TITLE_MASS_UPDATE' => '批量更新',
     'COLUMN_TITLE_IMPORTABLE' => '可導入',
     'COLUMN_TITLE_DUPLICATE_MERGE' => '合併重複',

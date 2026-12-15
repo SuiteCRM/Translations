@@ -87,19 +87,19 @@ $mod_strings = array(
     //document list view.
     'LBL_LIST_FORM_TITLE' => 'Liste Document',
     'LBL_LIST_DOCUMENT' => 'Document',
-    'LBL_LIST_CATEGORY' => 'Category',
-    'LBL_LIST_SUBCATEGORY' => 'Sub Category',
+    'LBL_LIST_CATEGORY' => 'Catégorie',
+    'LBL_LIST_SUBCATEGORY' => 'Sous-catégorie',
     'LBL_LIST_REVISION' => 'Révision',
     'LBL_LIST_LAST_REV_CREATOR' => 'Publié par',
     'LBL_LIST_LAST_REV_DATE' => 'Date Version',
     'LBL_LIST_VIEW_DOCUMENT' => 'Vue',
     'LBL_LIST_ACTIVE_DATE' => 'Date Publication',
     'LBL_LIST_EXP_DATE' => 'Date Expiration',
-    'LBL_LIST_STATUS' => 'Status',
+    'LBL_LIST_STATUS' => 'Statut',
 
     //document search form.
     'LBL_SF_CATEGORY' => 'Catégorie:',
-    'LBL_SF_SUBCATEGORY' => 'Sub Category:',
+    'LBL_SF_SUBCATEGORY' => 'Sous-catégorie :',
 
     'DEF_CREATE_LOG' => 'Document créé',
 

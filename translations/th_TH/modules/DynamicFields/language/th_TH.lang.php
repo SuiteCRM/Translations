@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'เลือกหลายรายการ',
     'COLUMN_TITLE_PRECISION' => 'ความแม่นยำ',
     'LBL_MODULE' => 'โมดูล',
+    'LBL_RELATIONSHIP' => 'ความสัมพันธ์',
     'COLUMN_TITLE_MASS_UPDATE' => 'Mass Update',
     'COLUMN_TITLE_IMPORTABLE' => 'สามารถนำเข้าได้',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'ผสานรวม',

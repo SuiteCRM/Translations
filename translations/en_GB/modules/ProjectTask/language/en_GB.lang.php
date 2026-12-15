@@ -77,7 +77,7 @@ $mod_strings = array(
     'LBL_MILESTONE_FLAG' => 'Milestone:',
     'LBL_ESTIMATED_EFFORT' => 'Estimated Effort (hrs):',
     'LBL_ACTUAL_EFFORT' => 'Actual Effort (hrs):',
-    'LBL_UTILIZATION' => 'Utilization (%):',
+    'LBL_UTILIZATION' => 'Utilisation (%):',
     'LBL_DELETED' => 'Deleted:',
     'LBL_IMPORT_PROJECT_TASKS' => 'Import Project Tasks',
 

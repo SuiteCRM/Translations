@@ -43,13 +43,13 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_ROLE' => 'Role:',
-    'LBL_LANGUAGE' => 'Language:',
+    'LBL_ROLE' => 'Perfil:',
+    'LBL_LANGUAGE' => 'Idioma:',
     'LBL_MODULE_NAME' => 'Funções',
-    'LBL_MODULE_TITLE' => 'Roles: Home',
+    'LBL_MODULE_TITLE' => 'Perfis: Início',
     'LBL_SEARCH_FORM_TITLE' => 'Pesquisar funções',
     'LBL_LIST_FORM_TITLE' => 'Lista de funções',
-    'LNK_NEW_ROLE' => 'Create Role',
+    'LNK_NEW_ROLE' => 'Criar perfil',
     'LNK_ROLES' => 'Funções',
     'LBL_NAME' => 'Nome:',
     'LBL_DESCRIPTION' => 'Descrição:',
@@ -60,5 +60,5 @@ $mod_strings = array(
     'LBL_USERS' => 'Utilizadores',
 
     'LBL_USERS_SUBPANEL_TITLE' => 'Utilizadores',
-    'LBL_MODULES' => 'Modules',
+    'LBL_MODULES' => 'Módulos',
 );

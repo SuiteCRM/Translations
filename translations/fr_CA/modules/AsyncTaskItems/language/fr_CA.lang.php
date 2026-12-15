@@ -30,8 +30,8 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = [
-    'LBL_MODULE_NAME' => 'Éléments de Tâche Asynchrone',
-    'LBL_MODULE_TITLE' => 'Éléments de Tâche Asynchrone',
+    'LBL_MODULE_NAME' => 'Éléments de tâche asynchrone',
+    'LBL_MODULE_TITLE' => 'Éléments de tâche asynchrone',
     'LBL_LIST_FORM_TITLE' => 'Liste des éléments de tâches asynchrones',
     'LBL_SEARCH_FORM_TITLE' => 'Rechercher dans les éléments de la tâche Asynchrone',
     'LBL_ID' => 'ID',
@@ -42,7 +42,7 @@ $mod_strings = [
     'LBL_ITEM_KEY' => 'Clé de l\'élément',
     'LBL_ITEM_NAME' => 'Élément',
     'LBL_ITEM_MODULE' => 'Module d\'élément',
-    'LBL_STATUS' => 'Etat',
+    'LBL_STATUS' => 'Statut',
     'LBL_ERROR_MESSAGE' => 'Message d\'erreur',
     'LBL_DATA' => 'Données',
     'LBL_RESULT_DATA' => 'Données de résultat',

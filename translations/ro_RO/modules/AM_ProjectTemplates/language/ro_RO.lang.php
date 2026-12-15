@@ -137,7 +137,7 @@ $mod_strings = array(
     'LBL_NO_ACCESS' => 'Nu aveți acces pentru a crea $module',
     'LBL_SCHEDULING_FORM_TITLE' => 'Listă Resurse',
     'LBL_NONE' => 'Niciunul',
-    'LBL_TASKS_NOT_FOUND' => 'There are no Tasks to build the Gantt Table',
+    'LBL_TASKS_NOT_FOUND' => 'Nu există Sarcini pentru construirea tabelului Gantt',
 
     'LBL_AM_PROJECTTEMPLATES_PROJECT_1_FROM_PROJECT_TITLE' => 'Șabloane de proiect: Proiect din titlul proiectului',
 

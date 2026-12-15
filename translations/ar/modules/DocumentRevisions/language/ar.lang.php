@@ -45,7 +45,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = array(
     //module
     'LBL_MODULE_NAME' => 'مراجعة الوثيقة',
-    'LBL_NEW_REVISION' => 'Add Revision',
+    'LBL_NEW_REVISION' => 'إضافة مراجعة',
 
     'LNK_NEW_DOCUMENT' => 'إنشاء وثيقة',
     'LNK_DOCUMENT_LIST' => 'عرض الوثائق',
@@ -71,7 +71,7 @@ $mod_strings = array(
     //document revisions.
     'LBL_REV_LIST_REVISION' => 'مراجعة',
     'LBL_REV_LIST_ENTERED' => 'تاريخ الإنشاء',
-    'LBL_REV_LIST_CREATED' => 'Created by',
+    'LBL_REV_LIST_CREATED' => 'أنشئ بواسطة',
     'LBL_REV_LIST_LOG' => 'سجل التغييرات',
     'LBL_REV_LIST_FILENAME' => 'الملف',
 

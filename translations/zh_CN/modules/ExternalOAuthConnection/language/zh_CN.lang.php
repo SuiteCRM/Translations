@@ -93,7 +93,7 @@ $mod_strings = [
     'LNK_LIST_CREATE_NEW_PERSONAL' => '新建个人连接',
     'LNK_LIST_CREATE_NEW_GROUP' => '新建群组连接',
     'LNK_LIST_INBOUND_EMAILS' => '邮件接收账户',
-    'LNK_LIST_OUTBOUND_EMAILS' => 'Outbound Email Accounts',
+    'LNK_LIST_OUTBOUND_EMAILS' => '发件邮箱账户',
     'LNK_LIST_EXTERNAL_OAUTH_PROVIDERS' => '外部 OAuth 提供程序',
 
     'LBL_OWNER' => '负责人',

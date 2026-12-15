@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'Seznam s vícenásobným výběrem',
     'COLUMN_TITLE_PRECISION' => 'Přesnost',
     'LBL_MODULE' => 'Modul',
+    'LBL_RELATIONSHIP' => 'Relationship',
     'COLUMN_TITLE_MASS_UPDATE' => 'Hromadná aktualizace',
     'COLUMN_TITLE_IMPORTABLE' => 'Importovatelné',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'Duplicitní sloučení',

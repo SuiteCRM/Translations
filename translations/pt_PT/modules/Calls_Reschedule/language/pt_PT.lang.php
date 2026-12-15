@@ -66,9 +66,9 @@ $mod_strings = array(
     'LNK_NEW_RECORD' => 'Criar reagendamento',
     'LNK_LIST' => 'Ver reagendamento',
     'LBL_SEARCH_FORM_TITLE' => 'Procurar reagendamento',
-    'LBL_HISTORY_SUBPANEL_TITLE' => 'View History',
+    'LBL_HISTORY_SUBPANEL_TITLE' => 'Ver histórico',
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Atividades',
     'LBL_NEW_FORM_TITLE' => 'Criar reagendamento',
-    'LBL_REASON' => 'Reason',
+    'LBL_REASON' => 'Motivo',
     'LBL_CALLS' => 'Chamadas',
 );

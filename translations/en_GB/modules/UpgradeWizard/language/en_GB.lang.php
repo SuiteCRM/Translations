@@ -149,7 +149,7 @@ $mod_strings = array(
     'LBL_UW_MODULE_READY' => 'Module is ready to be installed. Click Commit to proceed with installation.',
     'LBL_UW_NO_INSTALLED_UPGRADES' => 'No recorded Upgrades detected.',
     'LBL_UW_NONE' => 'None',
-    'LBL_UW_OVERWRITE_DESC' => 'All changed files will be overwritten, including any code customizations and template changes you have made. Are you sure you want to proceed?',
+    'LBL_UW_OVERWRITE_DESC' => 'All changed files will be overwritten, including any code customisations and template changes you have made. Are you sure you want to proceed?',
 
     'LBL_UW_PREFLIGHT_ADD_TASK' => 'Create Task Item for Manual Merge?',
     'LBL_UW_PREFLIGHT_EMAIL_REMINDER' => 'Email Yourself a Reminder for Manual Merge?',

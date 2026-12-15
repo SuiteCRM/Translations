@@ -49,7 +49,7 @@ $mod_strings = array(
     'LBL_LIST_FORM_TITLE' => 'Liste des ventes',
     'LBL_NAME' => 'Nom de la vente',
     'LBL_LIST_SALE_NAME' => 'Nom',
-    'LBL_LIST_ACCOUNT_NAME' => 'Account Name',
+    'LBL_LIST_ACCOUNT_NAME' => 'Nom du compte',
     'LBL_LIST_AMOUNT' => 'Montant',
     'LBL_LIST_DATE_CLOSED' => 'Fermer',
     'LBL_LIST_SALE_STAGE' => 'Phase de vente',
@@ -75,7 +75,7 @@ $mod_strings = array(
     'MSG_DUPLICATE' => 'Possibilité de doublon des ventes. Vous pouvez sélectionner une affaire dans la liste ci dessous ou cliquer sur "Sauvegarder" pour poursuivre la création.',
     'LBL_NEW_FORM_TITLE' => 'Créer une vente',
     'ERR_DELETE_RECORD' => 'Un numéro d&#39;enregistrement doit être spécifié pour toute suppression.',
-    'LBL_DEFAULT_SUBPANEL_TITLE' => 'Sale',
+    'LBL_DEFAULT_SUBPANEL_TITLE' => 'Vente',
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Activités',
     'LBL_HISTORY_SUBPANEL_TITLE' => 'Historique',
 

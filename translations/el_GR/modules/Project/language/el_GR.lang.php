@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Λίστα Πόρων',
     'LBL_REMOVE' => 'Remove',
     'LBL_VIEW_DETAIL' => 'Προβολή Λεπτομερειών',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Λάβετε υπόψιν Εργάσιμες ημέρες',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
 
     'LBL_IMPORT_PROJECTS' => 'Import Projects',
 

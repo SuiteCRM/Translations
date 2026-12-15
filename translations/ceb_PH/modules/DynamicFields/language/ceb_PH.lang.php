@@ -81,6 +81,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'Multi nga Pili-a ang Lista',
     'COLUMN_TITLE_PRECISION' => 'Matakdo',
     'LBL_MODULE' => 'Mga Module',
+    'LBL_RELATIONSHIP' => 'Relasyon nga Id',
     'COLUMN_TITLE_MASS_UPDATE' => 'Pag-update sa masa',
     'COLUMN_TITLE_IMPORTABLE' => 'Maimportar',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'I-duplikit ang Langkob',

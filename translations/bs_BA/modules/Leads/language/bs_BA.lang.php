@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => 'Odjel:',
     'LBL_DESCRIPTION' => 'Opis:',
     'LBL_DO_NOT_CALL' => 'Ne zvati:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Dokumenti',
     'LBL_DUPLICATE' => 'Slični potencijalni kupci',
     'LBL_EMAIL_ADDRESS' => 'Email adresa:',
     'LBL_EMAIL_OPT_OUT' => 'E-pošta za odjavu:',

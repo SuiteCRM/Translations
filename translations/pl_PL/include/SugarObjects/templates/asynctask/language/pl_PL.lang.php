@@ -61,48 +61,48 @@ $mod_strings = [
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Działania',
 
     // Async task field labels
-    'LBL_DATA' => 'Data',
+    'LBL_DATA' => 'Dane',
     'LBL_TYPE' => 'Typ',
-    'LBL_ESTIMATED_RUN_TIME' => 'Run time estimate',
+    'LBL_ESTIMATED_RUN_TIME' => 'Szacowany czas wykonania',
     'LBL_STATUS' => 'Status',
-    'LBL_SERVICE_KEY' => 'Service Key',
-    'LBL_LAST_RUN_DATETIME' => 'Last Run',
+    'LBL_SERVICE_KEY' => 'Klucz usługi',
+    'LBL_LAST_RUN_DATETIME' => 'Ostatnie uruchomienie',
     'LBL_ATTACHMENTS' => 'Załączniki',
-    'LBL_PHASE' => 'Phase',
+    'LBL_PHASE' => 'Faza',
     'LBL_OWNER' => 'Właściciel',
 
     // Progress field labels
-    'LBL_PROGRESS' => 'Progress',
-    'LBL_PROGRESS_PERCENT' => 'Percent',
-    'LBL_PROGRESS_COMPLETED' => 'Completed',
+    'LBL_PROGRESS' => 'Postęp',
+    'LBL_PROGRESS_PERCENT' => 'Procent',
+    'LBL_PROGRESS_COMPLETED' => 'Zakończone',
     'LBL_PROGRESS_FAILED' => 'Nieudany',
     'LBL_PROGRESS_PERCENT_TPL' => '{{fields.progress.attributes.percent|default:-}}% ({{fields.progress.attributes.completed|default:-}} successful, {{fields.progress.attributes.failed|default:-}} failed / {{fields.progress.attributes.total|default:-}} total)',
-    'LBL_PROGRESS_NOT_STARTED' => 'Not started',
-    'LBL_PROGRESS_QUEUING_TPL' => 'Queueing: {{fields.progress.attributes.total|default:0}} items enqueued',
+    'LBL_PROGRESS_NOT_STARTED' => 'Nie rozpoczęto',
+    'LBL_PROGRESS_QUEUING_TPL' => 'Kolejkowanie: {{fields.progress.attributes.total|default:0}} elementów w kolejce',
 
     // Action labels — button text (shared across modules)
-    'LBL_RETRY' => 'Retry',
-    'LBL_RERUN' => 'Re-run',
+    'LBL_RETRY' => 'Ponów',
+    'LBL_RERUN' => 'Uruchom ponownie',
     'LBL_DISMISS' => 'Odrzuć',
     'LBL_DELETE' => 'Usuń',
-    'LBL_DELETE_COMPLETED_CONFIRMATION' => 'Are you sure you want to delete this completed task?',
-    'LBL_DELETE_COMPLETED_WITH_FAILURES_CONFIRMATION' => 'This task completed with failures. Deleting it will remove all task data including failed item details. Are you sure you want to proceed?',
-    'LBL_DELETE_FAILED_CONFIRMATION' => 'This task has failed. Deleting it will remove all task data including error details. Are you sure you want to proceed?',
+    'LBL_DELETE_COMPLETED_CONFIRMATION' => 'Czy na pewno chcesz usunąć to zakończone zadanie?',
+    'LBL_DELETE_COMPLETED_WITH_FAILURES_CONFIRMATION' => 'To zadanie zakończyło się z błędami. Usunięcie go spowoduje usunięcie wszystkich danych zadania, w tym szczegółów elementów, które się nie powiodły. Czy na pewno chcesz kontynuować?',
+    'LBL_DELETE_FAILED_CONFIRMATION' => 'To zadanie nie powiodło się. Usunięcie go spowoduje usunięcie wszystkich danych zadania, w tym szczegółów błędów. Czy na pewno chcesz kontynuować?',
 
     // Retry action messages (shared — generic phrasing)
-    'LBL_RETRY_CONFIRMATION' => 'Are you sure you want to retry? This will re-queue all failed items for processing.',
-    'LBL_RETRY_SUCCESS' => 'Failed items have been re-queued for processing.',
+    'LBL_RETRY_CONFIRMATION' => 'Czy na pewno chcesz ponowić? Spowoduje to ponowne zakolejkowanie wszystkich nieudanych elementów do przetworzenia.',
+    'LBL_RETRY_SUCCESS' => 'Nieudane elementy zostały ponownie zakolejkowane do przetworzenia.',
 
     // Retry-failed action messages (shared)
-    'LBL_RETRY_FAILED' => 'Retry Failed',
-    'LBL_RETRY_FAILED_CONFIRMATION' => 'Are you sure you want to retry? This will re-queue all failed items for processing.',
-    'LBL_RETRY_FAILED_SUCCESS' => 'Failed items have been re-queued for processing.',
+    'LBL_RETRY_FAILED' => 'Ponów nieudane',
+    'LBL_RETRY_FAILED_CONFIRMATION' => 'Czy na pewno chcesz ponowić? Spowoduje to ponowne zakolejkowanie wszystkich nieudanych elementów do przetworzenia.',
+    'LBL_RETRY_FAILED_SUCCESS' => 'Nieudane elementy zostały ponownie zakolejkowane do przetworzenia.',
 
     // Capability flag field labels
-    'LBL_ALLOW_FAILURE_RETRY_ACTION' => 'Allow Failure Retry Action',
-    'LBL_ALLOW_FAILURE_RERUN_ACTION' => 'Allow Failure Rerun Action',
+    'LBL_ALLOW_FAILURE_RETRY_ACTION' => 'Zezwalaj na akcję ponowienia po błędzie',
+    'LBL_ALLOW_FAILURE_RERUN_ACTION' => 'Zezwalaj na akcję ponownego uruchomienia po błędzie',
 
     // Subpanel
-    'LBL_FAILED_ITEMS' => 'Failed Items',
-    'LBL_COMPLETED_ITEMS' => 'Completed Items',
+    'LBL_FAILED_ITEMS' => 'Nieudane elementy',
+    'LBL_COMPLETED_ITEMS' => 'Zakończone elementy',
 ];

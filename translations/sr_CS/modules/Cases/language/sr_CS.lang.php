@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Dodaci:',
 
     'LBL_AOP_CASE_EVENTS' => 'Case Events',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Prilozi za slučaj:',
     'LBL_ADD_CASE_FILE' => 'Dodaj fajl',
     'LBL_REMOVE_CASE_FILE' => 'Ukloni fajl',
     'LBL_SELECT_CASE_DOCUMENT' => 'Izaberi dokument',

@@ -166,6 +166,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'შესაძლებლობები',
     'LBL_CASES_SUBPANEL_TITLE' => 'შემთხვევები',
     'LBL_BUGS_SUBPANEL_TITLE' => 'შეცდომები',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'დოკუმენტები',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'მოსამზადებელი პროცესი',
 
     'LBL_AOS_CONTRACTS' => 'კონტრაქტები',
 

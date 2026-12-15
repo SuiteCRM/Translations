@@ -78,5 +78,5 @@ $mod_strings = array(
     'LBL_MULTIPLE_RUNS' => 'التشغيل المتكرر',
     'LBL_RUN_WHEN' => 'تشغيل',
     'LBL_RUN_ON_IMPORT' => 'تشغيل عند الاستيراد',
-    'LBL_ACTION_NAME_NOT_ALLOWED' => 'Action name not allowed.',
+    'LBL_ACTION_NAME_NOT_ALLOWED' => 'اسم الإجراء غير مسموح به.',
 );

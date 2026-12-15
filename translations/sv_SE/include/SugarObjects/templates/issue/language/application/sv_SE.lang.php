@@ -46,29 +46,29 @@ $object_name = strtolower($object_name);
 $app_list_strings = array(
 
     $object_name . '_type_dom' => array(
-        'Administration' => 'Administrering',
+        'Administration' => 'Administration',
         'Product' => 'Produkt',
         'User' => 'Användare',
     ),
     $object_name . '_status_dom' => array(
         'New' => 'Ny',
         'Assigned' => 'Tilldelad',
-        'Closed' => 'Stängt',
-        'Pending Input' => 'Inväntar uppgifter',
-        'Rejected' => 'Avslag',
-        'Duplicate' => 'Dublett',
+        'Closed' => 'Stängd',
+        'Pending Input' => 'Väntar på indata',
+        'Rejected' => 'Avvisad',
+        'Duplicate' => 'Dubblett',
     ),
     $object_name . '_priority_dom' => array(
         'P1' => 'Hög',
-        'P2' => 'Medium',
+        'P2' => 'Medel',
         'P3' => 'Låg',
     ),
     $object_name . '_resolution_dom' => array(
         '' => '',
-        'Accepted' => 'Accepterad',
-        'Duplicate' => 'Duplicera',
+        'Accepted' => 'Godtagen',
+        'Duplicate' => 'Dubblett',
         'Closed' => 'Stängd',
-        'Out of Date' => 'Utgått',
+        'Out of Date' => 'Inaktuell',
         'Invalid' => 'Ogiltig',
     ),
 );
