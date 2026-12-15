@@ -59,7 +59,7 @@ $mod_strings = array(
     'LBL_OOTB_REMOVE_DOCUMENTS_FROM_FS' => 'Usówanie wszstkich dokumentów z systemu plików',
     'LBL_OOTB_GOOGLE_CAL_SYNC' => 'Synchronizacja z kalendarzem Google',
     'LBL_OOTB_ELASTIC_INDEX' => 'Uruchom indeks Elasticsearch',
-    'LBL_OOTB_CAL_ACC_SYNC' => 'Calendar Accounts Sync',
+    'LBL_OOTB_CAL_ACC_SYNC' => 'Synchronizacja kont kalendarza',
 
 // List Labels
     'LBL_LIST_JOB_INTERVAL' => 'Interwał:',
@@ -94,7 +94,7 @@ $mod_strings = array(
     'LBL_HOURS' => 'godziny',
     'LBL_DAY_OF_MONTH' => 'dzień miesiąca',
     'LBL_MONTHS' => 'miesiąc',
-    'LBL_DAY_OF_WEEK' => 'day',
+    'LBL_DAY_OF_WEEK' => 'dzień',
     'LBL_CRONTAB_EXAMPLES' => 'Powyżej użyto notacji crontaba.',
 // Labels
     'LBL_ALWAYS' => 'Zawsze',
@@ -118,11 +118,11 @@ $mod_strings = array(
     'LBL_TIME_FROM' => 'Aktywny od',
     'LBL_TIME_TO' => 'Aktywny do',
     'LBL_WARN_CURL_TITLE' => 'Ostrzeżenie cURL:',
-    'LBL_WARN_CURL' => 'Warning:',
+    'LBL_WARN_CURL' => 'Ostrzeżenie:',
     'LBL_WARN_NO_CURL' => 'Ten system nie posiada bibliotek cURL włączonych lub wkompilowanych w moduł PHP (--with-curl=/path/to/curl_library).  Skontaktuj się z Administratorem, aby rozwiązać ten problem.  Bez cURL nie można przeprowadzić harmonogramu.',
     'LBL_BASIC_OPTIONS' => 'Podstawowe ustawienia',
     'LBL_ADV_OPTIONS' => 'Opcje zaawansowane',
-    'LBL_TOGGLE_ADV' => 'Show Advanced Options',
+    'LBL_TOGGLE_ADV' => 'Pokaż opcje zaawansowane',
     'LBL_TOGGLE_BASIC' => 'Podstawowe ustawienia',
 // Links
     'LNK_LIST_SCHEDULER' => 'Planery',
@@ -161,7 +161,7 @@ $mod_strings = array(
     'LBL_PROCESSAOW_WORKFLOW' => 'Przetwarzaj procesy WorkFlow AOW (Advanced Open Workflow)',
 
     'LBL_RUNELASTICSEARCHINDEXERSCHEDULER' => 'Indeksator elasticsearch',
-    'LBL_CALENDARSYNCJOB' => 'Sync Calendar Accounts',
+    'LBL_CALENDARSYNCJOB' => 'Synchronizuj konta kalendarza',
 
     'LBL_SCHEDULER_TIMES' => 'Terminy Zadań cyklicznych',
     'LBL_SYNCGOOGLECALENDAR' => 'Synchronizacja kalendarzy Google',

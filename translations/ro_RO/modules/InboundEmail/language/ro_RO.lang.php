@@ -91,7 +91,7 @@ $mod_strings = array(
     'LBL_CREATE_CASE_REPLY_TEMPLATE' => 'Șablon auto-răspuns pentru Caz Nou',
     'LBL_CREATE_CASE_REPLY_TEMPLATE_HELP' => 'Selectați un răspuns automat pentru a notifica expeditorii de e-mail că a fost creat un caz. E-mailul conține numărul de caz din linia Subiect care aderă la setarea macro-ului de caz. Acest răspuns este trimis numai atunci când primul e-mail este primit de la destinatar.',
     'LBL_MAILBOX' => 'Directoare Monitorizate',
-    'LBL_PRIMARY_FOLDER' => 'Primary Folder',
+    'LBL_PRIMARY_FOLDER' => 'Folder principal',
     'LBL_TRASH_FOLDER' => 'Director Gunoi',
     'LBL_SENT_FOLDER' => 'Director Expediate',
     'LBL_SELECT' => 'Selectare',
@@ -141,10 +141,10 @@ $mod_strings = array(
     'LBL_WARN_IMAP' => 'Atenționări:',
     'LBL_WARN_NO_IMAP' => 'Emailul de Intrare <b>nu poate funcționa</b> fără bibliotecile c-client IMAP activate/compilate cu modulul PHP. Vă rugăm să vă contactați administratorul pentru rezolvarea acestei probleme.',
 
-    'LNK_LIST_CREATE_NEW_PERSONAL' => 'New Personal Inbound Email Account',
-    'LNK_LIST_CREATE_NEW_GROUP' => 'New Group Inbound Email Account',
-    'LNK_LIST_CREATE_NEW_CASES_TYPE' => 'New Case Handling Email Account',
-    'LNK_LIST_CREATE_NEW_BOUNCE' => 'New Bounce Handling Email Account',
+    'LNK_LIST_CREATE_NEW_PERSONAL' => 'Cont personal nou de e-mail primit',
+    'LNK_LIST_CREATE_NEW_GROUP' => 'Cont de grup nou de e-mail primit',
+    'LNK_LIST_CREATE_NEW_CASES_TYPE' => 'Cont nou de e-mail pentru gestionarea cazurilor',
+    'LNK_LIST_CREATE_NEW_BOUNCE' => 'Cont nou de e-mail pentru gestionarea mesajelor respinse',
     'LNK_LIST_MAILBOXES' => 'Intrare conturi de email',
     'LNK_LIST_OUTBOUND_EMAILS' => 'Conturi de e-mail de ieșire',
     'LNK_LIST_SCHEDULER' => 'Planificatorul',
@@ -170,7 +170,7 @@ $mod_strings = array(
     'LNK_QUICK_REPLY' => 'Răspuns',
     'LNK_SENT_EMAIL_LIST' => 'E-mailuri trimise',
     'LBL_EDIT_LAYOUT' => 'Editare machetă' /*for 508 compliance fix*/,
-    'LBL_TYPE_DIFFERENT' => 'External OAuth Connection type must be the SAME as the Inbound Email Account type',
+    'LBL_TYPE_DIFFERENT' => 'Tipul conexiunii OAuth externe trebuie să fie IDENTIC cu tipul contului de e-mail primit',
 
     'LBL_MODIFIED_BY' => 'Modificat De',
     'LBL_SERVICE' => 'Service',
@@ -222,9 +222,9 @@ $mod_strings = array(
     'LBL_SET_AS_DEFAULT_BUTTON' => 'Setează ca implicit',
 
     'LBL_MOVE_MESSAGES_TO_TRASH_AFTER_IMPORT' => 'Mutați mesajele în Gunoi după import?',
-    'LBL_LAST_IMPORT_RUN_DATETIME' => 'Last Import Run Date/Time',
-    'LBL_MAILBOX_LAST_IMPORTED_DAYS' => 'Last Imported Date Per Mailbox',
-    'LBL_EMAIL_IMPORT_PER_RUN_THRESHOLD' => 'Emails to Import Per Run',
-    'LBL_EMAIL_IMPORT_TIMEFRAME_START' => 'Import Timeframe Start',
-    'LBL_EMAIL_IMPORT_UNREAD_ONLY' => 'Import Unread Emails Only'
+    'LBL_LAST_IMPORT_RUN_DATETIME' => 'Data/ora ultimei rulări a importului',
+    'LBL_MAILBOX_LAST_IMPORTED_DAYS' => 'Data ultimului import per căsuță poștală',
+    'LBL_EMAIL_IMPORT_PER_RUN_THRESHOLD' => 'E-mailuri de importat per rulare',
+    'LBL_EMAIL_IMPORT_TIMEFRAME_START' => 'Început interval import',
+    'LBL_EMAIL_IMPORT_UNREAD_ONLY' => 'Importă doar e-mailurile necitite'
 );

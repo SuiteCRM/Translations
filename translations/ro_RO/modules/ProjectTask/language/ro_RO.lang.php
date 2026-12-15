@@ -83,7 +83,7 @@ $mod_strings = array(
 
     'LBL_LIST_NAME' => 'Prenume',
     'LBL_LIST_PARENT_NAME' => 'Proiect',
-    'LBL_SEARCH_FORM_TITLE' => 'Project Task Search',
+    'LBL_SEARCH_FORM_TITLE' => 'Căutare sarcini de proiect',
     'LBL_LIST_PERCENT_COMPLETE' => '% Complet',
     'LBL_LIST_STATUS' => 'Statut',
     'LBL_LIST_ASSIGNED_USER_ID' => 'Atribuit lui',
@@ -91,7 +91,7 @@ $mod_strings = array(
     'LBL_LIST_PRIORITY' => 'Prioritate',
     'LBL_LIST_CLOSE' => 'Închideți',
     'LBL_PROJECT_NAME' => 'Nume proiect',
-    'LBL_LIST_FORM_TITLE' => 'Project Task List',
+    'LBL_LIST_FORM_TITLE' => 'Listă sarcini de proiect',
 
     'LNK_NEW_PROJECT' => 'Creează proiect',
     'LNK_PROJECT_LIST' => 'Lista proiect',

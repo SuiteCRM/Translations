@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'وسائل کی فہرست',
     'LBL_REMOVE' => 'ختم کر دیں',
     'LBL_VIEW_DETAIL' => 'تفصیلات دیکھیں',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'کام کے دنوں پر غور کریں',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
 
     'LBL_IMPORT_PROJECTS' => 'Import Projects',
 

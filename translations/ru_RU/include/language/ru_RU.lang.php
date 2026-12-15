@@ -2219,7 +2219,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Работает на SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Эта программа — свободное программное обеспечение; по условиям лицензии GNU Affero General Public версии 3, опубликованной Фондом свободного программного обеспечения, вы можете распространять её и/или изменять её, включая указание дополнительных разрешений в заголовках исходного кода.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Сменить пароль',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Отправить подтверждающее эл. письмо',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Подтверждающее письмо отсылается только Аккаунтам/Контактам/Потенциальным клиентам/Изучающим комм. предложение',

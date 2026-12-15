@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Вкладення:',
 
     'LBL_AOP_CASE_EVENTS' => 'Події Звернень',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Прикладені до звернень файли:',
     'LBL_ADD_CASE_FILE' => 'Додати файл',
     'LBL_REMOVE_CASE_FILE' => 'Видалити файл',
     'LBL_SELECT_CASE_DOCUMENT' => 'Виберіть документ',

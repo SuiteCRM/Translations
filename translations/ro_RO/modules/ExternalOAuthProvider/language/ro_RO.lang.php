@@ -76,7 +76,7 @@ $mod_strings = [
     'LBL_TYPE' => 'Tip',
     'LBL_CONNECTOR' => 'Conector',
     'LBL_REDIRECT_URI' => 'URL-ul de redirecționare',
-    'LBL_REDIRECT_URI_TYPE' => 'Redirect URI Type',
+    'LBL_REDIRECT_URI_TYPE' => 'Tip URI de redirecționare',
 
     'LBL_CLIENT_ID' => 'Id client',
     'LBL_CLIENT_SECRET' => 'Secret client',
@@ -100,8 +100,8 @@ $mod_strings = [
     'LBL_OTHER' => 'Alta',
 
 
-    'LNK_LIST_CREATE_NEW_PERSONAL' => 'New Personal OAuth Provider',
-    'LNK_LIST_CREATE_NEW_GROUP' => 'New Group OAuth Provider',
+    'LNK_LIST_CREATE_NEW_PERSONAL' => 'Furnizor OAuth personal nou',
+    'LNK_LIST_CREATE_NEW_GROUP' => 'Furnizor OAuth de grup nou',
     'LNK_LIST_INBOUND_EMAILS' => 'Intrare conturi de email',
     'LNK_LIST_OUTBOUND_EMAILS' => 'Conturi de e-mail de ieșire',
     'LNK_LIST_EXTERNAL_OAUTH_CONNECTION' => 'Conexiuni OAuth externe',

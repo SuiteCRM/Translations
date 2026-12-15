@@ -164,6 +164,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'Pardavimai',
     'LBL_CASES_SUBPANEL_TITLE' => 'Aptarnavimai',
     'LBL_BUGS_SUBPANEL_TITLE' => 'Klaidų fiksavimas',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Dokumentai',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'Galimybės',
 
     'LBL_AOS_CONTRACTS' => 'Contracts',
 );

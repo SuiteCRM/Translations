@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Adjunts:',
 
     'LBL_AOP_CASE_EVENTS' => 'Case Events',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Adjunts de cas:',
     'LBL_ADD_CASE_FILE' => 'Afegir fitxer',
     'LBL_REMOVE_CASE_FILE' => 'Eliminar fitxer',
     'LBL_SELECT_CASE_DOCUMENT' => 'Seleccionar document',

@@ -43,7 +43,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_NAME' => 'Job Name',
+    'LBL_NAME' => 'Nazwa zadania',
     'LBL_EXECUTE_TIME' => 'Czas wykonania',
     'LBL_SCHEDULER_ID' => 'Zadanie cykliczne',
     'LBL_STATUS' => 'Status Zadania',

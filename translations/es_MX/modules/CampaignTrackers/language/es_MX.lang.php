@@ -48,7 +48,7 @@ $mod_strings = array(
     'LBL_TRACKER_URL' => 'URL de seguimiento',
     'LBL_TRACKER_NAME' => 'Nombre de seguimiento',
     'LBL_CAMPAIGN_ID' => 'ID Campaña',
-    'LBL_DATE_ENTERED' => 'Date Entered',
+    'LBL_DATE_ENTERED' => 'Fecha de creación',
     'LBL_DATE_MODIFIED' => 'Fecha de Modificación',
     'LBL_MODIFIED_USER_ID' => 'Modificado por',
     'LBL_CREATED_BY' => 'Creado Por',
@@ -63,10 +63,10 @@ $mod_strings = array(
 
     'LBL_SUBPANEL_TRACKER_NAME' => 'Nombre',
     'LBL_SUBPANEL_TRACKER_URL' => 'URL',
-    'LBL_SUBPANEL_TRACKER_KEY' => 'Key',
+    'LBL_SUBPANEL_TRACKER_KEY' => 'Clave',
     'LBL_EDIT_MESSAGE_URL' => 'URL para mensaje de campaña:',
     'LBL_EDIT_TRACKER_KEY' => 'Clave de seguimiento:',
     'LBL_EDIT_OPT_OUT' => '¿Enlace para rehusar?',
-    'LNK_CAMPAIGN_LIST' => 'Campaigns',
+    'LNK_CAMPAIGN_LIST' => 'Campañas',
     'LBL_EDIT_LAYOUT' => 'Editar diseño' /*for 508 compliance fix*/,
 );

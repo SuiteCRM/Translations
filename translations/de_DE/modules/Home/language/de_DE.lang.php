@@ -70,7 +70,7 @@ $mod_strings = array(
     'LBL_NO_RESULTS' => '<h2>Suche ergab keinen Treffer. Bitte wiederholen Sie die Suche.</h2><br>',
     'LBL_NO_RESULTS_TIPS' => '<h3>Such-Tipps:</h3><ul><li>Stellen Sie sicher, dass Sie die richtigen Kategorien gewählt haben.</li><li>Erweitern Sie Ihre Suchkriterien.</li><li>Falls Sie weiterhin keine Resultate finden, versuchen Sie es mit der Erweiterten Suche in dem jeweiligen Modul...</li></ul>',
 
-    'LBL_ADD_DASHLETS' => 'Add SuiteCRM Dashlets',
+    'LBL_ADD_DASHLETS' => 'SuiteCRM Dashlets hinzufügen',
     'LBL_WEBSITE_TITLE' => 'Webseite',
     'LBL_RSS_TITLE' => 'Newsfeed',
     'LBL_CLOSE_DASHLETS' => 'Schließen',
@@ -107,10 +107,10 @@ $mod_strings = array(
     ),
     'LBL_ADDING_DASHLET' => 'SuiteCRM Dashlet wird hinzugefügt ...
 ',
-    'LBL_ADDED_DASHLET' => 'SuiteCRM Dashlet Added',
-    'LBL_REMOVE_DASHLET_CONFIRM' => 'Are you sure you want to remove this SuiteCRM Dashlet?',
+    'LBL_ADDED_DASHLET' => 'SuiteCRM Dashlet hinzugefügt',
+    'LBL_REMOVE_DASHLET_CONFIRM' => 'Sind Sie sicher, dass Sie dieses SuiteCRM Dashlet entfernen möchten?',
     'LBL_REMOVING_DASHLET' => 'SuiteCRM Dashlet wird entfernt...',
-    'LBL_REMOVED_DASHLET' => 'SuiteCRM Dashlet Removed',
+    'LBL_REMOVED_DASHLET' => 'SuiteCRM Dashlet entfernt',
     'LBL_DASHLET_CONFIGURE_GENERAL' => 'Allgemein',
     'LBL_DASHLET_CONFIGURE_FILTERS' => 'Filter',
     'LBL_DASHLET_CONFIGURE_MY_ITEMS_ONLY' => 'Nur meine Artikel',
@@ -184,12 +184,12 @@ $mod_strings = array(
     'LBL_REMOVE_ALL_RECURRENCES' => 'Alle Wiederholungen löschen',
     'LBL_CONFIRM_REMOVE' => 'Sind Sie sicher, dass Sie den Eintrag entfernen möchten?',
     
-    'LBL_MAINTAINER_SUITECRM' => 'SuiteCRM is written and maintained by SuiteCRM Ltd',
+    'LBL_MAINTAINER_SUITECRM' => 'SuiteCRM wird von SuiteCRM Ltd entwickelt und gepflegt',
     'LBL_CONTRIBUTOR_SUITECRM' => 'SuiteCRM - Open-Source-CRM für die Welt',
     'LBL_CONTRIBUTOR_SECURITY_SUITE' => 'SecuritySuite von Jason Eggers',
     'LBL_CONTRIBUTOR_JJW_GMAPS' => 'JJWDesign Google Maps von Jeffrey J. Walters',
-    'LBL_CONTRIBUTOR_CONSCIOUS' => 'SuiteCRM Logo Design contributed by Conscious Solutions',
-    'LBL_CONTRIBUTOR_RESPONSETAP' => 'Contribution to SuiteCRM by ResponseTap',
+    'LBL_CONTRIBUTOR_CONSCIOUS' => 'SuiteCRM Logo-Design beigesteuert von Conscious Solutions',
+    'LBL_CONTRIBUTOR_RESPONSETAP' => 'Beitrag zu SuiteCRM von ResponseTap',
     'LBL_CONTRIBUTOR_GMBH' => 'Der Workflow "Berechnete Felder" wurde von der diligent technology & business consulting GmbH zur Verfügung gestellt',
 
     'LBL_LANGUAGE_ABOUT' => 'Über SuiteCRM Übersetzungen',

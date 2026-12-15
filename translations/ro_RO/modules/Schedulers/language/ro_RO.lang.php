@@ -52,14 +52,14 @@ $mod_strings = array(
     'LBL_OOTB_PRUNE' => 'Baza de date Prune la data de 1 a lunii',
     'LBL_OOTB_TRACKER' => 'Tabele de urmărire Prune',
     'LBL_OOTB_SUITEFEEDS' => 'Tabele de date SuiteCRM în Prune',
-    'LBL_OOTB_LUCENE_INDEX' => 'Perform Lucene Index',
-    'LBL_OOTB_OPTIMISE_INDEX' => 'Optimise AOD Index',
+    'LBL_OOTB_LUCENE_INDEX' => 'Rulează indexarea Lucene',
+    'LBL_OOTB_OPTIMISE_INDEX' => 'Optimizează indexul AOD',
     'LBL_OOTB_SEND_EMAIL_REMINDERS' => 'Rulează notificările prin e-mail',
     'LBL_OOTB_CLEANUP_QUEUE' => 'Clean Jobs Queue',
     'LBL_OOTB_REMOVE_DOCUMENTS_FROM_FS' => 'Eliminarea documentelor din sistemul de fișiere',
     'LBL_OOTB_GOOGLE_CAL_SYNC' => 'Sincronizare cu Calendarul Google',
     'LBL_OOTB_ELASTIC_INDEX' => 'Efectuează indexare Elasticsearch',
-    'LBL_OOTB_CAL_ACC_SYNC' => 'Calendar Accounts Sync',
+    'LBL_OOTB_CAL_ACC_SYNC' => 'Sincronizare conturi de calendar',
 
 // List Labels
     'LBL_LIST_JOB_INTERVAL' => 'Interval:',
@@ -154,14 +154,14 @@ $mod_strings = array(
     'LBL_CLEANJOBQUEUE' => 'Curățare coadă de activități',
     'LBL_REMOVEDOCUMENTSFROMFS' => 'Eliminarea documentelor din sistemul de fișiere',
 
-    'LBL_AODOPTIMISEINDEX' => 'Optimise Advanced OpenDiscovery Index',
-    'LBL_AODINDEXUNINDEXED' => 'Index unindexed documents',
+    'LBL_AODOPTIMISEINDEX' => 'Optimizează indexul Advanced OpenDiscovery',
+    'LBL_AODINDEXUNINDEXED' => 'Indexează documentele neindexate',
     'LBL_POLLMONITOREDINBOXESAOP' => 'AOP Sondaj de email monitorizate',
     'LBL_AORRUNSCHEDULEDREPORTS' => 'Rulează rapoartele programate',
     'LBL_PROCESSAOW_WORKFLOW' => 'Procesează fluxuri de lucru AOW',
 
     'LBL_RUNELASTICSEARCHINDEXERSCHEDULER' => 'Indexare Elasticsearch',
-    'LBL_CALENDARSYNCJOB' => 'Sync Calendar Accounts',
+    'LBL_CALENDARSYNCJOB' => 'Sincronizează conturile de calendar',
 
     'LBL_SCHEDULER_TIMES' => 'Orar de planificare',
     'LBL_SYNCGOOGLECALENDAR' => 'Sincronizare Google Calendare',

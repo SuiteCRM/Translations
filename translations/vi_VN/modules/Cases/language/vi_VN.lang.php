@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Đính kèm:',
 
     'LBL_AOP_CASE_EVENTS' => 'Trường hợp các sự kiện',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Tập tin đính kém của Vụ việc:',
     'LBL_ADD_CASE_FILE' => 'Thêm tập tin',
     'LBL_REMOVE_CASE_FILE' => 'Loại bỏ tệp',
     'LBL_SELECT_CASE_DOCUMENT' => 'Chọn tài liệu',

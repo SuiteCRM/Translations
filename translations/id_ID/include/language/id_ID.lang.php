@@ -2215,7 +2215,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Didukung oleh SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Program ini adalah perangkat lunak bebas: anda dapat menyebarluaskannya dan/atau memodifikasinya di bawah ketentuan lisensi umum GNU affero publik versi 3 seperti yang diterbitkan oleh dasar perangkat lunak bebas, termasuk tambahan izin yang diatur dalam kode sumber header.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Setel Ulang Kata Sandi',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Kirim Pilihan Konfirmasi ke Email',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Konfirmasi Pilihan di Surel dikirim hanya untuk Akun/Kontak/Petunjuk/Prospek',

@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Liitteet:',
 
     'LBL_AOP_CASE_EVENTS' => 'Case Events',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Palvelupyynnön liitteet:',
     'LBL_ADD_CASE_FILE' => 'Lisää tiedosto',
     'LBL_REMOVE_CASE_FILE' => 'Poista tiedosto',
     'LBL_SELECT_CASE_DOCUMENT' => 'Valitse dokumentti',

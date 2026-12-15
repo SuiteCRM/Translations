@@ -2199,7 +2199,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Μηχανισμός της SuiteCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Αυτό το πρόγραμμα είναι ελεύθερου κώδικα. Μπορεί να αναπαραχθεί και να διαμοιραστεί ή/και να τροποποιηθεί υπό τους όρους της GNU Affero γενικής άδειας δημόσιας χρήσης έκδοση 3 όπως δημοσιεύεται από το ίδρυμα ελεύθερου λογισμικού, συμπεριλαμβανομένης της επιπλέον άδειας που ορίζεται στην κεφαλίδα του πηγαίου κώδικα.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Επαναφορά Κωδικού Πρόσβασης',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Send Confirm Opt In Email',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Confirm Opt In Email sending only for Accounts/Contacts/Leads/Prospects',

@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Přílohy:',
 
     'LBL_AOP_CASE_EVENTS' => 'Události případu',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Přílohy případu:',
     'LBL_ADD_CASE_FILE' => 'Přidat soubor',
     'LBL_REMOVE_CASE_FILE' => 'Odebrat soubor',
     'LBL_SELECT_CASE_DOCUMENT' => 'Vybrat dokument',

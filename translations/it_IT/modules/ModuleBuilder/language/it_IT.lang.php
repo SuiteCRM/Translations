@@ -306,7 +306,7 @@ Puoi riordinare i moduli trascinandone le righe nella tabella.<br/><br/>
             'mbBtn' => 'Usa <b>Module Builder</b> per creare nuovi moduli.',
             'appBtn' => 'La modalità applicazione è dove è possibile personalizzare alcune proprietà del programma, come ad esempio, quanti report TPS devono essere mostrati nella homepage',
             'backBtn' => 'Torna al passaggio precedente.',
-            'studioHelp' => 'Use Studio to customize installed modules.',
+            'studioHelp' => 'Utilizzare <b>Studio</b> per personalizzare i moduli installati.',
             'moduleBtn' => 'Fare clic per modificare questo modulo.',
             'moduleHelp' => 'Clicca su una icona per selezionare il componente da modificare',
             'fieldsBtn' => 'Modificare quali informazioni sono contenute nel modulo controllando i <b>campi</b> nel modulo.<br/><br/>è possibile modificare e creare campi personalizzati qui.',

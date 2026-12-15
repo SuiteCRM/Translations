@@ -2219,7 +2219,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Gi-poweran ni SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Kini nga program kay libre nga software; mahimo nimo kining ipang-apod-apod og/o usbon ubos sa mga termino sa GNU Affero General Public License bersyon 3 nga gi-publish sa Free Software Foundation, labot ang mga dugang permiso nga gi-set sa gawas sa source code header.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Alisdan nga Password',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Padala og kompirmasyon sa Opt sa Email',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Kompirmaha ang Opt sa Email sa pagpadala lang para sa Accounts/Contacts/Leads/Prospects',

@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => 'Departament:',
     'LBL_DESCRIPTION' => 'Descriere:',
     'LBL_DO_NOT_CALL' => 'Nu sunați:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Documente',
     'LBL_DUPLICATE' => 'Conversii similare',
     'LBL_EMAIL_ADDRESS' => 'Adresa de e-mail:',
     'LBL_EMAIL_OPT_OUT' => 'Renunțare la primirea de e-mailuri:',

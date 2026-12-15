@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => 'Department:',
     'LBL_DESCRIPTION' => 'Mô tả:',
     'LBL_DO_NOT_CALL' => 'Do Not Call:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Tài liệu',
     'LBL_DUPLICATE' => 'Đầu mối tương tự',
     'LBL_EMAIL_ADDRESS' => 'Email Address:',
     'LBL_EMAIL_OPT_OUT' => 'Email từ bên ngoài:',

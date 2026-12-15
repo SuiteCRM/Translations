@@ -65,12 +65,12 @@ $mod_strings = array(
     'LBL_HOMEPAGE_TITLE' => '我的事件',
     'LNK_NEW_RECORD' => '创建会展',
     'LNK_LIST' => '查看会展',
-    'LBL_SEARCH_FORM_TITLE' => 'Search Event',
+    'LBL_SEARCH_FORM_TITLE' => '搜索活动',
     'LBL_HISTORY_SUBPANEL_TITLE' => '历史记录',
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => '活动',
-    'LBL_NEW_FORM_TITLE' => 'New Event',
+    'LBL_NEW_FORM_TITLE' => '新建活动',
     'LBL_LOCATION' => '地点',
-    'LBL_START_DATE' => 'start date',
+    'LBL_START_DATE' => '开始日期',
     'LBL_END_DATE' => '结束日期',
     'LBL_BUDGET' => '预算',
     'LBL_DATE' => '开始日期',
@@ -93,10 +93,10 @@ $mod_strings = array(
     'LBL_MANAGE_ACCEPTANCES' => '管理接受状态',
     'LBL_MANAGE_ACCEPTANCES_TITLE' => '管理接受状态',
     'LBL_MANAGE_ACCEPTANCES_ACCEPTED' => '已接受',
-    'LBL_MANAGE_ACCEPTANCES_DECLINED' => 'Declined',
+    'LBL_MANAGE_ACCEPTANCES_DECLINED' => '已拒绝',
     'LBL_MANAGE_POPUP_ERROR' => '未选择参会代表',
-    'LBL_MANAGE_DELEGATES_INVITED' => 'Invited',
-    'LBL_MANAGE_DELEGATES_NOT_INVITED' => 'Not Invited',
+    'LBL_MANAGE_DELEGATES_INVITED' => '已邀请',
+    'LBL_MANAGE_DELEGATES_NOT_INVITED' => '未邀请',
     'LBL_MANAGE_DELEGATES_ATTENDED' => '参加',
     'LBL_MANAGE_DELEGATES_NOT_ATTENDED' => '不参加',
     'LBL_SUCCESS_MSG' => '所有邀请已经发送成功。',
@@ -119,15 +119,15 @@ $mod_strings = array(
     // Attendance report
     'LBL_CONTACT_NAME' => '追踪器',
     'LBL_ACCOUNT_NAME' => '公司',
-    'LBL_SIGNATURE' => 'Signature',
+    'LBL_SIGNATURE' => '签名',
     // contacts/leads/targets subpanels
-    'LBL_LIST_INVITE_STATUS_EVENT' => 'Invited',
+    'LBL_LIST_INVITE_STATUS_EVENT' => '已邀请',
     'LBL_LIST_ACCEPT_STATUS_EVENT' => '状态',
 
     'LBL_ACTIVITY_STATUS' => '活动状态',
     'LBL_FP_EVENT_LOCATIONS_FP_EVENTS_1_FROM_FP_EVENTS_TITLE' => '会展',
     // Email links
     'LBL_ACCEPT_LINK' => '接受',
-    'LBL_DECLINE_LINK' => 'Decline',
+    'LBL_DECLINE_LINK' => '拒绝',
     
 );

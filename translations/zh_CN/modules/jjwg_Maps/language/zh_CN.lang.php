@@ -66,10 +66,10 @@ $mod_strings['LBL_MAP_GET_DIRECTIONS'] = '获取路线';
 $mod_strings['LBL_MAP_GOOGLE_MAPS_VIEW'] = '谷歌地图视图';
 
 $mod_strings['LNK_NEW_MAP'] = '创建地图';
-$mod_strings['LNK_NEW_RECORD'] = 'Add New Map';
+$mod_strings['LNK_NEW_RECORD'] = '添加新地图';
 $mod_strings['LNK_MAP_LIST'] = '查看地图';
 
-$mod_strings['LBL_MAP_ADDRESS_TEST'] = 'Geocoding Test';
+$mod_strings['LBL_MAP_ADDRESS_TEST'] = '地理编码测试';
 $mod_strings['LBL_MAP_QUICK_RADIUS'] = '快速查看地图';
 $mod_strings['LBL_MAP_NULL_GROUP_NAME'] = '-无-';
 $mod_strings['LBL_MAP_ADDRESS'] = '地址';
@@ -82,7 +82,7 @@ $mod_strings['LBL_MODULE_HEADING'] = '模块';
 
 $mod_strings['LBL_N/A'] = '未知';
 $mod_strings['LBL_ZERO_RESULTS'] = '无结果';
-$mod_strings['LBL_OK'] = 'Ok';
+$mod_strings['LBL_OK'] = '确定';
 $mod_strings['LBL_INVALID_REQUEST'] = '无效请求';
 $mod_strings['LBL_APPROXIMATE'] = '大概';
 $mod_strings['LBL_EMPTY'] = '空';
@@ -101,9 +101,9 @@ $mod_strings['LBL_ADD_TO_TARGET_LIST_PROCESSING'] = '正在处理...';
 
 $mod_strings['LBL_CONFIG_TITLE'] = '地图设置';
 $mod_strings['LBL_CONFIG_SAVED'] = '设置已保存！';
-$mod_strings['LBL_BILLING_ADDRESS'] = 'Billing Address';
-$mod_strings['LBL_SHIPPING_ADDRESS'] = 'Shipping Address';
-$mod_strings['LBL_PRIMARY_ADDRESS'] = 'Primary Address';
+$mod_strings['LBL_BILLING_ADDRESS'] = '账单地址';
+$mod_strings['LBL_SHIPPING_ADDRESS'] = '收货地址';
+$mod_strings['LBL_PRIMARY_ADDRESS'] = '主要地址';
 $mod_strings['LBL_ALTERNATIVE_ADDRESS'] = '其他地址';
 $mod_strings['LBL_ADDRESS_FLEX_RELATE'] = '关联到';
 $mod_strings['LBL_ADDRESS_ADDRESS'] = '地址（地址，用户）';

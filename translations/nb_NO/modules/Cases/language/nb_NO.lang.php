@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Vedlegg:',
 
     'LBL_AOP_CASE_EVENTS' => 'Saks Hendelser',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Saks Vedlegg:',
     'LBL_ADD_CASE_FILE' => 'Legg til fil',
     'LBL_REMOVE_CASE_FILE' => 'Fjern fi',
     'LBL_SELECT_CASE_DOCUMENT' => 'Velg dokument',

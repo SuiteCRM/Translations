@@ -2211,7 +2211,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Sukurta su SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Ši programa yra nemokama programinė įranga; ją galima platinti ir (arba) ją modifikuoti pagal GNU Affero General Public licensiją paskelbtą Free Software Foundation, įskaitant papildomą leidimą, išdėstytą ketvirtame priede.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Sugeneruoti slaptažodį',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Išsiųsti patvirtinimo el. laišką',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Patvirtinimo el. laiškas siunčiamas tik Paskyroms / Kontaktams / Galimiems klientams / Komercinių pasiūlymų gavėjams',

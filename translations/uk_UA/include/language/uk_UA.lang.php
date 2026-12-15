@@ -2216,7 +2216,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Розроблено SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Ця програма є безплатним програмним забезпеченням; ви можете перерозподілити його і/або змінити його на умовах GNU Affero General Public License версії 3, як опубліковану Фондом Free Software включаючи додаткові дозволи, надані в вихідному коді.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Скидання пароля',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Надіслати підтвердження дозволу на маркетингове листування електронною поштою',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Підтвердіть відправлення дозволу на маркетингові листування тільки для Контрагентів, Контактних осіб, Попередніх Контактів або Потенційних клієнтів',

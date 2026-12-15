@@ -164,6 +164,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'ಅವಕಾಶಗಳು',
     'LBL_CASES_SUBPANEL_TITLE' => 'ಪ್ರಕರಣಗಳು',
     'LBL_BUGS_SUBPANEL_TITLE' => 'ದೋಷಗಳು',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'ದಾಸ್ತವೇಜುಗಳು',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'ಲೀಡ್ಸ್',
 
     'LBL_AOS_CONTRACTS' => 'ಒಪ್ಪಂದಗಳು',
 );

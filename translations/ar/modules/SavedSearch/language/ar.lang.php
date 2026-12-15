@@ -51,12 +51,12 @@ $mod_strings = array(
     'LBL_SAVE_BUTTON_TITLE' => 'حفظ الفرز الحالي',
     'LBL_LIST_NAME' => 'الاسم',
     'LBL_LIST_MODULE' => 'الوحدة',
-    'LBL_ORDER_BY_COLUMNS' => 'Order by column:',
+    'LBL_ORDER_BY_COLUMNS' => 'ترتيب حسب العمود:',
     'LBL_DIRECTION' => 'الاتجاه:',
     'LBL_SAVE_SEARCH_AS' => 'حفظ الفرز كـ:',
     'LBL_ASCENDING' => 'تصاعدي',
     'LBL_DESCENDING' => 'تنازلي',
-    'LBL_MODIFY_CURRENT_FILTER' => 'Modify current filter',
+    'LBL_MODIFY_CURRENT_FILTER' => 'تعديل عامل التصفية الحالي',
 
     'LBL_CREATED_BY' => 'أنشئ بواسطة',
 

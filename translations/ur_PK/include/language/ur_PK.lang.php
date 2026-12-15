@@ -2213,7 +2213,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'شوگر سی آر ایم کی طرف سے محفوظ ہے',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'یہ پروگرام سافٹ ویئرز بلکل مفت ہے آپ اس میں تبدیلیاں کر سکتے ہیں یا اس کی شرائط میں تبدیلیاں کر سکتے ہیں GNU Affer General پبلک لائسنس ورژن ٣ کے طور پر اس کو مفت سافٹ ویئر کی حیثیت سے کیا م جمع کے طور پر اجازت لے کر سورس کوڈ ہیڈر بنے جا سگتے ہیں.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'پاس ورڈ دوبارہ سیٹ کریں',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'ای میل میں تصدیق اپٹیکشن بھیجیں',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'او پی ٹی کی توثیق کریں ای میل بھیجنے میں صرف اکاؤنٹس / رابطوں / لیڈز / امکانات کے لئے',

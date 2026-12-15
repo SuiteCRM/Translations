@@ -1889,7 +1889,7 @@ $app_strings = array(
     'MSG_JS_ALERT_MTG_REMINDER_STATUS' => 'Status: ',
     'MSG_JS_ALERT_MTG_REMINDER_RELATED_TO' => 'Asociat cu: ',
     'MSG_JS_ALERT_MTG_REMINDER_CALL_MSG' => "\nFaceți click pe OK pentru a vizualiza acest apel sau pe Anulare pentru a închide acest mesaj.",
-    'MSG_JS_ALERT_MTG_REMINDER_MEETING_MSG' => "\nClick OK to view this meeting or click Cancel to dismiss this message.",
+    'MSG_JS_ALERT_MTG_REMINDER_MEETING_MSG' => "\nFaceți clic pe OK pentru a vizualiza această întâlnire sau pe Anulare pentru a închide acest mesaj.",
     'MSG_JS_ALERT_MTG_REMINDER_NO_EVENT_NAME' => 'Eveniment',
     'MSG_JS_ALERT_MTG_REMINDER_NO_DESCRIPTION' => 'Evenimentul nu este specificat.',
     'MSG_JS_ALERT_MTG_REMINDER_NO_LOCATION' => 'Locația nu este specificată.',
@@ -1950,8 +1950,8 @@ $app_strings = array(
     'LBL_REMOVE_DASHLET_CONFIRM' => 'Sigur doriți sa ștergeți acest Dashlet?',
     'LBL_REMOVING_DASHLET' => 'Se înlătură din SugarCRM un Dashlet...',
     'LBL_REMOVED_DASHLET' => 'Dashlet eliminat din SuiteCRM',
-    'LBL_MAX_DASHLET_COLUMNS' => "Maximum of %s columns can be displayed.",
-    'LBL_RETRIEVING_XML_DATA' => "There was a problem retrieving the XML data:\n",
+    'LBL_MAX_DASHLET_COLUMNS' => "Se pot afișa maximum %s coloane.",
+    'LBL_RETRIEVING_XML_DATA' => "A apărut o problemă la preluarea datelor XML:\n",
 
     // MySugar Menu Options
 
@@ -2139,7 +2139,7 @@ $app_strings = array(
     'LBL_DELETE_BUTTON_KEY' => 'D',
     'LBL_DELETE_BUTTON_LABEL' => 'Ștergeți',
     'LBL_DELETE_BUTTON_TITLE' => 'Ștergeți',
-    'LBL_BULK_ACTION_BUTTON_LABEL' => 'BULK ACTION',
+    'LBL_BULK_ACTION_BUTTON_LABEL' => 'ACȚIUNE ÎN MASĂ',
     'LBL_BULK_ACTION_BUTTON_LABEL_MOBILE' => 'Acţiune',
     'LBL_SAVE_BUTTON_KEY' => 'S',
     'LBL_SAVE_BUTTON_LABEL' => 'Salvați',
@@ -2213,9 +2213,9 @@ $app_strings = array(
     'LBL_SUITE_TOP' => 'Înapoi la început',
     'LBL_SUITE_SUPERCHARGED' => 'Propulsat de SuiteCRM',
     'LBL_SUITE_POWERED_BY' => 'Creat de SugarCRM',
-    'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
+    'LBL_SUITE_DESC1' => 'SuiteCRM a fost scris și asamblat de <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. Programul este furnizat ASA CUM ESTE, fără garanție. Licențiat sub AGPLv3.',
     'LBL_SUITE_DESC2' => 'SuiteCRM a fost scris și asamblat de <a href="https://salesagility. com"> SalesAgility </a>. Programul este furnizat ca atare, fără garanție. Licențiată în conformitate cu AGPLv3.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Resetare parolă',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Send Confirm Opt In Email',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Confirmați opțiunea Opt In a e-mailului numai pentru Conturi / Persoane de contact / Persoane / Perspective',
@@ -3685,7 +3685,7 @@ $app_list_strings['surveys_matrix_options'][0] = 'Îndeplinite';
 $app_list_strings['surveys_matrix_options'][1] = 'Nici mulțumit, nici nemulțumit';
 $app_list_strings['surveys_matrix_options'][2] = 'Nesatisfăcut';
 
-$app_list_strings['moduleList']['CalendarAccount'] = 'Calendar Accounts';
+$app_list_strings['moduleList']['CalendarAccount'] = 'Conturi calendar';
 
 $app_strings['LBL_OPT_IN_PENDING_EMAIL_NOT_SENT'] = 'În așteptare cerere confirmare, Confirmare opțiune nu a fost trimisă';
 $app_strings['LBL_OPT_IN_PENDING_EMAIL_FAILED'] = 'Confirmarea opțiunii în trimiterea e-mailului a eșuat';
@@ -3750,7 +3750,7 @@ $app_list_strings['calendar_account_types'] = [
 
 // Calendar Connection Status dropdown
 $app_list_strings['calendar_connection_status_list'] = [
-    'never_tested' => 'Never Tested',
+    'never_tested' => 'Netestat niciodată',
     'success' => 'Validare acces',
     'failed' => 'Eșuat',
 ];
@@ -3766,11 +3766,11 @@ $app_list_strings['sync_attempt_status_list'] = [
 
 $app_list_strings['sync_attempt_message_list'] = [
     '' => '',
-    'sync_complete' => 'All meetings synced.',
-    'up_to_date' => 'No new meetings to sync.',
-    'meetings_failed' => 'Some meetings failed to sync. Check logs.',
-    'sync_partial' => 'Some meetings synced. More pending due to limits.',
-    'sync_failed' => 'No meetings synced. Check logs.',
+    'sync_complete' => 'Toate întâlnirile au fost sincronizate.',
+    'up_to_date' => 'Nu există întâlniri noi de sincronizat.',
+    'meetings_failed' => 'Unele întâlniri nu s-au sincronizat. Verificați jurnalele.',
+    'sync_partial' => 'Unele întâlniri au fost sincronizate. Altele sunt în așteptare din cauza limitelor.',
+    'sync_failed' => 'Nicio întâlnire sincronizată. Verificați jurnalele.',
 ];
 
 $app_strings['LBL_DEFAULT_API_ERROR_TITLE'] = 'Eroare API JSON';
@@ -3805,7 +3805,7 @@ $app_strings['LBL_SEARCH_TEXT_FIELD_TITLE_ATTR']   = 'Intrare Criteriu Căutare'
 $app_strings['LBL_SEARCH_SUBMIT_FIELD_TITLE_ATTR'] = 'Caută';
 $app_strings['LBL_SEARCH_SUBMIT_FIELD_VALUE']      = 'Caută';
 $app_strings['LBL_SEARCH_QUERY']                   = 'Interogare de căutare: ';
-$app_strings['LBL_SEARCH_RESULTS_PER_PAGE']        = 'Results per module: ';
+$app_strings['LBL_SEARCH_RESULTS_PER_PAGE']        = 'Rezultate per modul: ';
 $app_strings['LBL_SEARCH_ENGINE']                  = 'Motor: ';
 $app_strings['LBL_SEARCH_TOTAL'] = 'Total rezultat(e): ';
 $app_strings['LBL_SEARCH_PREV'] = 'Anterior';
@@ -3830,7 +3830,7 @@ $app_strings['LBL_VALUE_SET_PLACEHOLDER'] = 'Valoarea setată. Introduceți o no
 $app_strings['ERR_IMAP_OAUTH_CONNECTION_ERROR'] = 'Nu se poate conecta folosind autentificarea OAuth cu serverul de E-mail. Pentru conexiune folosiți: ';
 $app_strings['WARN_OAUTH_TOKEN_SESSION_EXPIRED'] = 'Sesiunea ta IMAP OAuth a expirat, te rugăm să te autentifici din nou în conexiune: ';
 
-$app_strings['ERR_OAUTH_CONNECTION_ERROR'] = 'Not able to connect using OAuth login. For connection: ';
+$app_strings['ERR_OAUTH_CONNECTION_ERROR'] = 'Nu s-a putut realiza conectarea prin autentificare OAuth. Pentru conexiunea: ';
 
 $app_strings['LBL_KEY'] = 'Cheie';
 $app_strings['LBL_VALUE'] = 'Valoare';

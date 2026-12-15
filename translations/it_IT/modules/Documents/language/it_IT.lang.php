@@ -147,7 +147,7 @@ $mod_strings = array(
     'LBL_LAST_REV_CREATE_DATE' => 'Data Creazione Ultima Revisione',
     'LBL_CONTRACTS' => 'Contratti',
     'LBL_CREATED_USER' => 'Utente Creato',
-    'LBL_DOCUMENT_INFORMATION' => 'OVERVIEW', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
+    'LBL_DOCUMENT_INFORMATION' => 'PANORAMICA', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
     'LBL_DOC_ID' => 'ID Sorgente Documento',
     'LBL_DOC_TYPE' => 'Sorgente',
     'LBL_DOC_TYPE_POPUP' => 'Seleziona una sorgente nella quale verrà caricato il documento e dalla quale il documento sarà disponibile.',
@@ -164,6 +164,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'Opportunità',
     'LBL_CASES_SUBPANEL_TITLE' => 'Reclami',
     'LBL_BUGS_SUBPANEL_TITLE' => 'Errori',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Documenti',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'Lead',
 
     'LBL_AOS_CONTRACTS' => 'Contratti',
 );

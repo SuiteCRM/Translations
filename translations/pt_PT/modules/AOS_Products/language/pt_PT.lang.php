@@ -67,7 +67,7 @@ $mod_strings = array(
     'LBL_ACTIVITIES_SUBPANEL_TITLE' => 'Atividades',
     'LBL_NEW_FORM_TITLE' => 'Novo produto',
     'LBL_MAINCODE' => 'Código do produto',
-    'VALUE' => 'Product Name',
+    'VALUE' => 'Nome do produto',
     'LBL_PART_NUMBER' => 'Número da peça',
     'LBL_CATEGORY' => 'Categoria',
     'LBL_TYPE' => 'Tipo de produto',
@@ -84,7 +84,7 @@ $mod_strings = array(
     'LBL_PRICE_USDOLLAR' => 'Preço (moeda predefinida)',
     'LBL_FILE_URL' => 'URL do Ficheiro',
     'LBL_CUSTOMERS_PURCHASED_PRODUCTS_SUBPANEL_TITLE' => 'Compras',
-    'LBL_PRODUCTS_PURCHASES' => 'Purchases',
+    'LBL_PRODUCTS_PURCHASES' => 'Compras',
     'LBL_AOS_QUOTE_NAME' => 'Proposta',
     'LBL_ACCOUNT_NAME' => 'Conta',
 );

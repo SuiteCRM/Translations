@@ -105,7 +105,7 @@ $mod_strings = array(
     'LBL_CREATED_USER' => 'Utente Creato',
     'LBL_MODIFIED_USER' => 'Utente Modificato',
     'LBL_PROJECT_SUBPANEL_TITLE' => 'Progetti',
-    'LBL_CASE_INFORMATION' => 'OVERVIEW', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
+    'LBL_CASE_INFORMATION' => 'PANORAMICA', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
 
     // SNIP
     'LBL_UPDATE_TEXT' => 'Aggiorna Testo', //Field for Case updates with text only
@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Allegati:',
 
     'LBL_AOP_CASE_EVENTS' => 'Eventi Reclami',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Allegati Reclami:',
     'LBL_ADD_CASE_FILE' => 'Aggiungi file',
     'LBL_REMOVE_CASE_FILE' => 'Rimuovi file',
     'LBL_SELECT_CASE_DOCUMENT' => 'Seleziona documento',

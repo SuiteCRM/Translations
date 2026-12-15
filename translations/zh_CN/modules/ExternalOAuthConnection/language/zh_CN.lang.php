@@ -90,10 +90,10 @@ $mod_strings = [
     'LBL_EXTERNAL_OAUTH_PROVIDER_NAME' => '提供程序',
     'LBL_EXTERNAL_OAUTH_PROVIDER_ID' => '提供程序 ID',
 
-    'LNK_LIST_CREATE_NEW_PERSONAL' => 'New Personal OAuth Connection',
-    'LNK_LIST_CREATE_NEW_GROUP' => 'New Group OAuth Connection',
+    'LNK_LIST_CREATE_NEW_PERSONAL' => '新建个人 OAuth 连接',
+    'LNK_LIST_CREATE_NEW_GROUP' => '新建组 OAuth 连接',
     'LNK_LIST_INBOUND_EMAILS' => '邮件接收账户',
-    'LNK_LIST_OUTBOUND_EMAILS' => 'Outbound Email Accounts',
+    'LNK_LIST_OUTBOUND_EMAILS' => '发件邮箱账户',
     'LNK_LIST_EXTERNAL_OAUTH_PROVIDERS' => '外部 OAuth 提供程序',
 
     'LBL_OWNER' => '负责人',

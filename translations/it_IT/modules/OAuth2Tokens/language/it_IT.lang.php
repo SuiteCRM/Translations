@@ -55,14 +55,14 @@ $mod_strings = array(
     'LBL_GRANT_TYPE'=> 'Tipo di sovvenzione',
     'LBL_SCOPES'=> 'Ambiti',
     'LBL_REVOKE_TOKEN'=> 'Revoca il token',
-    'LBL_REVOKE_TOKENS'=> 'Revoke Tokens',
+    'LBL_REVOKE_TOKENS'=> 'Revoca i token',
     'LBL_CLIENT_NAME'=> 'Nome cliente',
     'LBL_USER' => 'Utente Associato',
     'LBL_IS_ACTIVE' => 'Attiva solo tokens',
 
     'LNK_OAUTH2_TOKEN_LIST'=> 'Lista Token OAuth2',
     'LNK_OAUTH2_CLIENT_LIST' => 'Lista Clienti OAuth2',
-    'LNK_OAUTH2_AUTHCODE_LIST' => 'List OAuth2 Authorization Codes',
+    'LNK_OAUTH2_AUTHCODE_LIST' => 'Elenco codici di autorizzazione OAuth2',
     
     'LNK_NEW_OAUTH2_CLIENT' => 'Crea Clienti OAuth2',
     'LNK_NEW_OAUTH2_PASSWORD_CLIENT' => 'Nuova Password Cliente',
@@ -72,6 +72,6 @@ $mod_strings = array(
 
     'LBL_ACCESS_TOKEN' => 'Token di Accesso',
     'LBL_REFRESH_TOKEN' => 'Aggiorna token',
-    'LBL_DELETE_CONFIRMATION' => 'Are you sure you want to delete this record? The client will not be granted an authorization code any more.',
-    'LBL_REVOKE_AND_DELETE_BUTTON_LABEL' => 'Revoke and Delete',
+    'LBL_DELETE_CONFIRMATION' => 'Vuoi eliminare questo record? Al client non verrà più concesso un codice di autorizzazione.',
+    'LBL_REVOKE_AND_DELETE_BUTTON_LABEL' => 'Revoca ed elimina',
 );

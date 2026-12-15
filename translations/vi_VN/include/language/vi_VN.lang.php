@@ -2199,7 +2199,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Được tài trợ bởi SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Chương trình này là phần mềm miễn phí; bạn có thể phân phối lại nó và/hoặc sửa đổi nó theo các điều khoản của Giấy phép cộng đồng chung Affose của GNU phiên bản 3 như được xuất bản bởi Tổ chức Phần mềm miễn phí, bao gồm sự cho phép bổ sung được đề cập trong tiêu đề mã nguồn.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Đặt lại mật khẩu',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Gửi xác nhận trong Email tham gia',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Email xác nhận sử dụng chỉ dành cho Khách Hàng/ Liên Hệ/ Khách Hàng Tiềm Năng/ Khách Hàng Triển Vọng',

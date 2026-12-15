@@ -164,6 +164,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'Mga Oportunidad',
     'LBL_CASES_SUBPANEL_TITLE' => 'Mga Kaso',
     'LBL_BUGS_SUBPANEL_TITLE' => 'Bugs',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Mga Dokumento',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'Mga Nag-una',
 
     'LBL_AOS_CONTRACTS' => 'Mga kontrata',
 );

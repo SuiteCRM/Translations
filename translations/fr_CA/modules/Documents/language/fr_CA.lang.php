@@ -53,9 +53,9 @@ $mod_strings = array(
     //vardef labels
     'LBL_NAME' => 'Nom du document',
     'LBL_DESCRIPTION' => 'Description:',
-    'LBL_CATEGORY' => 'Category',
-    'LBL_SUBCATEGORY' => 'Sub Category',
-    'LBL_STATUS' => 'Etat',
+    'LBL_CATEGORY' => 'Catégorie',
+    'LBL_SUBCATEGORY' => 'Sous-catégorie',
+    'LBL_STATUS' => 'Statut',
     'LBL_CREATED_BY' => 'Créé par',
     'LBL_DATE_ENTERED' => 'Date de création',
     'LBL_DATE_MODIFIED' => 'Date de modification',
@@ -66,7 +66,7 @@ $mod_strings = array(
     'LBL_REVISIONS' => 'Révisions',
     'LBL_RELATED_DOCUMENT_ID' => 'ID Document Connexe',
     'LBL_RELATED_DOCUMENT_REVISION_ID' => 'ID Version Document Connexe',
-    'LBL_IS_TEMPLATE' => 'Is a Template',
+    'LBL_IS_TEMPLATE' => 'Est un modèle',
     'LBL_TEMPLATE_TYPE' => 'Type Document',
     'LBL_ASSIGNED_TO_NAME' => 'Assigné à :',
     'LBL_REVISION_NAME' => 'Numéro de version',
@@ -82,18 +82,18 @@ $mod_strings = array(
     'LBL_CAT_OR_SUBCAT_UNSPEC' => 'Non spécifié',
     'LBL_HOMEPAGE_TITLE' => 'Mes Documents',
     //quick search
-    'LBL_NEW_FORM_TITLE' => 'New Document',
+    'LBL_NEW_FORM_TITLE' => 'Nouveau document',
     //document edit and detail view
     'LBL_DOC_NAME' => 'Nom du Document:',
     'LBL_FILENAME' => 'Nom du Fichier:',
     'LBL_LIST_FILENAME' => 'Fichier:',
-    'LBL_DOC_VERSION' => 'Revision:',
+    'LBL_DOC_VERSION' => 'Révision :',
     'LBL_FILE_UPLOAD' => 'Fichier:',
 
     'LBL_CATEGORY_VALUE' => 'Catégorie:',
-    'LBL_LIST_CATEGORY' => 'Category',
-    'LBL_SUBCATEGORY_VALUE' => 'Sub Category:',
-    'LBL_DOC_STATUS' => 'Status:',
+    'LBL_LIST_CATEGORY' => 'Catégorie',
+    'LBL_SUBCATEGORY_VALUE' => 'Sous-catégorie :',
+    'LBL_DOC_STATUS' => 'Statut :',
     'LBL_LAST_REV_CREATOR' => 'Version Créée Par:',
     'LBL_LASTEST_REVISION_NAME' => 'Nom Dernière Version:',
     'LBL_SELECTED_REVISION_NAME' => 'Nom version sélectionnée:',
@@ -110,14 +110,14 @@ $mod_strings = array(
     //document list view.
     'LBL_LIST_FORM_TITLE' => 'Liste Document',
     'LBL_LIST_DOCUMENT' => 'Document',
-    'LBL_LIST_SUBCATEGORY' => 'Sub Category',
+    'LBL_LIST_SUBCATEGORY' => 'Sous-catégorie',
     'LBL_LIST_REVISION' => 'Révision',
-    'LBL_LIST_LAST_REV_CREATOR' => 'Published By',
+    'LBL_LIST_LAST_REV_CREATOR' => 'Publié par',
     'LBL_LIST_LAST_REV_DATE' => 'Date Version',
     'LBL_LIST_VIEW_DOCUMENT' => 'Visualiser',
     'LBL_LIST_ACTIVE_DATE' => 'Date Publication',
     'LBL_LIST_EXP_DATE' => 'Date Expiration',
-    'LBL_LIST_STATUS' => 'Etat',
+    'LBL_LIST_STATUS' => 'Statut',
     'LBL_LINKED_ID' => 'Id lié',
     'LBL_SELECTED_REVISION_ID' => 'Id Version sélectionnée',
     'LBL_LATEST_REVISION_ID' => 'Id Dernière Version',
@@ -126,9 +126,9 @@ $mod_strings = array(
 
     //document search form.
     'LBL_SF_CATEGORY' => 'Catégorie:',
-    'LBL_SF_SUBCATEGORY' => 'Sub Category:',
+    'LBL_SF_SUBCATEGORY' => 'Sous-catégorie :',
 
-    'DEF_CREATE_LOG' => 'Document Created',
+    'DEF_CREATE_LOG' => 'Document créé',
 
     //error messages
     'ERR_DOC_NAME' => 'Nom du document',
@@ -164,6 +164,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'Opportunités',
     'LBL_CASES_SUBPANEL_TITLE' => 'Tickets',
     'LBL_BUGS_SUBPANEL_TITLE' => 'Bogues',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Documents',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'Prospects',
 
     'LBL_AOS_CONTRACTS' => 'Contrats',
 );

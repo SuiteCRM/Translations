@@ -83,16 +83,16 @@ $mod_strings = array(
 
     //Analytics labels for accounts pivot
     'LBL_AN_ACCOUNTS_ACCOUNT_NAME' => 'Nom',
-    'LBL_AN_ACCOUNTS_ACCOUNT_TYPE' => 'Account Type',
+    'LBL_AN_ACCOUNTS_ACCOUNT_TYPE' => 'Type de compte',
     'LBL_AN_ACCOUNTS_ACCOUNT_INDUSTRY' => 'Industrie',
     'LBL_AN_ACCOUNTS_ACCOUNT_BILLING_COUNTRY' => 'Pays Facturation',
 
     //Analytics labels for leads pivot
     'LBL_AN_LEADS_ASSIGNED_USER' => 'Utilisateur Assigné',
-    'LBL_AN_LEADS_STATUS' => 'Etat',
-    'LBL_AN_LEADS_LEAD_SOURCE' => 'Lead Source',
+    'LBL_AN_LEADS_STATUS' => 'Statut',
+    'LBL_AN_LEADS_LEAD_SOURCE' => 'Origine du prospect',
     'LBL_AN_LEADS_CAMPAIGN_NAME' => 'Nom Campagne',
-    'LBL_AN_LEADS_YEAR' => 'Year',
+    'LBL_AN_LEADS_YEAR' => 'Année',
     'LBL_AN_LEADS_QUARTER' => 'Trimestre',
     'LBL_AN_LEADS_MONTH' => 'Mois',
     'LBL_AN_LEADS_WEEK' => 'Semaine',
@@ -103,8 +103,8 @@ $mod_strings = array(
     'LBL_AN_SALES_OPPORTUNITY_NAME' => 'Nom Opportunité',
     'LBL_AN_SALES_ASSIGNED_USER' => 'Utilisateur Assigné',
     'LBL_AN_SALES_OPPORTUNITY_TYPE' => 'TypeOpportunité',
-    'LBL_AN_SALES_LEAD_SOURCE' => 'Lead Source',
-    'LBL_AN_SALES_AMOUNT' => 'Amount',
+    'LBL_AN_SALES_LEAD_SOURCE' => 'Origine du prospect',
+    'LBL_AN_SALES_AMOUNT' => 'Montant',
     'LBL_AN_SALES_STAGE' => 'Étapes de Vente',
     'LBL_AN_SALES_PROBABILITY' => 'Probabilité',
     'LBL_AN_SALES_DATE' => 'Date Vente',
@@ -118,8 +118,8 @@ $mod_strings = array(
     //Analytics labels for service pivot
     'LBL_AN_SERVICE_ACCOUNT_NAME' => 'Nom Compte',
     'LBL_AN_SERVICE_STATE' => 'Région',
-    'LBL_AN_SERVICE_STATUS' => 'Etat',
-    'LBL_AN_SERVICE_PRIORITY' => 'Priority',
+    'LBL_AN_SERVICE_STATUS' => 'Statut',
+    'LBL_AN_SERVICE_PRIORITY' => 'Priorité',
     'LBL_AN_SERVICE_CREATED_DAY' => 'Jour Création',
     'LBL_AN_SERVICE_CREATED_WEEK' => 'Semaine Création',
     'LBL_AN_SERVICE_CREATED_MONTH' => 'Mois Création',
@@ -131,11 +131,11 @@ $mod_strings = array(
     //Analytics labels for the activities pivot
     'LBL_AN_ACTIVITIES_TYPE' => 'Type',
     'LBL_AN_ACTIVITIES_NAME' => 'Nom',
-    'LBL_AN_ACTIVITIES_STATUS' => 'Etat',
+    'LBL_AN_ACTIVITIES_STATUS' => 'Statut',
     'LBL_AN_ACTIVITIES_ASSIGNED_TO' => 'Utilisateur Assigné',
 
     //Analytics labels for the marketing pivot
-    'LBL_AN_MARKETING_STATUS' => 'Etat',
+    'LBL_AN_MARKETING_STATUS' => 'Statut',
     'LBL_AN_MARKETING_TYPE' => 'Type',
     'LBL_AN_MARKETING_BUDGET' => 'Budget',
     'LBL_AN_MARKETING_EXPECTED_COST' => 'Coût Prévu',

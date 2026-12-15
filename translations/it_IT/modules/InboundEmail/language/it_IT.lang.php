@@ -91,7 +91,7 @@ $mod_strings = array(
     'LBL_CREATE_CASE_REPLY_TEMPLATE' => 'Creare un modello di risposta al reclamo',
     'LBL_CREATE_CASE_REPLY_TEMPLATE_HELP' => 'Seleziona una risposta automatica per notificare i mittenti dell´email che è stato creato un reclamo. L´oggetto dell´email contiene il numero del reclamo così come impostato nel campo Macro. Questa risposta viene inviata solamente quando il destinatario ha ricevuto la prima email.',
     'LBL_MAILBOX' => 'Cartella controllata',
-    'LBL_PRIMARY_FOLDER' => 'Primary Folder',
+    'LBL_PRIMARY_FOLDER' => 'Cartella principale',
     'LBL_TRASH_FOLDER' => 'Cestino',
     'LBL_SENT_FOLDER' => 'Cartelle Inviate',
     'LBL_SELECT' => 'Selezionare',
@@ -141,10 +141,10 @@ $mod_strings = array(
     'LBL_WARN_IMAP' => 'Avvisi:',
     'LBL_WARN_NO_IMAP' => 'Il PHP di questo sistema non ha le librerie IMAP (--with-imap=/path/to/imap_c-client_library). Contatta l´amministratore del server per risolvere il problema.',
 
-    'LNK_LIST_CREATE_NEW_PERSONAL' => 'New Personal Inbound Email Account',
-    'LNK_LIST_CREATE_NEW_GROUP' => 'New Group Inbound Email Account',
-    'LNK_LIST_CREATE_NEW_CASES_TYPE' => 'New Case Handling Email Account',
-    'LNK_LIST_CREATE_NEW_BOUNCE' => 'New Bounce Handling Email Account',
+    'LNK_LIST_CREATE_NEW_PERSONAL' => 'Nuovo Account email in entrata personale',
+    'LNK_LIST_CREATE_NEW_GROUP' => 'Nuovo Account email in entrata di gruppo',
+    'LNK_LIST_CREATE_NEW_CASES_TYPE' => 'Nuovo Account email per la gestione dei Reclami',
+    'LNK_LIST_CREATE_NEW_BOUNCE' => 'Nuovo Account email per la gestione dei rimbalzi',
     'LNK_LIST_MAILBOXES' => 'Account di posta elettronica in entrata',
     'LNK_LIST_OUTBOUND_EMAILS' => 'Account di posta elettronica in uscita',
     'LNK_LIST_SCHEDULER' => 'Schedulazioni',
@@ -170,7 +170,7 @@ $mod_strings = array(
     'LNK_QUICK_REPLY' => 'Rispondi',
     'LNK_SENT_EMAIL_LIST' => 'Email Inviate',
     'LBL_EDIT_LAYOUT' => 'Modifica Layout' /*for 508 compliance fix*/,
-    'LBL_TYPE_DIFFERENT' => 'External OAuth Connection type must be the SAME as the Inbound Email Account type',
+    'LBL_TYPE_DIFFERENT' => 'Il tipo di connessione OAuth esterna deve essere LO STESSO del tipo di Account email in entrata',
 
     'LBL_MODIFIED_BY' => 'Modificato Da',
     'LBL_SERVICE' => 'Servizio',
@@ -222,9 +222,9 @@ $mod_strings = array(
     'LBL_SET_AS_DEFAULT_BUTTON' => 'Imposta come predefinito',
 
     'LBL_MOVE_MESSAGES_TO_TRASH_AFTER_IMPORT' => 'Eliminare i messaggi dopo l\'importazione?',
-    'LBL_LAST_IMPORT_RUN_DATETIME' => 'Last Import Run Date/Time',
-    'LBL_MAILBOX_LAST_IMPORTED_DAYS' => 'Last Imported Date Per Mailbox',
-    'LBL_EMAIL_IMPORT_PER_RUN_THRESHOLD' => 'Emails to Import Per Run',
-    'LBL_EMAIL_IMPORT_TIMEFRAME_START' => 'Import Timeframe Start',
-    'LBL_EMAIL_IMPORT_UNREAD_ONLY' => 'Import Unread Emails Only'
+    'LBL_LAST_IMPORT_RUN_DATETIME' => 'Data/ora dell\'ultima importazione',
+    'LBL_MAILBOX_LAST_IMPORTED_DAYS' => 'Data dell\'ultima importazione per casella di posta',
+    'LBL_EMAIL_IMPORT_PER_RUN_THRESHOLD' => 'Email da importare per esecuzione',
+    'LBL_EMAIL_IMPORT_TIMEFRAME_START' => 'Inizio dell\'intervallo di importazione',
+    'LBL_EMAIL_IMPORT_UNREAD_ONLY' => 'Importa solo le email non lette'
 );

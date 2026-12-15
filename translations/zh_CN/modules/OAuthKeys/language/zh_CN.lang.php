@@ -43,8 +43,8 @@ if (!defined('sugarEntry') || !sugarEntry) {
 }
 
 $mod_strings = array(
-    'LBL_CONSKEY' => 'Consumer Key',
-    'LBL_CONSSECRET' => 'Consumer Secret',
+    'LBL_CONSKEY' => '消费者密钥',
+    'LBL_CONSSECRET' => '消费者密码',
     'LBL_ASSIGNED_TO_ID' => '负责人ID',
     'LBL_ASSIGNED_TO_NAME' => '用户',
     'LBL_ID' => 'ID',

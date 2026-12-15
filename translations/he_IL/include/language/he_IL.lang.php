@@ -2215,7 +2215,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'מבוסס על סוגר סי.אר.אמ',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'תוכנה זו הינה תוכנה חינמית. ניתן להפיץ אותה ו/או לשנות אותה בתנאים של GNU Affero General License License version 3 כפי שפורסם על ידי Free Software Foundation, כולל הרשאה הנוספת המוצגת בכותרת קוד המקור.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'איפוס סיסמא',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'שלח אישור קבלת דואר אלקטרוני',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'אישור שליחת דואר אלקטרוני לחשבונות\אנשי קשר\הפניות\סיכויים בלבד',

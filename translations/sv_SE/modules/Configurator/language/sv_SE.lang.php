@@ -154,7 +154,7 @@ $mod_strings = array(
     'LBL_LDAP_BIND_ATTRIBUTE' => 'Bindningsattribut:',
     'LBL_LDAP_BIND_ATTRIBUTE_DESC' => 'För bindning av LDAP-användaren, exempel: [<b>AD:</b>&nbsp;userPrincipalName] [<b>openLDAP:</b>&nbsp;dn] [<b>Mac&nbsp;OS&nbsp;X:</b>&nbsp;uid] ',
     'LBL_LDAP_LOGIN_ATTRIBUTE_DESC' => 'För sökning efter LDAP-användaren, exempel: [<b>AD:</b>&nbsp;userPrincipalName] [<b>openLDAP:</b>&nbsp;cn] [<b>Mac&nbsp;OS&nbsp;X:</b>&nbsp;dn] ',
-    'LBL_LDAP_SERVER_HOSTNAME_DESC' => 'Exempel: ldap.example.com eller ldaps://ldap.example.com för SSL',
+    'LBL_LDAP_SERVER_HOSTNAME_DESC' => 'Exempel: ldap.exempel.se eller ldaps://ldap.exempel.se för SSL',
     'LBL_LDAP_SERVER_PORT_DESC' => 'Exempel: <em>389 eller 636 för SSL</em>',
     'LBL_LDAP_GROUP_NAME' => 'Gruppnamn:',
     'LBL_LDAP_GROUP_NAME_DESC' => 'Exempel: <em>cn=suitecrm</em>',

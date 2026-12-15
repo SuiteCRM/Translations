@@ -47,7 +47,7 @@ $mod_strings = array(
 
     'LBL_ADMINISTRATION_MAIN' => '连接器设置',
     'LBL_AVAILABLE' => '可用的',
-    'LBL_BACK' => '< Back',
+    'LBL_BACK' => '< 返回',
     'LBL_CONFIRM_CONTINUE_SAVE' => '一些必填字段为空，是否继续保存更改？',
     'LBL_CONNECTOR_FIELDS' => '连接器字段',
     'LBL_DATA' => '数据',

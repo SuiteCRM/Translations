@@ -152,7 +152,7 @@ $mod_strings = array(
     'LBL_NEWSLETTERS' => 'Newsletters',
     'LBL_NEWSLETTER' => 'Newsletter',
     'LBL_SURVEY' => 'Sondaggio',
-    'LBL_NEWSLETTER_FORENTRY' => 'NewsLetter',
+    'LBL_NEWSLETTER_FORENTRY' => 'Newsletter',
     'LBL_CREATE_NEWSLETTER' => 'Crea nuova Newsletter',
     'LBL_LIST_NAME' => 'Nome Contatto',
     'LBL_INBOUND_EMAIL_SETTINGS' => 'Impostazioni Posta in Arrivo',
@@ -374,7 +374,7 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'Opportunità',
 
     'LBL_LEAD_FORM_WIZARD' => 'Lead Form guidata',
-    'LBL_CAMPAIGN_INFORMATION' => 'OVERVIEW', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
+    'LBL_CAMPAIGN_INFORMATION' => 'PANORAMICA', //No need to be translated in all caps. Translation used just in menu action items when using the SuiteP template
     'LBL_EDIT_BUTTON' => 'Guida',
     'LBL_YEAR' => "Anno",
     'LBL_DAY' => "Giorno",

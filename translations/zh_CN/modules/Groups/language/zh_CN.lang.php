@@ -44,7 +44,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 
 $mod_strings = array(
     'LBL_MODULE_NAME' => '组',
-    'LBL_GROUP_NAME' => 'Group Name:',
+    'LBL_GROUP_NAME' => '组名称：',
     'LBL_DESCRIPTION' => '说明',
     'LBL_TEAM' => '团队ID',
     // ListView

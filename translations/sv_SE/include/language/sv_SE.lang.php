@@ -2214,7 +2214,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Powered By SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM har skapats av <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. Programmet tillhandahålls i befintligt skick, utan garanti. Licensierat under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Detta program är fri programvara; Du kan vidaredistribuera det och/eller modifiera det enligt villkoren i GNU Affero General Public License version 3 som publicerats av Free Software Foundation, inklusive ytterligare tillstånd som anges i rubriken källkod.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM är ett varumärke som tillhör SuiteCRM Ltd. Alla andra företags- och produktnamn kan vara varumärken som tillhör respektive företag.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Återställ lösenord',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Skicka anmälningsbekräftelse',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Bekräfta anmälan för konto/kontakt/lead/prospekt',

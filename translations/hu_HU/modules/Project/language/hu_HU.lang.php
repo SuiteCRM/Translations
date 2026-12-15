@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Erőforráslista',
     'LBL_REMOVE' => 'Eltávolítás',
     'LBL_VIEW_DETAIL' => 'View Details',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Adja meg a munkanapokat',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
 
     'LBL_IMPORT_PROJECTS' => 'Projektek importálása',
 

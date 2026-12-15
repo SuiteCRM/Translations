@@ -93,8 +93,8 @@ $mod_strings = [
     'LNK_LIST_CREATE_NEW_PERSONAL' => 'Nova ligação OAuth pessoal',
     'LNK_LIST_CREATE_NEW_GROUP' => 'Nova ligação OAuth de grupo',
     'LNK_LIST_INBOUND_EMAILS' => 'Contas de entrada de correio',
-    'LNK_LIST_OUTBOUND_EMAILS' => 'Outbound Email Accounts',
+    'LNK_LIST_OUTBOUND_EMAILS' => 'Contas de email de saída',
     'LNK_LIST_EXTERNAL_OAUTH_PROVIDERS' => 'Fornecedores externos OAuth',
 
-    'LBL_OWNER' => 'Owner',
+    'LBL_OWNER' => 'Proprietário',
 ];

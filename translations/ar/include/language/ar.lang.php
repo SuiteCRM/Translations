@@ -109,7 +109,7 @@ $app_list_strings = array(
         'OAuthTokens' => 'رموز OAuth',
         'OAuth2Clients' => 'تطبيقات OAuth',
         'OAuth2Tokens' => 'رموز OAuth',
-        'OAuth2AuthCodes' => 'OAuth Authorization Codes',
+        'OAuth2AuthCodes' => 'رموز تفويض OAuth',
     ),
 
     'moduleListSingular' => array(
@@ -299,8 +299,8 @@ $app_list_strings = array(
     ),
 
     'redirect_uri_type_dom' => [
-        'pretty_url' => 'Pretty URL (/ep/)',
-        'query_string' => 'Query String (index.php?entryPoint=)'
+        'pretty_url' => 'عنوان URL مبسّط (/ep/)',
+        'query_string' => 'سلسلة الاستعلام (index.php?entryPoint=)'
     ],
 
     //time is in seconds; the greater the time the longer it takes;
@@ -396,7 +396,7 @@ $app_list_strings = array(
     'project_task_priority_options' => array(
         'High' => 'عالي',
         'Medium' => 'متوسط',
-        'Low' => 'Low',
+        'Low' => 'منخفضة',
     ),
     'project_task_priority_default' => 'متوسط',
 
@@ -719,7 +719,7 @@ $app_list_strings = array(
     ],
 
     'dom_outbound_email_auth_types' => [
-        'no_auth' => 'No Auth',
+        'no_auth' => 'بدون مصادقة',
         'basic' => 'الأذون الأساسية',
         'oauth' => 'الأذون المفتوحة (OAuth)',
     ],
@@ -1405,7 +1405,7 @@ $app_strings = array(
     'LBL_EMAIL_SETTINGS_CHECK_INTERVAL' => 'تحقق من وصول رسالة جديدة',
     'LBL_EMAIL_SETTINGS_FROM_ADDR' => 'من عنوان',
     'LBL_EMAIL_SETTINGS_FROM_TO_EMAIL_ADDR' => 'عنوان البريد الإلكتروني لإشعارك بالاختبار:',
-    'LBL_EMAIL_SETTINGS_FROM_ADDR_NOT_SET' => 'From address and/or From name not set',
+    'LBL_EMAIL_SETTINGS_FROM_ADDR_NOT_SET' => 'لم يتم تعيين عنوان المرسل و/أو اسم المرسل',
     'LBL_EMAIL_SETTINGS_FROM_NAME' => 'إسم المرسل',
     'LBL_EMAIL_SETTINGS_REPLY_TO_ADDR' => 'إلى عنوان المُستقبل',
     'LBL_EMAIL_SETTINGS_FULL_SYNC' => 'مزامنة كافة حسابات البريد الإلكتروني',
@@ -1533,7 +1533,7 @@ $app_strings = array(
     'LBL_CLOSE_AND_CREATE_BUTTON_LABEL' => 'إغلاق وإنشاء جديد',
     'LBL_CLOSE_AND_CREATE_BUTTON_TITLE' => 'إغلاق وإنشاء جديد',
     'LBL_CLOSE_AND_CREATE_BUTTON_KEY' => 'C',
-    'LBL_OPEN_ITEMS' => 'Open Items:',
+    'LBL_OPEN_ITEMS' => 'العناصر المفتوحة:',
     'LBL_COMPOSE_EMAIL_BUTTON_KEY' => 'L',
     'LBL_COMPOSE_EMAIL_BUTTON_LABEL' => 'إنشاء رسالة',
     'LBL_COMPOSE_EMAIL_BUTTON_TITLE' => 'إنشاء رسالة',
@@ -1549,7 +1549,7 @@ $app_strings = array(
     'LBL_CREATED_BY_USER' => 'أُنشئ من قبل المُستخدم',
     'LBL_CREATED_USER' => 'أُنشئ من قبل المُستخدم',
     'LBL_CREATED' => 'أنشئ بواسطة',
-    'LBL_CURRENT_USER_FILTER' => 'My Items:',
+    'LBL_CURRENT_USER_FILTER' => 'عناصري:',
     'LBL_CURRENCY' => 'العملة:',
     'LBL_DOCUMENTS' => 'مستندات',
     'LBL_DATE_ENTERED' => 'تاريخ الإنشاء:',
@@ -1578,7 +1578,7 @@ $app_strings = array(
     'LBL_EMPLOYEES' => 'موظفون',
     'LBL_ENTER_DATE' => 'أدخل التاريخ',
     'LBL_EXPORT' => 'تصدير',
-    'LBL_FAVORITES_FILTER' => 'My Favorites:',
+    'LBL_FAVORITES_FILTER' => 'مفضلاتي:',
     'LBL_GO_BUTTON_LABEL' => 'إبدأ',
     'LBL_HIDE' => 'إخفاءِ',
     'LBL_ID' => 'رقم المُعرف',
@@ -1880,7 +1880,7 @@ $app_strings = array(
     'ERROR_JS_ALERT_TIMEOUT_TITLE' => 'المهلة الزمنية لكل جلسة',
     'ERROR_JS_ALERT_TIMEOUT_MSG_1' => 'المُهلة الزمنية للجلسة هي دقيقتان. من فضلك قم بحفظ كل ما قمت به',
     'ERROR_JS_ALERT_TIMEOUT_MSG_2' => 'انتهت مهلة جلسة العمل الخاصة بك.',
-    'MSG_JS_ALERT_MTG_REMINDER_AGENDA' => "\nAgenda: ",
+    'MSG_JS_ALERT_MTG_REMINDER_AGENDA' => "\nجدول الأعمال: ",
     'MSG_JS_ALERT_MTG_REMINDER_MEETING' => 'اجتماعات',
     'MSG_JS_ALERT_MTG_REMINDER_CALL' => 'مكالمات',
     'MSG_JS_ALERT_MTG_REMINDER_TIME' => 'الوقت: ',
@@ -1888,8 +1888,8 @@ $app_strings = array(
     'MSG_JS_ALERT_MTG_REMINDER_DESC' => 'وصف: ',
     'MSG_JS_ALERT_MTG_REMINDER_STATUS' => 'الحالة: ',
     'MSG_JS_ALERT_MTG_REMINDER_RELATED_TO' => 'متعلق بـ: ',
-    'MSG_JS_ALERT_MTG_REMINDER_CALL_MSG' => "\nClick OK to view this call or click Cancel to dismiss this message.",
-    'MSG_JS_ALERT_MTG_REMINDER_MEETING_MSG' => "\nClick OK to view this meeting or click Cancel to dismiss this message.",
+    'MSG_JS_ALERT_MTG_REMINDER_CALL_MSG' => "\nانقر موافق لعرض هذه المكالمة أو انقر إلغاء لتجاهل هذه الرسالة.",
+    'MSG_JS_ALERT_MTG_REMINDER_MEETING_MSG' => "\nانقر موافق لعرض هذا الاجتماع أو انقر إلغاء لتجاهل هذه الرسالة.",
     'MSG_JS_ALERT_MTG_REMINDER_NO_EVENT_NAME' => 'الحدث',
     'MSG_JS_ALERT_MTG_REMINDER_NO_DESCRIPTION' => 'لم يتم تعيين الحدث.',
     'MSG_JS_ALERT_MTG_REMINDER_NO_LOCATION' => 'لم يتم تعيين الموقع.',
@@ -1950,8 +1950,8 @@ $app_strings = array(
     'LBL_REMOVE_DASHLET_CONFIRM' => 'هل أنت متأكد انك تريد إزالة هذا التطبيق الفرعي (Dashlet)؟',
     'LBL_REMOVING_DASHLET' => 'إزالة التطبيق الفرعي...',
     'LBL_REMOVED_DASHLET' => 'تمت إزالة التطبيق الفرعي',
-    'LBL_MAX_DASHLET_COLUMNS' => "Maximum of %s columns can be displayed.",
-    'LBL_RETRIEVING_XML_DATA' => "There was a problem retrieving the XML data:\n",
+    'LBL_MAX_DASHLET_COLUMNS' => "يمكن عرض %s أعمدة كحد أقصى.",
+    'LBL_RETRIEVING_XML_DATA' => "حدثت مشكلة أثناء استرجاع بيانات XML:\n",
 
     // MySugar Menu Options
 
@@ -2135,7 +2135,7 @@ $app_strings = array(
     'LBL_DELETE_BUTTON_KEY' => 'd',
     'LBL_DELETE_BUTTON_LABEL' => 'حذف',
     'LBL_DELETE_BUTTON_TITLE' => 'احذف',
-    'LBL_BULK_ACTION_BUTTON_LABEL' => 'BULK ACTION',
+    'LBL_BULK_ACTION_BUTTON_LABEL' => 'إجراء جماعي',
     'LBL_BULK_ACTION_BUTTON_LABEL_MOBILE' => 'إجراء',
     'LBL_SAVE_BUTTON_KEY' => 'a',
     'LBL_SAVE_BUTTON_LABEL' => 'حفظ',
@@ -2209,9 +2209,9 @@ $app_strings = array(
     'LBL_SUITE_TOP' => 'العودة إلى أعلى',
     'LBL_SUITE_SUPERCHARGED' => 'مدعومة جدا من قبل SuiteCRM',
     'LBL_SUITE_POWERED_BY' => 'بواسطة SugarCRM',
-    'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
+    'LBL_SUITE_DESC1' => 'تم تأليف SuiteCRM وتجميعه بواسطة <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. يتم توفير البرنامج كما هو، دون أي ضمان. مرخص بموجب AGPLv3.',
     'LBL_SUITE_DESC2' => 'هذا البرنامج مجاني؛ و يمكنك إعادة توزيعه و/أو التعديل عليه تحت شروط GNU Affero General Public الخاصة بترخيص الإصدار الثالث التي تم نشرها بواسطة مؤسسة البرامج المجانية.، بما في ذالك الإذن الإضافي المبينة في رأس شفرة المصدر.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'إعادة تعيين كلمة المرور',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'إرسال تأكيد اشتراك البريد الإلكتروني',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'تأكيد اشتراك البريد الإلكتروني يتم إرساله فقط للحسابات/جهات الاتصال/قيادة/آفق',
@@ -2974,7 +2974,7 @@ $app_strings['LBL_LISTVIEW_OPTION_ENTIRE'] = 'حدد الكل';
 $app_strings['LBL_LISTVIEW_NONE'] = 'إلغاء تحديد الكل';
 
 //aod
-$app_list_strings['moduleList']['AOD_IndexEvent'] = 'Index Event';
+$app_list_strings['moduleList']['AOD_IndexEvent'] = 'حدث الفهرسة';
 $app_list_strings['moduleList']['AOD_Index'] = 'الفهرسة';
 
 $app_list_strings['moduleList']['AOP_Case_Events'] = 'أحداث القضية';
@@ -2989,7 +2989,7 @@ $app_list_strings['case_state_dom'] =
         'Open' => 'مفتوح',
         'Closed' => 'مغلق',
     );
-$app_list_strings['case_status_default_key'] = 'Open_New';
+$app_list_strings['case_status_default_key'] = 'مفتوحة_جديدة';
 $app_list_strings['case_status_dom'] =
     array(
         'Open_New' => 'جديد',
@@ -3612,12 +3612,12 @@ $app_list_strings['spots_areas'] = array(
     'getLeadsSpotsData' => 'العملاء المحتملون',
     'getServiceSpotsData' => 'الخدمة',
     'getMarketingSpotsData' => 'التسويق',
-    'getMarketingActivitySpotsData' => 'Marketing Activity',
+    'getMarketingActivitySpotsData' => 'النشاط التسويقي',
     'getActivitiesSpotsData' => 'الأنشطة',
     'getQuotesSpotsData' => 'عروض الأسعار'
 );
 
-$app_list_strings['moduleList']['Spots'] = 'Spots';
+$app_list_strings['moduleList']['Spots'] = 'البقع';
 
 $app_list_strings['moduleList']['AOBH_BusinessHours'] = 'ساعات العمل';
 $app_list_strings['business_hours_list']['0'] = '12:00 ص';
@@ -3681,7 +3681,7 @@ $app_list_strings['surveys_matrix_options'][0] = 'راضي';
 $app_list_strings['surveys_matrix_options'][1] = 'ليس راضيا أو غير راضي';
 $app_list_strings['surveys_matrix_options'][2] = 'غير راضي';
 
-$app_list_strings['moduleList']['CalendarAccount'] = 'Calendar Accounts';
+$app_list_strings['moduleList']['CalendarAccount'] = 'حسابات التقويم';
 
 $app_strings['LBL_OPT_IN_PENDING_EMAIL_NOT_SENT'] = 'قيد انتظار إرسال تأكيد اشتراك البريد الالكتروني، لم يتم إرسال تأكيد اشتراك البريد الالكتروني';
 $app_strings['LBL_OPT_IN_PENDING_EMAIL_FAILED'] = 'فشل إرسال تأكيد اشتراك البريد الإلكتروني';
@@ -3746,7 +3746,7 @@ $app_list_strings['calendar_account_types'] = [
 
 // Calendar Connection Status dropdown
 $app_list_strings['calendar_connection_status_list'] = [
-    'never_tested' => 'Never Tested',
+    'never_tested' => 'لم يُختبر مطلقاً',
     'success' => 'متصل',
     'failed' => 'فشل',
 ];
@@ -3762,11 +3762,11 @@ $app_list_strings['sync_attempt_status_list'] = [
 
 $app_list_strings['sync_attempt_message_list'] = [
     '' => '',
-    'sync_complete' => 'All meetings synced.',
-    'up_to_date' => 'No new meetings to sync.',
-    'meetings_failed' => 'Some meetings failed to sync. Check logs.',
-    'sync_partial' => 'Some meetings synced. More pending due to limits.',
-    'sync_failed' => 'No meetings synced. Check logs.',
+    'sync_complete' => 'تمت مزامنة جميع الاجتماعات.',
+    'up_to_date' => 'لا توجد اجتماعات جديدة للمزامنة.',
+    'meetings_failed' => 'فشلت مزامنة بعض الاجتماعات. تحقق من السجلات.',
+    'sync_partial' => 'تمت مزامنة بعض الاجتماعات. البقية معلقة بسبب الحدود.',
+    'sync_failed' => 'لم تتم مزامنة أي اجتماعات. تحقق من السجلات.',
 ];
 
 $app_strings['LBL_DEFAULT_API_ERROR_TITLE'] = 'خطأ في JSON API';
@@ -3801,7 +3801,7 @@ $app_strings['LBL_SEARCH_TEXT_FIELD_TITLE_ATTR']   = 'إدخال معايير ا
 $app_strings['LBL_SEARCH_SUBMIT_FIELD_TITLE_ATTR'] = 'بحث';
 $app_strings['LBL_SEARCH_SUBMIT_FIELD_VALUE']      = 'بحث';
 $app_strings['LBL_SEARCH_QUERY']                   = 'استعلام البحث: ';
-$app_strings['LBL_SEARCH_RESULTS_PER_PAGE']        = 'Results per module: ';
+$app_strings['LBL_SEARCH_RESULTS_PER_PAGE']        = 'النتائج لكل وحدة: ';
 $app_strings['LBL_SEARCH_ENGINE']                  = 'المحركات: ';
 $app_strings['LBL_SEARCH_TOTAL'] = 'مجموع النتائج: ';
 $app_strings['LBL_SEARCH_PREV'] = 'السابق';
@@ -3826,7 +3826,7 @@ $app_strings['LBL_VALUE_SET_PLACEHOLDER'] = 'تعيين قيمة جديدة. ا�
 $app_strings['ERR_IMAP_OAUTH_CONNECTION_ERROR'] = 'لا يوجد إذن للإتصال بإستخدام مصادقة OAuth لخادم البريد الإلكتروني. للإتصال: ';
 $app_strings['WARN_OAUTH_TOKEN_SESSION_EXPIRED'] = 'انتهت جلسة الإتصال الخاصة بك, يرجى الدخول مرة أخرى لإعادة الإتصال: ';
 
-$app_strings['ERR_OAUTH_CONNECTION_ERROR'] = 'Not able to connect using OAuth login. For connection: ';
+$app_strings['ERR_OAUTH_CONNECTION_ERROR'] = 'تعذر الاتصال باستخدام تسجيل دخول OAuth. للاتصال: ';
 
 $app_strings['LBL_KEY'] = 'المفتاح';
 $app_strings['LBL_VALUE'] = 'القيمة';
@@ -3839,12 +3839,12 @@ $app_strings['LBL_FROM_SYSTEM'] = 'الإرسال من النظام';
 $app_strings['LBL_SIGNATURE'] = 'التوقيع';
 
 $app_list_strings['email_import_timeframe_start_dom'] = [
-    '-1 year' => '1 Year',
-    '-6 months' => '6 Months',
-    '-3 months' => '3 Months',
-    '-30 days' => '30 Days',
-    '-15 days' => '15 Days',
-    '-5 days' => '5 Days',
-    '-1 days' => '1 Day',
-    '0 days' => '0 Days',
+    '-1 year' => 'سنة واحدة',
+    '-6 months' => '6 أشهر',
+    '-3 months' => '3 أشهر',
+    '-30 days' => '30 يوماً',
+    '-15 days' => '15 يوماً',
+    '-5 days' => '5 أيام',
+    '-1 days' => 'يوم واحد',
+    '0 days' => '0 يوم',
 ];

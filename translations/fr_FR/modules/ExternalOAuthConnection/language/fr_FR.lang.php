@@ -90,11 +90,11 @@ $mod_strings = [
     'LBL_EXTERNAL_OAUTH_PROVIDER_NAME' => 'Prestataire',
     'LBL_EXTERNAL_OAUTH_PROVIDER_ID' => 'ID du prestataire',
 
-    'LNK_LIST_CREATE_NEW_PERSONAL' => 'New Personal OAuth Connection',
-    'LNK_LIST_CREATE_NEW_GROUP' => 'New Group OAuth Connection',
+    'LNK_LIST_CREATE_NEW_PERSONAL' => 'Nouvelle connexion OAuth personnelle',
+    'LNK_LIST_CREATE_NEW_GROUP' => 'Nouvelle connexion OAuth de groupe',
     'LNK_LIST_INBOUND_EMAILS' => 'Comptes de messagerie entrants',
     'LNK_LIST_OUTBOUND_EMAILS' => 'Comptes de courrier électronique sortant',
     'LNK_LIST_EXTERNAL_OAUTH_PROVIDERS' => 'Fournisseurs OAuth Externes',
 
-    'LBL_OWNER' => 'Owner',
+    'LBL_OWNER' => 'Propriétaire',
 ];

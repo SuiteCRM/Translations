@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Resource List',
     'LBL_REMOVE' => 'Sil',
     'LBL_VIEW_DETAIL' => 'Təfərrüatlara baxın',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Consider Working days',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
 
     'LBL_IMPORT_PROJECTS' => 'Import Projects',
 

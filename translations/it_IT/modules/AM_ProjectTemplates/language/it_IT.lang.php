@@ -137,7 +137,7 @@ $mod_strings = array(
     'LBL_NO_ACCESS' => 'Non hai i permessi di creare $module',
     'LBL_SCHEDULING_FORM_TITLE' => 'Elenco Risorse',
     'LBL_NONE' => '--Nessuno--',
-    'LBL_TASKS_NOT_FOUND' => 'There are no Tasks to build the Gantt Table',
+    'LBL_TASKS_NOT_FOUND' => 'Non ci sono Attività per costruire la tabella di Gantt',
 
     'LBL_AM_PROJECTTEMPLATES_PROJECT_1_FROM_PROJECT_TITLE' => 'Modello di progetto: progetto dal titolo del progetto',
 

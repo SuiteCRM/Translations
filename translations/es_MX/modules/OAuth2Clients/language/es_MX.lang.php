@@ -66,7 +66,7 @@ $mod_strings = [
 
     'LNK_OAUTH2_TOKEN_LIST'=> 'Lista de tokens OAuth2',
     'LNK_OAUTH2_CLIENT_LIST' => 'Lista de clientes OAuth2',
-    'LNK_OAUTH2_AUTHCODE_LIST' => 'List OAuth2 Authorization Codes',
+    'LNK_OAUTH2_AUTHCODE_LIST' => 'Listar códigos de autorización OAuth2',
 
     'LNK_NEW_OAUTH2_CLIENT' => 'Crear cliente OAuth2',
     'LNK_NEW_OAUTH2_PASSWORD_CLIENT' => 'Nuevo cliente de contraseña',

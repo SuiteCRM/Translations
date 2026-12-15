@@ -164,6 +164,8 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'Ευκαιρίες',
     'LBL_CASES_SUBPANEL_TITLE' => 'Υποθέσεις',
     'LBL_BUGS_SUBPANEL_TITLE' => 'Σφάλμα Σημείου Εντοπισμού',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Documents',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'Δυνητικοί Πελάτες',
 
     'LBL_AOS_CONTRACTS' => 'Συμβάσεις',
 );

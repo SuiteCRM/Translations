@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Manused:',
 
     'LBL_AOP_CASE_EVENTS' => 'Juhtumi sündmused',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Case Attachments:',
     'LBL_ADD_CASE_FILE' => 'Lisa fail',
     'LBL_REMOVE_CASE_FILE' => 'Eemalda fail',
     'LBL_SELECT_CASE_DOCUMENT' => 'Vali dokument',

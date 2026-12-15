@@ -51,15 +51,15 @@ $mod_strings = array(
 
     //vardef labels
     'LBL_REVISION_NAME' => 'Numer rewizji',
-    'LBL_FILENAME' => 'File:',
-    'LBL_MIME' => 'Mime Type',
+    'LBL_FILENAME' => 'Plik:',
+    'LBL_MIME' => 'Typ MIME',
     'LBL_REVISION' => 'Rewizja',
     'LBL_DOCUMENT' => 'Dokument powiązany',
     'LBL_LATEST_REVISION' => 'Ostatnia rewizja',
     'LBL_CHANGE_LOG' => 'Historia zmian',
-    'LBL_ACTIVE_DATE' => 'Publish Date',
-    'LBL_EXPIRATION_DATE' => 'Expiration Date',
-    'LBL_FILE_EXTENSION' => 'File Extension',
+    'LBL_ACTIVE_DATE' => 'Data publikacji',
+    'LBL_EXPIRATION_DATE' => 'Data wygaśnięcia',
+    'LBL_FILE_EXTENSION' => 'Rozszerzenie pliku',
 
     'LBL_DOC_NAME' => 'Nazwa dokumentu:',
     'LBL_DOC_VERSION' => 'Korekta:',
@@ -67,9 +67,9 @@ $mod_strings = array(
     //document revisions.
     'LBL_REV_LIST_REVISION' => 'Rewizja',
     'LBL_REV_LIST_ENTERED' => 'Data utworzenia',
-    'LBL_REV_LIST_CREATED' => 'Created by',
+    'LBL_REV_LIST_CREATED' => 'Utworzone przez',
     'LBL_REV_LIST_LOG' => 'Historia zmian',
-    'LBL_REV_LIST_FILENAME' => 'File',
+    'LBL_REV_LIST_FILENAME' => 'Plik',
 
     'LBL_CURRENT_DOC_VERSION' => 'Ostatnia wersja:',
     'LBL_SEARCH_FORM_TITLE' => 'Wyszukiwanie dokumentów',

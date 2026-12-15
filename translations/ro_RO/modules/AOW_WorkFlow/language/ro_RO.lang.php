@@ -78,5 +78,5 @@ $mod_strings = array(
     'LBL_MULTIPLE_RUNS' => 'Rulări repetate',
     'LBL_RUN_WHEN' => 'Rulare',
     'LBL_RUN_ON_IMPORT' => 'Rulează la import',
-    'LBL_ACTION_NAME_NOT_ALLOWED' => 'Action name not allowed.',
+    'LBL_ACTION_NAME_NOT_ALLOWED' => 'Numele acțiunii nu este permis.',
 );

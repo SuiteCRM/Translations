@@ -45,7 +45,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 $mod_strings = array(
     'ERR_NO_2FACTOR_EMAIL_TMPL' => 'لم يتم تعيين قالب البريد الإلكتروني ثنائي العوامل، يرجى تغيير الإعدادات في صفحة إدارة كلمة المرور.',
     'ERR_NO_2FACTOR_EMAIL_TMPL_CODE' => 'يجب أن يحتوي قالب البريد الإلكتروني ثنائي العوامل على $code على الأقل.',
-    'LBL_DELETE_USER_CONFIRM' => 'When the User record is deleted, the corresponding Employee record will also be deleted. After the user is deleted, any workflow definitions and reports involving the user might need to be updated.<br/><br/> Personal / Group Inbound Accounts that contain / are assigned to this user will also need updated. <br/><br/> Deleting a User record cannot be undone.',
+    'LBL_DELETE_USER_CONFIRM' => 'عند حذف سجل المستخدم، سيتم أيضًا حذف سجل الموظف المقابل. بعد حذف المستخدم، قد تحتاج تعريفات سير العمل والتقارير المتعلقة بالمستخدم إلى تحديث.<br/><br/> كما ستحتاج الحسابات الواردة الشخصية / الجماعية التي تحتوي على هذا المستخدم أو المكلفة إليه إلى تحديث. <br/><br/> لا يمكن التراجع عن حذف سجل المستخدم.',
     'LBL_DELETE_GROUP_CONFIRM' => 'هل أنت متأكد أنك تريد حذف هذه المجموعة؟ انقر موافق لحذف سجل المستخدم. <br/> بعد نقر موافق، ستمكن من إعادة تعيين السجلات المُسندة للمجموعة لمستخدم آخر.',
     'LNK_IMPORT_USERS' => 'استيراد مستخدمين',
     'ERR_DELETE_RECORD' => 'يجب تحديد رقم السجل ليتم حذف الحساب.',
@@ -56,7 +56,7 @@ $mod_strings = array(
     'ERR_ENTER_OLD_PASSWORD' => 'أدخل كلمة المرور الحالية الخاصة بك.',
     'ERR_IE_FAILURE1' => '[انقر هنا للعودة]',
     'ERR_IE_FAILURE2' => 'هناك مشكلة في الاتصال بحساب البريد الإلكتروني. تحقق من إعداداتك وحاول مرة أخرى.',
-    'ERR_IE_MISSING_REQUIRED' => "Inbound Email settings are missing required information.\n  Please check your settings and try again.\n\nIf you are not setting up Inbound Email, please clear all fields in that section.",
+    'ERR_IE_MISSING_REQUIRED' => "إعدادات البريد الوارد تفتقد معلومات مطلوبة.\n  الرجاء التحقق من الإعدادات والمحاولة مرة أخرى.\n\nإذا كنت لا تقوم بإعداد البريد الوارد، فالرجاء مسح جميع الحقول في ذلك القسم.",
     'ERR_INVALID_PASSWORD' => 'يجب تحديد اسم مستخدم وكلمة مرور صحيحين.',
     'ERR_LAST_ADMIN_1' => 'اسم المستخدم "',
     'ERR_LAST_ADMIN_2' => '"هو المستخدم الأخير مع صلاحيات مُشرف. يجب تحديد مُستخدم واحد على الأقل كمُشرف.',
@@ -122,7 +122,7 @@ $mod_strings = array(
     'LBL_NUMBER_GROUPING_SEP_TEXT' => 'الحرف المُستخدم كفاصلة الآف',
     'LBL_DECIMAL_SEP' => 'رمز العلامة العشرية',
     'LBL_DECIMAL_SEP_TEXT' => 'الحرف المستخدم كفاصلة عشرية',
-    'LBL_USER_LANGUAGE' => 'User Language',
+    'LBL_USER_LANGUAGE' => 'لغة المستخدم',
     'LBL_FDOW' => 'أول يوم بالأسبوع',
     'LBL_FDOW_TEXT' => 'أول يوم سيظهر عند عرض الأسبوع، والشهر، والسنة',
     'LBL_DATE_FORMAT_TEXT' => 'اضبط تنسيق العرض لطوابع التاريخ',
@@ -686,11 +686,11 @@ $mod_strings = array(
     'ERR_USER_FACTOR_CHANGE_DISABLED' => 'المستخدم الحالي غير قادر على تغيير إعدادات المصادقة الثنائية.',
     'LNK_IMPORT_CAMPAIGNS' => 'استيراد الحملة',
 
-    'LNK_ACCESS_TOKENS' => 'API Access Tokens',
+    'LNK_ACCESS_TOKENS' => 'رموز الوصول إلى API',
     'LNK_LIST_OUTBOUND_EMAIL_ACCOUNTS' => 'حسابات البريد الإلكتروني الصادر',
     'LNK_LIST_INBOUND_EMAIL_ACCOUNTS' => 'حسابات البريد الإلكتروني الوارد',
     'LNK_EXTERNAL_OAUTH_CONNECTIONS' => 'اتصالات OAuth الخارجية',
 
-    'LNK_LIST_CALENDAR_ACCOUNTS' => 'View Calendar Accounts',
+    'LNK_LIST_CALENDAR_ACCOUNTS' => 'عرض حسابات التقويم',
 
 ); // END STRINGS DEFS

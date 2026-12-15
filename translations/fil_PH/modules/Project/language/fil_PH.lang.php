@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Listahan ng pinagmulan',
     'LBL_REMOVE' => 'Tanggalin',
     'LBL_VIEW_DETAIL' => 'Tingnan ang mga detalye',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Isaalang-alang ang mga araw nay may trabaho',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
 
     'LBL_IMPORT_PROJECTS' => 'Import Projects',
 

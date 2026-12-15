@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Gehituak',
 
     'LBL_AOP_CASE_EVENTS' => 'Kasuen gertaerak',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Eranskinak:',
     'LBL_ADD_CASE_FILE' => 'Gehitu fitxategia',
     'LBL_REMOVE_CASE_FILE' => 'Kendu fitxategia',
     'LBL_SELECT_CASE_DOCUMENT' => 'Dokumentua hautatu',

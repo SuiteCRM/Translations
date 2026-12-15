@@ -99,6 +99,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => 'الإدارة:',
     'LBL_DESCRIPTION' => 'الوصف:',
     'LBL_DO_NOT_CALL' => 'لا يرغب في الاتصال:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'الوثائق',
     'LBL_DUPLICATE' => 'العملاء المحتملون المماثلون',
     'LBL_EMAIL_ADDRESS' => 'عنوان البريد الإلكتروني:',
     'LBL_EMAIL_OPT_OUT' => 'الإنسحاب من خدمة رسائل البريد الإلكتروني:',

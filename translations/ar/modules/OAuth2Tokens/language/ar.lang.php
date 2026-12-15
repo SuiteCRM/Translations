@@ -55,14 +55,14 @@ $mod_strings = array(
     'LBL_GRANT_TYPE'=> 'نوع المنحة',
     'LBL_SCOPES'=> 'النطاقات',
     'LBL_REVOKE_TOKEN'=> 'إلغاء الرمز المميز',
-    'LBL_REVOKE_TOKENS'=> 'Revoke Tokens',
+    'LBL_REVOKE_TOKENS'=> 'إلغاء الرموز',
     'LBL_CLIENT_NAME'=> 'اسم التطبيق',
     'LBL_USER' => 'المستخدم المرتبط',
     'LBL_IS_ACTIVE' => 'الرموز المميزة النشطة فقط',
 
     'LNK_OAUTH2_TOKEN_LIST'=> 'إدراج رموز OAuth2 المميزة',
     'LNK_OAUTH2_CLIENT_LIST' => 'إدراج تطبيقات OAuth2',
-    'LNK_OAUTH2_AUTHCODE_LIST' => 'List OAuth2 Authorization Codes',
+    'LNK_OAUTH2_AUTHCODE_LIST' => 'قائمة رموز تفويض OAuth2',
     
     'LNK_NEW_OAUTH2_CLIENT' => 'إنشاء تطبيق OAuth2',
     'LNK_NEW_OAUTH2_PASSWORD_CLIENT' => 'تطبيق كلمة المرور الجديدة',
@@ -72,6 +72,6 @@ $mod_strings = array(
 
     'LBL_ACCESS_TOKEN' => 'رمز الوصول',
     'LBL_REFRESH_TOKEN' => 'تحديث الرمز',
-    'LBL_DELETE_CONFIRMATION' => 'Are you sure you want to delete this record? The client will not be granted an authorization code any more.',
-    'LBL_REVOKE_AND_DELETE_BUTTON_LABEL' => 'Revoke and Delete',
+    'LBL_DELETE_CONFIRMATION' => 'هل أنت متأكد من حذف هذا السجل؟ لن يُمنح العميل رمز تفويض بعد الآن.',
+    'LBL_REVOKE_AND_DELETE_BUTTON_LABEL' => 'إلغاء وحذف',
 );

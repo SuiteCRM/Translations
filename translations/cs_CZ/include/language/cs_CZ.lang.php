@@ -2215,7 +2215,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Powered by SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Tento program je svobodný software; můžete jej šířit a/nebo modifikovat podle podmínek GNU Affero General Public License verze 3 zveřejněné Free Software Foundation, včetně dodatečných oprávnění uvedených v záhlaví zdrojového kódu.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Resetovat heslo',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Poslat email s potvrzením Opt In',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Odesílání potvrzovacích e-mailů Opt In jen pro Firmy/Kontakty/Iniciativy/Možné zákazníky',

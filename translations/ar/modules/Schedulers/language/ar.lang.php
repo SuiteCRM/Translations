@@ -52,14 +52,14 @@ $mod_strings = array(
     'LBL_OOTB_PRUNE' => 'تنظيف قاعدة البيانات بداية الشهر',
     'LBL_OOTB_TRACKER' => 'تنظيف جداول التعقب',
     'LBL_OOTB_SUITEFEEDS' => 'تنظيف جداول موجزات نظام SuiteCRM',
-    'LBL_OOTB_LUCENE_INDEX' => 'Perform Lucene Index',
-    'LBL_OOTB_OPTIMISE_INDEX' => 'Optimise AOD Index',
+    'LBL_OOTB_LUCENE_INDEX' => 'تنفيذ فهرسة Lucene',
+    'LBL_OOTB_OPTIMISE_INDEX' => 'تحسين فهرس AOD',
     'LBL_OOTB_SEND_EMAIL_REMINDERS' => 'تنفيذ رسائل إشعارات التذكير بالبريد الإلكتروني',
     'LBL_OOTB_CLEANUP_QUEUE' => 'تنظيف قائمة انتظار العمليات',
     'LBL_OOTB_REMOVE_DOCUMENTS_FROM_FS' => 'إزالة الوثائق من النظام',
     'LBL_OOTB_GOOGLE_CAL_SYNC' => 'مزامنة تقويم جوجل',
     'LBL_OOTB_ELASTIC_INDEX' => 'أداء فهرسه البحث المرن',
-    'LBL_OOTB_CAL_ACC_SYNC' => 'Calendar Accounts Sync',
+    'LBL_OOTB_CAL_ACC_SYNC' => 'مزامنة حسابات التقويم',
 
 // List Labels
     'LBL_LIST_JOB_INTERVAL' => 'الفاصل الزمني:',
@@ -154,14 +154,14 @@ $mod_strings = array(
     'LBL_CLEANJOBQUEUE' => 'تنظيف قائمة انتظار العمليات',
     'LBL_REMOVEDOCUMENTSFROMFS' => 'إزالة الوثائق من النظام',
 
-    'LBL_AODOPTIMISEINDEX' => 'Optimise Advanced OpenDiscovery Index',
-    'LBL_AODINDEXUNINDEXED' => 'Index unindexed documents',
+    'LBL_AODOPTIMISEINDEX' => 'تحسين فهرس Advanced OpenDiscovery',
+    'LBL_AODINDEXUNINDEXED' => 'فهرسة المستندات غير المفهرسة',
     'LBL_POLLMONITOREDINBOXESAOP' => 'صناديق الوارد التي تتم مراقبتها في استطلاع البوابة المفتوحة المتقدمة (AOP)',
     'LBL_AORRUNSCHEDULEDREPORTS' => 'تشغيل التقارير المجدولة',
     'LBL_PROCESSAOW_WORKFLOW' => 'معالجة سير عمل AOW',
 
     'LBL_RUNELASTICSEARCHINDEXERSCHEDULER' => 'مفهرس البحث المرن (Elasticsearch)',
-    'LBL_CALENDARSYNCJOB' => 'Sync Calendar Accounts',
+    'LBL_CALENDARSYNCJOB' => 'مزامنة حسابات التقويم',
 
     'LBL_SCHEDULER_TIMES' => 'أوقات المجدول',
     'LBL_SYNCGOOGLECALENDAR' => 'مزامنة تقاويم جوجل',

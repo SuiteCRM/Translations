@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Mga Attachment:',
 
     'LBL_AOP_CASE_EVENTS' => 'Mga Kasong Pangyayari',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Ang mga pagkakabit ng kaso:',
     'LBL_ADD_CASE_FILE' => 'Idagdag ang payl',
     'LBL_REMOVE_CASE_FILE' => 'Alisin ang payl',
     'LBL_SELECT_CASE_DOCUMENT' => 'Pumili ng dokumento',

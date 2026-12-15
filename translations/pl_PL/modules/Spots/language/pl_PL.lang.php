@@ -83,16 +83,16 @@ $mod_strings = array(
 
     //Analytics labels for accounts pivot
     'LBL_AN_ACCOUNTS_ACCOUNT_NAME' => 'Nazwa dokument',
-    'LBL_AN_ACCOUNTS_ACCOUNT_TYPE' => 'Account Type',
+    'LBL_AN_ACCOUNTS_ACCOUNT_TYPE' => 'Typ kontrahenta',
     'LBL_AN_ACCOUNTS_ACCOUNT_INDUSTRY' => 'Branża',
     'LBL_AN_ACCOUNTS_ACCOUNT_BILLING_COUNTRY' => 'Adres do korespondencji - państwo',
 
     //Analytics labels for leads pivot
     'LBL_AN_LEADS_ASSIGNED_USER' => 'Przypisany użytkownik',
     'LBL_AN_LEADS_STATUS' => 'Status',
-    'LBL_AN_LEADS_LEAD_SOURCE' => 'Lead Source',
-    'LBL_AN_LEADS_CAMPAIGN_NAME' => 'Campaign Name',
-    'LBL_AN_LEADS_YEAR' => 'Year',
+    'LBL_AN_LEADS_LEAD_SOURCE' => 'Źródło potencjalnego klienta',
+    'LBL_AN_LEADS_CAMPAIGN_NAME' => 'Nazwa kampanii',
+    'LBL_AN_LEADS_YEAR' => 'Rok',
     'LBL_AN_LEADS_QUARTER' => 'Kwartał',
     'LBL_AN_LEADS_MONTH' => 'Miesięczny',
     'LBL_AN_LEADS_WEEK' => 'Tydzień',
@@ -103,9 +103,9 @@ $mod_strings = array(
     'LBL_AN_SALES_OPPORTUNITY_NAME' => 'Nazwa szansy sprzedaży',
     'LBL_AN_SALES_ASSIGNED_USER' => 'Przypisany użytkownik',
     'LBL_AN_SALES_OPPORTUNITY_TYPE' => 'Typ Szansy sprzedaży',
-    'LBL_AN_SALES_LEAD_SOURCE' => 'Lead Source',
-    'LBL_AN_SALES_AMOUNT' => 'Amount',
-    'LBL_AN_SALES_STAGE' => 'Sales Stage',
+    'LBL_AN_SALES_LEAD_SOURCE' => 'Źródło potencjalnego klienta',
+    'LBL_AN_SALES_AMOUNT' => 'Kwota',
+    'LBL_AN_SALES_STAGE' => 'Etap sprzedaży',
     'LBL_AN_SALES_PROBABILITY' => 'Prawdopodobieństwo',
     'LBL_AN_SALES_DATE' => 'Data sprzedaży',
     'LBL_AN_SALES_QUARTER' => 'Kwartał sprzedaży',
@@ -137,9 +137,9 @@ $mod_strings = array(
     //Analytics labels for the marketing pivot
     'LBL_AN_MARKETING_STATUS' => 'Status',
     'LBL_AN_MARKETING_TYPE' => 'Typ',
-    'LBL_AN_MARKETING_BUDGET' => 'Budget',
+    'LBL_AN_MARKETING_BUDGET' => 'Budżet',
     'LBL_AN_MARKETING_EXPECTED_COST' => 'Oczekiwany koszt',
-    'LBL_AN_MARKETING_EXPECTED_REVENUE' => 'Expected Revenue',
+    'LBL_AN_MARKETING_EXPECTED_REVENUE' => 'Oczekiwany przychód',
     'LBL_AN_MARKETING_OPPORTUNITY_NAME' => 'Nazwa szansy sprzedaży',
     'LBL_AN_MARKETING_OPPORTUNITY_AMOUNT' => 'Kwota szansy sprzedaży',
     'LBL_AN_MARKETING_OPPORTUNITY_SALES_STAGE' => 'Etap Szansy sprzedaży',
@@ -147,10 +147,10 @@ $mod_strings = array(
     'LBL_AN_MARKETING_ACCOUNT_NAME' => 'Nazwa kontrahenta',
 
     //Analytics labels for the marketing activities pivot
-    'LBL_AN_MARKETINGACTIVITY_CAMPAIGN_NAME' => 'Campaign Name',
-    'LBL_AN_MARKETINGACTIVITY_ACTIVITY_DATE' => 'Activity Date',
-    'LBL_AN_MARKETINGACTIVITY_ACTIVITY_TYPE' => 'Activity Type',
-    'LBL_AN_MARKETINGACTIVITY_RELATED_TYPE' => 'Related Type',
+    'LBL_AN_MARKETINGACTIVITY_CAMPAIGN_NAME' => 'Nazwa kampanii',
+    'LBL_AN_MARKETINGACTIVITY_ACTIVITY_DATE' => 'Data aktywności',
+    'LBL_AN_MARKETINGACTIVITY_ACTIVITY_TYPE' => 'Typ aktywności',
+    'LBL_AN_MARKETINGACTIVITY_RELATED_TYPE' => 'Powiązany typ',
     'LBL_AN_MARKETINGACTIVITY_RELATED_ID' => 'Powiązane ID',
 
     //Analytics labels for the quotes pivot
@@ -160,7 +160,7 @@ $mod_strings = array(
     'LBL_AN_QUOTES_OPPORTUNITY_SALES_STAGE' => 'Etap Szansy sprzedaży',
     'LBL_AN_QUOTES_ACCOUNT_NAME' => 'Nazwa kontrahenta',
     'LBL_AN_QUOTES_CONTACT_NAME' => 'Nazwa kontaktu',
-    'LBL_AN_QUOTES_ITEM_NAME' => 'Item Name',
+    'LBL_AN_QUOTES_ITEM_NAME' => 'Nazwa pozycji',
     'LBL_AN_QUOTES_ITEM_TYPE' => 'Typ elementu',
     'LBL_AN_QUOTES_ITEM_CATEGORY' => 'Kategoria elementu',
     'LBL_AN_QUOTES_ITEM_QTY' => 'Ilość',

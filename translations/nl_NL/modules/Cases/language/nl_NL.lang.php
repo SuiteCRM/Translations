@@ -117,7 +117,6 @@ $mod_strings = array(
     'LBL_AOP_CASE_ATTACHMENTS' => 'Bijlagen:',
 
     'LBL_AOP_CASE_EVENTS' => 'Verzoeken gebeurtenissen',
-    'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Dossier bijlage',
     'LBL_ADD_CASE_FILE' => 'Toevoegen bijlage',
     'LBL_REMOVE_CASE_FILE' => 'Verwijderen bijlage',
     'LBL_SELECT_CASE_DOCUMENT' => 'Selecteer document',
