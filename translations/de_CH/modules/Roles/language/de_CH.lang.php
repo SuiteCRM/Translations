@@ -44,12 +44,12 @@ if (!defined('sugarEntry') || !sugarEntry) {
 
 $mod_strings = array(
     'LBL_ROLE' => 'Rolle:',
-    'LBL_LANGUAGE' => 'Language:',
+    'LBL_LANGUAGE' => 'Sprache:',
     'LBL_MODULE_NAME' => 'Rollen',
-    'LBL_MODULE_TITLE' => 'Roles: Home',
+    'LBL_MODULE_TITLE' => 'Rollen: Startseite',
     'LBL_SEARCH_FORM_TITLE' => 'Rollen Suche',
     'LBL_LIST_FORM_TITLE' => 'Rollen Liste',
-    'LNK_NEW_ROLE' => 'Create Role',
+    'LNK_NEW_ROLE' => 'Rolle erstellen',
     'LNK_ROLES' => 'Rollen',
     'LBL_NAME' => 'Name:',
     'LBL_DESCRIPTION' => 'Beschreibung:',
