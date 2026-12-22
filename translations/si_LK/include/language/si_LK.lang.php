@@ -365,7 +365,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'ආරම්භ වී නැත',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'ප්රගතියේ',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => 'රඳවා ගත්',
         'Completed' => 'Completed',
     ),
-    'project_status_default' => 'කෙටුම්පත්',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'දවස්',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => 'වලංගු නොවේ',
     ),
 
-    'issue_status_default_key' => 'නව',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'නව',
         'Assigned' => 'Assigned',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'වලංගු නොවේ',
         'Later' => 'පසුව',
     ),
-    'bug_status_default_key' => 'නව',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'නව',
         'Assigned' => 'Assigned',
@@ -3250,7 +3250,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'නඩු යාවත්
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== මෙම මාර්ගයට ඉහළින් ඊ-මේල් මගින් පිලිතුරු දෙන්න කරුණාකර ==========';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'විවෘත';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'විවෘත',
