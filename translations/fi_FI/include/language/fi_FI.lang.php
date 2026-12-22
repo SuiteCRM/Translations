@@ -47,7 +47,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 //to translate, only modify the right value in each key/value pair
 $app_list_strings = array(
 //e.g. auf Deutsch 'Contacts'=>'Contakten',
-    'language_pack_name' => 'Suomi (Finnish) - fi_FI',
+    'language_pack_name' => 'US English',
     'moduleList' => array(
         'Home' => 'Etusivu',
         'ResourceCalendar' => 'Resurssikalenteri',
@@ -198,7 +198,7 @@ $app_list_strings = array(
         'Utilities' => 'Palvelut',
         'Other' => 'Other',
     ),
-    'lead_source_default_key' => 'Itse luotu',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Uusi soitto',
@@ -324,7 +324,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'Ei aloitettu',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'Käynnissä',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Asiakkaat',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Asiakas',
@@ -2988,7 +2988,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '=== Vastaa tämän rivin yläpu
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Avaa';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Avaa',
