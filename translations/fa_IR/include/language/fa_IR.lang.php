@@ -47,7 +47,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 //to translate, only modify the right value in each key/value pair
 $app_list_strings = array(
 //e.g. auf Deutsch 'Contacts'=>'Contakten',
-    'language_pack_name' => 'fa-IR - Persian',
+    'language_pack_name' => 'US English',
     'moduleList' => array(
         'Home' => 'خانه',
         'ResourceCalendar' => 'تقویم منابع',
@@ -255,7 +255,7 @@ $app_list_strings = array(
         'Net 15' => 'نقدی 15 روزه',
         'Net 30' => 'نقدی 30 روزه',
     ),
-    'sales_stage_default_key' => 'بالقوه سازی',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'بالقوه سازی',
         'Qualification' => 'صلاحیت سنجی',
@@ -324,7 +324,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'شروع نشده',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'شروع نشده',
         'In Progress' => 'در حال انجام',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => 'در انتظار',
         'Completed' => 'تکمیل شده',
     ),
-    'project_status_default' => 'پیش‌نویس',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'روز',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'حساب‌ها',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'حساب',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => 'Invalid',
     ),
 
-    'issue_status_default_key' => 'جدید',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'جدید',
         'Assigned' => 'محول شده',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => 'Invalid',
         'Later' => 'بعداً',
     ),
-    'bug_status_default_key' => 'جدید',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'جدید',
         'Assigned' => 'محول شده',
@@ -562,7 +562,7 @@ $app_list_strings = array(
         'Pending' => 'در انتظار',
         'Rejected' => 'رد شده',
     ),
-    'bug_type_default_key' => 'اشکال',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'نقص',
         'Feature' => 'ویژگی',
@@ -2989,7 +2989,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== لطفا بالای 
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'باز';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Open',
