@@ -47,7 +47,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 //to translate, only modify the right value in each key/value pair
 $app_list_strings = array(
 //e.g. auf Deutsch 'Contacts'=>'Contakten',
-    'language_pack_name' => 'Norsk Bokmål (Norwegian) - nb_NO',
+    'language_pack_name' => 'US English',
     'moduleList' => array(
         'Home' => 'Hjem',
         'ResourceCalendar' => 'Ressurskalender',
@@ -324,7 +324,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'Ikke påbegynt',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'I progresjon',
@@ -2991,7 +2991,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '=== Vennligst svar over denne l
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Åpne';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Open',
