@@ -47,7 +47,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 //to translate, only modify the right value in each key/value pair
 $app_list_strings = array(
 //e.g. auf Deutsch 'Contacts'=>'Contakten',
-    'language_pack_name' => 'Netherlands (Dutch) - nl_NL',
+    'language_pack_name' => 'US English',
     'moduleList' => array(
         'Home' => 'Start',
         'ResourceCalendar' => 'Bron agenda',
@@ -198,7 +198,7 @@ $app_list_strings = array(
         'Utilities' => 'Nutsbedrijven',
         'Other' => 'Overige',
     ),
-    'lead_source_default_key' => 'Zelf gegenereerd',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Koude acquisitie',
@@ -230,7 +230,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Primaire besluitvormer',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Primaire besluitvormer',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Primaire contactpersoon',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Primaire contactpersoon',
@@ -255,7 +255,7 @@ $app_list_strings = array(
         'Net 15' => '15 dagen',
         'Net 30' => '30 dagen',
     ),
-    'sales_stage_default_key' => 'Klantwerving',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Klantwerving',
         'Qualification' => 'Kwalificatie',
@@ -318,13 +318,13 @@ $app_list_strings = array(
         86400 => '1 dag ervoor',
     ),
 
-    'task_priority_default' => 'Middel',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Hoog',
         'Medium' => 'Middel',
         'Low' => 'Laag',
     ),
-    'task_status_default' => 'Niet gestart',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Niet gestart',
         'In Progress' => 'In Bewerking',
@@ -332,7 +332,7 @@ $app_list_strings = array(
         'Pending Input' => 'Wacht op invoer',
         'Deferred' => 'Uitgestelt',
     ),
-    'meeting_status_default' => 'Gepland',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Gepland',
         'Held' => 'Gehouden',
@@ -345,13 +345,13 @@ $app_list_strings = array(
         'Other' => 'Overige',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Gepland',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Gepland',
         'Held' => 'Gehouden',
         'Not Held' => 'Niet gehouden',
     ),
-    'call_direction_default' => 'Uitgaand',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Inkomend',
         'Outbound' => 'Uitgaand',
@@ -398,7 +398,7 @@ $app_list_strings = array(
         'Medium' => 'Middel',
         'Low' => 'Laag',
     ),
-    'project_task_priority_default' => 'Middel',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Niet gestart',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => 'In de wacht',
         'Completed' => 'Voltooid',
     ),
-    'project_status_default' => 'Concept',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Dagen',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Organisaties',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Organisatie',
@@ -511,7 +511,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Facturen',
         'AOS_Contracts' => 'Contracten',
     ),
-    'issue_priority_default_key' => 'Middel',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Dringend',
         'High' => 'Hoog',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => 'Ongeldig',
     ),
 
-    'issue_status_default_key' => 'Nieuw',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Nieuw',
         'Assigned' => 'Toegewezen',
@@ -537,7 +537,7 @@ $app_list_strings = array(
         'Rejected' => 'Afgewezen',
     ),
 
-    'bug_priority_default_key' => 'Middel',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Urgent',
         'High' => 'Hoog',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => 'Ongeldig',
         'Later' => 'Later',
     ),
-    'bug_status_default_key' => 'Nieuw',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Nieuw',
         'Assigned' => 'Toegewezen',
@@ -562,7 +562,7 @@ $app_list_strings = array(
         'Pending' => 'Lopende',
         'Rejected' => 'Afgewezen',
     ),
-    'bug_type_default_key' => 'Fout',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Gebroken',
         'Feature' => 'Uitbreiding',
@@ -2225,7 +2225,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Bibliotheek';
 $app_list_strings['moduleList']['EmailAddresses'] = 'E-mailadres';
-$app_list_strings['project_priority_default'] = 'Middel';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Hoog',
     'Medium' => 'Middel',
@@ -2991,7 +2991,7 @@ $app_list_strings['case_state_dom'] =
         'Open' => 'Open',
         'Closed' => 'Gesloten',
     );
-$app_list_strings['case_status_default_key'] = 'Open nieuw';
+$app_list_strings['case_status_default_key'] = 'Open_New';
 $app_list_strings['case_status_dom'] =
     array(
         'Open_New' => 'Nieuw',
