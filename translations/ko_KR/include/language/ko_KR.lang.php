@@ -200,7 +200,7 @@ $app_list_strings = array(
         'Utilities' => '공익사업',
         'Other' => '기타',
     ),
-    'lead_source_default_key' => '자동생성',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => '무작위연락',
@@ -269,7 +269,7 @@ $app_list_strings = array(
         'Net 15' => 'Net 15',
         'Net 30' => 'Net 30',
     ),
-    'sales_stage_default_key' => '전망',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => '전망',
         'Qualification' => '자격',
@@ -359,13 +359,13 @@ $app_list_strings = array(
         86400 => '1 day',
     ),
 
-    'task_priority_default' => '중간',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => '높음',
         'Medium' => '중간',
         'Low' => '낮음',
     ),
-    'task_status_default' => '시작 전',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => '시작 전',
         'In Progress' => '진행중',
@@ -373,7 +373,7 @@ $app_list_strings = array(
         'Pending Input' => 'Pending Input',
         'Deferred' => '연기됨',
     ),
-    'meeting_status_default' => '계획됨',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Planned',
         'Held' => '실시',
@@ -392,7 +392,7 @@ $app_list_strings = array(
         'Held' => 'Held',
         'Not Held' => 'Not Held',
     ),
-    'call_direction_default' => '아웃바운드',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => '인바운드',
         'Outbound' => '아웃바운드',
@@ -439,7 +439,7 @@ $app_list_strings = array(
         'Medium' => '중간',
         'Low' => 'Low',
     ),
-    'project_task_priority_default' => '중간',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => '시작 전',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => '보류',
         'Completed' => '완료됨',
     ),
-    'project_status_default' => '임시 보관',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => '일',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => '거래처',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => '거래처',
@@ -552,7 +552,7 @@ $app_list_strings = array(
         'AOS_Invoices' => '송장',
         'AOS_Contracts' => '계약',
     ),
-    'issue_priority_default_key' => '중간',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => '긴급',
         'High' => '높음',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => '유효하지 않음',
     ),
 
-    'issue_status_default_key' => '신규',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => '신규',
         'Assigned' => '배정',
@@ -578,7 +578,7 @@ $app_list_strings = array(
         'Rejected' => '거부됨',
     ),
 
-    'bug_priority_default_key' => '중간',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Urgent',
         'High' => '높음',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => '유효하지 않음',
         'Later' => '나중에',
     ),
-    'bug_status_default_key' => '신규',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => '신규',
         'Assigned' => '배정',
@@ -603,7 +603,7 @@ $app_list_strings = array(
         'Pending' => '보류 중',
         'Rejected' => '거부됨',
     ),
-    'bug_type_default_key' => '버그',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => '결함',
         'Feature' => '기능',
@@ -2498,7 +2498,7 @@ IE의 호환성 보기 지원 되지 않는 브라우저입니다.',
 
 $app_list_strings['moduleList']['Library'] = '라이브러리';
 $app_list_strings['moduleList']['EmailAddresses'] = '이메일 주소';
-$app_list_strings['project_priority_default'] = '중간';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => '높음',
     'Medium' => '중간',
@@ -3253,7 +3253,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = '사례 업데이트';
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== 이 라인 위로 회신해주세요 ==========';
 
 //aop
-$app_list_strings['case_state_default_key'] = '열기';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => '열기',
