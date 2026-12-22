@@ -200,7 +200,7 @@ $app_list_strings = array(
         'Utilities' => 'Servicios públicos',
         'Other' => 'Otro',
     ),
-    'lead_source_default_key' => 'Autogenerado',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Llamada en Frío',
@@ -258,7 +258,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Contacto principal',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Contacto principal',
@@ -365,7 +365,7 @@ $app_list_strings = array(
         'Medium' => 'Media',
         'Low' => 'Baja',
     ),
-    'task_status_default' => 'No Iniciado',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'No iniciada',
         'In Progress' => 'En Progreso',
@@ -373,7 +373,7 @@ $app_list_strings = array(
         'Pending Input' => 'Pendiente de información',
         'Deferred' => 'Aplazada',
     ),
-    'meeting_status_default' => 'Planificada',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Planificada',
         'Held' => 'Realizada',
@@ -386,7 +386,7 @@ $app_list_strings = array(
         'Other' => 'Otro',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Planificada',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Planificada',
         'Held' => 'Realizada',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Cuentas',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Cuenta',
@@ -603,7 +603,7 @@ $app_list_strings = array(
         'Pending' => 'Pendiente',
         'Rejected' => 'Rechazado',
     ),
-    'bug_type_default_key' => 'Incidencia',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Defecto',
         'Feature' => 'Característica',
@@ -3233,7 +3233,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Actualizaciones de Casos'
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Por favor responda por encima de esta linea ==========';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Abierto';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Abierto',
