@@ -47,7 +47,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 //to translate, only modify the right value in each key/value pair
 $app_list_strings = array(
 //e.g. auf Deutsch 'Contacts'=>'Contakten',
-    'language_pack_name' => 'Slovenščina (Slovenian) - sl_SI ',
+    'language_pack_name' => 'US English',
     'moduleList' => array(
         'Home' => 'Domov',
         'ResourceCalendar' => 'Koledar virov',
@@ -324,7 +324,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'Se ni začelo',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'V teku',
@@ -2988,7 +2988,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Please reply above t
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Odprto';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Open',
