@@ -47,7 +47,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 //to translate, only modify the right value in each key/value pair
 $app_list_strings = array(
 //e.g. auf Deutsch 'Contacts'=>'Contakten',
-    'language_pack_name' => 'US English',
+    'language_pack_name' => '中文(繁體) Chinese (Traditional) -zh_TW',
     'moduleList' => array(
         'Home' => '主頁',
         'ResourceCalendar' => '資源日曆',
