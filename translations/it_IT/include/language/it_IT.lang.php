@@ -200,7 +200,7 @@ $app_list_strings = array(
         'Utilities' => 'Servizi e utility',
         'Other' => 'Altro',
     ),
-    'lead_source_default_key' => 'Autogenerato',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Chiamata a Freddo',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ],
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Decisore primario',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Decisore primario',
@@ -258,7 +258,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Contatto primario',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Contatto Primario',
@@ -269,7 +269,7 @@ $app_list_strings = array(
         'Net 15' => '15 gg',
         'Net 30' => '30 gg',
     ),
-    'sales_stage_default_key' => 'Prospezione',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Prospezione',
         'Qualification' => 'Qualificazione',
@@ -359,13 +359,13 @@ $app_list_strings = array(
         86400 => '1 giorno',
     ),
 
-    'task_priority_default' => 'Media',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Alta',
         'Medium' => 'Media',
         'Low' => 'Bassa',
     ),
-    'task_status_default' => 'Non Iniziato',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Non Iniziato',
         'In Progress' => 'In corso',
@@ -373,7 +373,7 @@ $app_list_strings = array(
         'Pending Input' => 'In attesa di input',
         'Deferred' => 'Rimandato',
     ),
-    'meeting_status_default' => 'Pianificato',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Pianificato',
         'Held' => 'Effettuata',
@@ -386,13 +386,13 @@ $app_list_strings = array(
         'Other' => 'Altro',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Pianificato',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Pianificato',
         'Held' => 'Effettuata',
         'Not Held' => 'Non Effettuata',
     ),
-    'call_direction_default' => 'In uscita',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'In entrata',
         'Outbound' => 'In uscita',
@@ -439,7 +439,7 @@ $app_list_strings = array(
         'Medium' => 'Media',
         'Low' => 'Bassa',
     ),
-    'project_task_priority_default' => 'Media',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Non Iniziato',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => 'In Attesa',
         'Completed' => 'Completato',
     ),
-    'project_status_default' => 'Bozza',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Giorni',
@@ -552,7 +552,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Fatture',
         'AOS_Contracts' => 'Contratti',
     ),
-    'issue_priority_default_key' => 'Media',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Urgente',
         'High' => 'Alta',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => 'Non valido',
     ),
 
-    'issue_status_default_key' => 'Nuovo',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Nuovo',
         'Assigned' => 'Assegnato',
@@ -578,7 +578,7 @@ $app_list_strings = array(
         'Rejected' => 'Rifiutato',
     ),
 
-    'bug_priority_default_key' => 'Media',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Urgente',
         'High' => 'Alta',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'Non valido',
         'Later' => 'Posticipato',
     ),
-    'bug_status_default_key' => 'Nuovo',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Nuovo',
         'Assigned' => 'Assegnato',
@@ -603,7 +603,7 @@ $app_list_strings = array(
         'Pending' => 'In Attesa',
         'Rejected' => 'Rifiutato',
     ),
-    'bug_type_default_key' => 'Errore',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Difetto',
         'Feature' => 'Funzionalità',
@@ -2494,7 +2494,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Biblioteca';
 $app_list_strings['moduleList']['EmailAddresses'] = 'Indirizzo Email';
-$app_list_strings['project_priority_default'] = 'Media';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Alta',
     'Medium' => 'Media',
@@ -3249,7 +3249,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Aggiornamenti Reclami';
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Rispondere sopra questa linea ==========';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Apri ';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Aperto',
