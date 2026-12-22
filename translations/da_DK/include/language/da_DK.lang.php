@@ -365,7 +365,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Lav',
     ),
-    'task_status_default' => 'Ikke startet',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'Startet',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => 'På hold',
         'Completed' => 'Completed',
     ),
-    'project_status_default' => 'Udkast',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Dage',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => 'Ugyldig',
     ),
 
-    'issue_status_default_key' => 'Ny',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Ny',
         'Assigned' => 'Tildelt',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'Ugyldig',
         'Later' => 'Senere',
     ),
-    'bug_status_default_key' => 'Ny',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Ny',
         'Assigned' => 'Tildelt',
@@ -3248,7 +3248,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Case Updates';
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Svar venligst ovenover denne linje ==========';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Åben';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Åben',
