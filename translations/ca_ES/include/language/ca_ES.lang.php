@@ -244,7 +244,7 @@ $app_list_strings = array(
     ],
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Principal encarregat de prendre decisions',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Principal encarregat de prendre decisions',
@@ -269,7 +269,7 @@ $app_list_strings = array(
         'Net 15' => '15 dies',
         'Net 30' => '30 dies',
     ),
-    'sales_stage_default_key' => 'Prospecció',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Prospecció',
         'Qualification' => 'Qualificació',
@@ -365,7 +365,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'No Iniciat',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'En Progrés',
@@ -373,7 +373,7 @@ $app_list_strings = array(
         'Pending Input' => 'Pending Input',
         'Deferred' => 'Ajornada',
     ),
-    'meeting_status_default' => 'Planificat',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Planificat',
         'Held' => 'Realitzada',
@@ -386,13 +386,13 @@ $app_list_strings = array(
         'Other' => 'Other',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Planificat',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Planificat',
         'Held' => 'Held',
         'Not Held' => 'Not Held',
     ),
-    'call_direction_default' => 'Sortida',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Entrant',
         'Outbound' => 'Sortida',
@@ -3234,7 +3234,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Actualitzacions de casos'
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '= = = Si us plau respongui damunt aquesta línia = = =';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Obert';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Open',
