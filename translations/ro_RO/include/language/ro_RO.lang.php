@@ -47,7 +47,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 //to translate, only modify the right value in each key/value pair
 $app_list_strings = array(
 //e.g. auf Deutsch 'Contacts'=>'Contakten',
-    'language_pack_name' => 'Română (Romanian) - ro_RO',
+    'language_pack_name' => 'US English',
     'moduleList' => array(
         'Home' => 'Acasă',
         'ResourceCalendar' => 'Calendar Resurse',
@@ -198,7 +198,7 @@ $app_list_strings = array(
         'Utilities' => 'Utilităţi',
         'Other' => 'Alta',
     ),
-    'lead_source_default_key' => 'Autogenerat',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Apel Telefonic Rece',
@@ -230,7 +230,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Factor Decizional Principal',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Factor Decizional Principal',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Contact principal',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Contact principal',
@@ -255,7 +255,7 @@ $app_list_strings = array(
         'Net 15' => 'Net 15',
         'Net 30' => 'Net 30',
     ),
-    'sales_stage_default_key' => 'Planificat',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Planificat',
         'Qualification' => 'Alegere',
@@ -318,13 +318,13 @@ $app_list_strings = array(
         86400 => '1 zi înainte',
     ),
 
-    'task_priority_default' => 'Medie',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Ridicat',
         'Medium' => 'Medie',
         'Low' => 'Scăzută',
     ),
-    'task_status_default' => 'Neîncepută',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Neîncepută',
         'In Progress' => 'În Curs',
@@ -332,7 +332,7 @@ $app_list_strings = array(
         'Pending Input' => 'În Aşteptare Input',
         'Deferred' => 'Amânată',
     ),
-    'meeting_status_default' => 'Planificat',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Planificat',
         'Held' => 'Confirmată',
@@ -345,13 +345,13 @@ $app_list_strings = array(
         'Other' => 'Alta',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Planificat',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Planificat',
         'Held' => 'Confirmată',
         'Not Held' => 'Anulată',
     ),
-    'call_direction_default' => 'Ieșire',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Intrare',
         'Outbound' => 'Ieșire',
@@ -398,7 +398,7 @@ $app_list_strings = array(
         'Medium' => 'Medie',
         'Low' => 'Scăzut',
     ),
-    'project_task_priority_default' => 'Medie',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Neîncepută',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => 'În Aşteptare',
         'Completed' => 'Finalizat',
     ),
-    'project_status_default' => 'Schiță',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Zile',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Companii',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Cont',
@@ -511,7 +511,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Facturi',
         'AOS_Contracts' => 'Contracte',
     ),
-    'issue_priority_default_key' => 'Medie',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Urgent',
         'High' => 'Ridicat',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => 'Invalid',
     ),
 
-    'issue_status_default_key' => 'Nouă',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Nouă',
         'Assigned' => 'Atribuită',
@@ -537,7 +537,7 @@ $app_list_strings = array(
         'Rejected' => 'Respins',
     ),
 
-    'bug_priority_default_key' => 'Medie',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Urgent',
         'High' => 'Ridicat',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => 'Invalid',
         'Later' => 'Amânat',
     ),
-    'bug_status_default_key' => 'Nouă',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Nouă',
         'Assigned' => 'Atribuită',
@@ -562,7 +562,7 @@ $app_list_strings = array(
         'Pending' => 'În așteptare',
         'Rejected' => 'Respins',
     ),
-    'bug_type_default_key' => 'Defect',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Defect',
         'Feature' => 'Recomandare',
@@ -2227,7 +2227,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Librărie';
 $app_list_strings['moduleList']['EmailAddresses'] = 'Adresă Email';
-$app_list_strings['project_priority_default'] = 'Medie';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Ridicat',
     'Medium' => 'Mediu',
@@ -2987,7 +2987,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Vă rugăm să răsp
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Deschis';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Deschis',
