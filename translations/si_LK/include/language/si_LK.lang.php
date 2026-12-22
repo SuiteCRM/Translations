@@ -47,7 +47,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 //to translate, only modify the right value in each key/value pair
 $app_list_strings = array(
 //e.g. auf Deutsch 'Contacts'=>'Contakten',
-    'language_pack_name' => 'Sinhala (Sri Lanka) - si_LK',
+    'language_pack_name' => 'US English',
     'moduleList' => array(
         'Home' => 'ගෙදර',
         'ResourceCalendar' => 'සම්පත් දින දර්ශනය',
@@ -324,7 +324,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'ආරම්භ වී නැත',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'ප්රගතියේ',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => 'රඳවා ගත්',
         'Completed' => 'Completed',
     ),
-    'project_status_default' => 'කෙටුම්පත්',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'දවස්',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => 'වලංගු නොවේ',
     ),
 
-    'issue_status_default_key' => 'නව',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'නව',
         'Assigned' => 'Assigned',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => 'වලංගු නොවේ',
         'Later' => 'පසුව',
     ),
-    'bug_status_default_key' => 'නව',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'නව',
         'Assigned' => 'Assigned',
@@ -2988,7 +2988,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== මෙම මාර�
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'විවෘත';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'විවෘත',
