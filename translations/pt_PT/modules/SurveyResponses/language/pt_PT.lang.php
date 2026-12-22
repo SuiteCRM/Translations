@@ -78,7 +78,7 @@ $mod_strings = array(
     'LBL_SURVEYRESPONSES_ACCOUNTS_FROM_ACCOUNTS_TITLE'                               => 'Conta',
     'LBL_SURVEYS_SURVEYRESPONSES_FROM_SURVEYS_TITLE'                                 => 'Inquérito',
     'LBL_QUESTION_RESPONSES_DISPLAY'                                                 => 'Respostas a pergunta',
-    'LBL_SURVEYRESPONSES_CAMPAIGNS_FROM_CAMPAIGNS_TITLE'                             => 'Campaign',
+    'LBL_SURVEYRESPONSES_CAMPAIGNS_FROM_CAMPAIGNS_TITLE'                             => 'Campanha',
     'LBL_QUESTION' => 'Pergunta',
     'LBL_RESPONSE' => 'Resposta'
 

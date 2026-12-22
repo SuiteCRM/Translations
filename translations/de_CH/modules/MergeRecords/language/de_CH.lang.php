@@ -49,7 +49,7 @@ $mod_strings = array(
     'LBL_LIST_FORM_TITLE' => 'Liste der Zusammenführungen ',
 
     'LBL_LBL_MERGE_RECORDS_STEP_1' => 'Datensätze für die Zusammenführung finden',
-    'LBL_AVAIL_FIELDS' => 'Available Fields',
+    'LBL_AVAIL_FIELDS' => 'Verfügbare Felder',
     'LBL_FILTER_COND' => 'Filterbedingungen',
     'LBL_MERGE_VALUE_OVER' => 'Führe Werte zusammen über',
 
@@ -58,10 +58,10 @@ $mod_strings = array(
 
     'LBL_PERFORM_MERGE_BUTTON_TITLE' => 'Zusammenführung durchführen',
     'LBL_PERFORM_MERGE_BUTTON_KEY' => 'P',
-    'LBL_PERFORM_MERGE_BUTTON_LABEL' => 'Perform Merge',
+    'LBL_PERFORM_MERGE_BUTTON_LABEL' => 'Zusammenführung durchführen',
 
     'LBL_SAVE_MERGED_RECORD_BUTTON_TITLE' => 'Zusammenführung speichern',
-    'LBL_SAVE_MERGED_RECORD_BUTTON_LABEL' => 'Save Merge',
+    'LBL_SAVE_MERGED_RECORD_BUTTON_LABEL' => 'Zusammenführung speichern',
 
     'LBL_STEP2_FORM_TITLE' => 'Gefundene Datensätze für die Zusammenführung',
     'LBL_SELECT_ERROR' => 'Sie müssen eine Auswahl treffen, bevor Sie fortfahren können.',

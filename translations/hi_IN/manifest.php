@@ -8,18 +8,18 @@
 $manifest = array(
     'name' => 'Hindi (India)',
     'description' => 'अनुवाद: crowdin.com/project/suitecrmtranslations',
-    'type' => 'लैंगपैक',
-    'is_uninstallable' => 'हाँ',
-    'author' => 'SuiteCRM समुदाय',
+    'type' => 'langpack',
+    'is_uninstallable' => 'Yes',
+    'author' => 'SuiteCRM Community',
     'version' => '7.15-1',
     'published_date' => '2026-01-16',
 );
 $installdefs = array(
     'id' => 'hi_IN',
-    'image_dir' => '<<basepath>>/इमेजिस',
+    'image_dir' => '<basepath>/images',
     'copy' => array(
-        array('from' => '<basepath>/शामिल करना', 'to' => 'शामिल करें'),
-        array('from' => '<basepath>/मॉड्यूल', 'to' => 'मॉड्यूल'),
-        array('from' => '<basepath>/स्थापित करना', 'to' => 'स्थापित करना'),
+        array('from' => '<basepath>/include', 'to' => 'include'),
+        array('from' => '<basepath>/modules', 'to' => 'modules'),
+        array('from' => '<basepath>/install', 'to' => 'install'),
     )
 );

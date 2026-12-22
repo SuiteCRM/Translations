@@ -57,12 +57,12 @@ $mod_strings = array(
     'LBL_LIST_STATUS' => 'Status',
     'LBL_STATUS' => 'Status',
     'LBL_STATUS_TEXT' => 'Status:',
-    'LBL_TEMPLATE_NAME' => 'Template Name',
+    'LBL_TEMPLATE_NAME' => 'Vorlagenname',
     'LBL_DATE_ENTERED' => 'Erstellungsdatum',
     'LBL_DATE_MODIFIED' => 'Letzte Änderung',
     'LBL_MODIFIED' => 'Geändert von:',
     'LBL_CREATED' => 'Erstellt von: ',
-    'LBL_MESSAGE_FOR' => 'Send This Message To:',
+    'LBL_MESSAGE_FOR' => 'Diese Nachricht senden an:',
 
     'LBL_FROM_NAME' => 'Von Name: ',
     'LBL_FROM_ADDR' => 'Von E-Mail Adresse: ',
@@ -72,7 +72,7 @@ $mod_strings = array(
     'LBL_TEMPLATE' => 'E-Mail Vorlage: ',
 
     'LBL_MODIFIED_BY' => 'Geändert von:',
-    'LBL_CREATED_BY' => 'Created by: ',
+    'LBL_CREATED_BY' => 'Erstellt von: ',
 
     'LNK_NEW_CAMPAIGN' => 'Kampagne erstellen',
     'LNK_CAMPAIGN_LIST' => 'Kampagnen',
@@ -98,7 +98,7 @@ $mod_strings = array(
     'LBL_SCHEDULE_MESSAGE_EMAILS' => 'Bitte wählen Sie die Kampagnen Nachricht aus, die für die Versendung am angegebenem Datum und Uhrzeit planen möchten:',
     'LBL_SCHEDULE_BUTTON_TITLE' => 'Senden',
     'LBL_SCHEDULE_BUTTON_LABEL' => 'Senden',
-    'LBL_ERROR_ON_MARKETING' => 'Missing required field(s)',
+    'LBL_ERROR_ON_MARKETING' => 'Pflichtfeld(er) fehlen',
 
     'LBL_CAMPAIGN_ID' => 'Kampagnen ID',
     'LBL_OUTBOUND_EMAIL_ACOUNT_ID' => 'E-Mail Konto für ausgehenden Kontakt',

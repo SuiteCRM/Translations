@@ -9,8 +9,8 @@ $manifest = array(
     'name' => 'Bosnian (Bosnia and Herzegovina)',
     'description' => 'Translation: crowdin.com/project/suitecrmtranslations',
     'type' => 'langpack',
-    'is_uninstallable' => 'Da',
-    'author' => 'SuiteCRM zajednica',
+    'is_uninstallable' => 'Yes',
+    'author' => 'SuiteCRM Community',
     'version' => '7.15-1',
     'published_date' => '2026-01-16',
 );
