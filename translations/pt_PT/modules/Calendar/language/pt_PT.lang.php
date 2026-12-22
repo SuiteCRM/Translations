@@ -49,7 +49,7 @@ $mod_strings = array(
 
     'LBL_MODULE_NAME' => 'Agenda',
     'LBL_MODULE_TITLE' => 'Agenda',
-    'LNK_NEW_CALL' => 'Agendar telefonema',
+    'LNK_NEW_CALL' => 'Agendar chamada',
     'LNK_NEW_MEETING' => 'Agendar reunião',
     'LNK_NEW_TASK' => 'Criar tarefa',
     'LNK_CALL_LIST' => 'Chamadas',
@@ -126,9 +126,9 @@ $mod_strings = array(
     'LBL_SETTINGS_DISPLAY_TIMESLOTS' => 'Mostrar intervalos de tempo nas vistas diária e semanal:',
     'LBL_SETTINGS_TIME_STARTS' => 'Hora de início:',
     'LBL_SETTINGS_TIME_ENDS' => 'Hora de fim:',
-    'LBL_SETTINGS_CALLS_SHOW' => 'Mostrar telefonemas:',
+    'LBL_SETTINGS_CALLS_SHOW' => 'Mostrar chamadas:',
     'LBL_SETTINGS_TASKS_SHOW' => 'Mostrar tarefas:',
-    'LBL_SETTINGS_COMPLETED_SHOW' => 'Mostrar reuniões, telefonemas e tarefas concluídas:',
+    'LBL_SETTINGS_COMPLETED_SHOW' => 'Mostrar reuniões, chamadas e tarefas concluídas:',
     'LBL_SETTINGS_DISPLAY_SHARED_CALENDAR_SEPARATE' => 'Calendário partilhado - separação:',
 
     'LBL_SAVE_BUTTON' => 'Guardar',
