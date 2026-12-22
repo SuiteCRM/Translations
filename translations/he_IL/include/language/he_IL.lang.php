@@ -365,7 +365,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'לא התחיל',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'בתהליך',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => 'לא תקין',
     ),
 
-    'issue_status_default_key' => 'חדשה',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'חדשה',
         'Assigned' => 'Assigned',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'לא תקין',
         'Later' => 'מאוחר יותר',
     ),
-    'bug_status_default_key' => 'חדשה',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'חדשה',
         'Assigned' => 'Assigned',
