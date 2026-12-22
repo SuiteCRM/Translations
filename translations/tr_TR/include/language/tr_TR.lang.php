@@ -2477,7 +2477,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'İki adımlı doğrulama kapalı',
     'LBL_FACTOR_AUTH_SUCCESS' => 'İki adımlı doğrulama başarılı',
     'LBL_FACTOR_AUTH_FAIL' => "İki adımlı doğrulama yapılamadı. Yeniden deneyin.",
-    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Too many incorrect codes. Try again later.',
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Çok fazla sayıda geçersiz kod yazıldı. Bir süre sonra yeniden deneyin.',
 
     'LBL_VERIFY_2FA' => 'Kodu doğrula',
     'LBL_TWO_FACTOR_AUTH' => 'İki adımlı doğrulama',
@@ -4475,7 +4475,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Silinecek belge sürümü bulunamad
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Bu sürümü silmek istediğinize emin misiniz?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Belge bulunamadı.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'Eklenmiş bir ya da birkaç belge silinmiş ve gönderilemez.';
-$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'You do not have access to one or more of the attachments, so the email was not sent.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'Bir veya birkaç ek dosyaya erişme izniniz olmadığından e-posta gönderilmedi.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'Bu kayıt henüz işlenirken yok sayılamaz.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Yok sayılamadı. Lütfen yeniden deneyin.';
