@@ -9,8 +9,8 @@ $manifest = array(
     'name' => 'Portuguese (Brazil)',
     'description' => 'Tradução: crowdin.com/project/suitecrmtranslations',
     'type' => 'langpack',
-    'is_uninstallable' => 'Sim',
-    'author' => 'Comunidade SuiteCRM',
+    'is_uninstallable' => 'Yes',
+    'author' => 'SuiteCRM Community',
     'version' => '8.9-1',
     'published_date' => '2026-01-16',
 );
@@ -18,8 +18,8 @@ $installdefs = array(
     'id' => 'pt_BR',
     'image_dir' => '<basepath>/images',
     'copy' => array(
-        array('from' => '<basepath>/include', 'to' => 'incluir'),
-        array('from' => '<basepath>/modules', 'to' => 'módulos'),
+        array('from' => '<basepath>/include', 'to' => 'include'),
+        array('from' => '<basepath>/modules', 'to' => 'modules'),
         array('from' => '<basepath>/install', 'to' => 'install'),
     )
 );
