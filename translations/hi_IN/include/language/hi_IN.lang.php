@@ -200,7 +200,7 @@ $app_list_strings = array(
         'Utilities' => 'उपयोगिता',
         'Other' => 'अन्य',
     ),
-    'lead_source_default_key' => 'स्वयं उत्पन्न',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'सीत पुकार',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ],
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'प्राथमिक निर्णय निर्माता',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'प्राथमिक निर्णय निर्माता',
@@ -258,7 +258,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'प्राथमिक संपर्क',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'प्राथमिक संपर्क',
@@ -269,7 +269,7 @@ $app_list_strings = array(
         'Net 15' => 'Net 15',
         'Net 30' => 'Net 30',
     ),
-    'sales_stage_default_key' => 'आशायें',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'आशायें',
         'Qualification' => 'योग्यता',
@@ -359,13 +359,13 @@ $app_list_strings = array(
         86400 => '1 दिन',
     ),
 
-    'task_priority_default' => 'मध्यम',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'ज्यादा',
         'Medium' => 'मध्यम',
         'Low' => 'निम्न',
     ),
-    'task_status_default' => 'शुरू नहीं',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'शुरू नहीं',
         'In Progress' => 'प्रगति में',
@@ -373,7 +373,7 @@ $app_list_strings = array(
         'Pending Input' => 'लंबित इनपुट',
         'Deferred' => 'स्थगित',
     ),
-    'meeting_status_default' => 'की योजना बनाई',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'की योजना बनाई',
         'Held' => 'आयोजित',
@@ -386,13 +386,13 @@ $app_list_strings = array(
         'Other' => 'अन्य',
         'Sugar' => 'सुईटसीआरएम',
     ),
-    'call_status_default' => 'की योजना बनाई',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'की योजना बनाई',
         'Held' => 'आयोजित',
         'Not Held' => 'नहीं हुआ',
     ),
-    'call_direction_default' => 'सीमा से बाहर',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'भीतर का',
         'Outbound' => 'सीमा से बाहर',
@@ -406,7 +406,7 @@ $app_list_strings = array(
         'Recycled' => 'पुनर्नवीनीकरण',
         'Dead' => 'मर गया',
     ),
-    'case_priority_default_key' => 'पी2',
+    'case_priority_default_key' => 'P2',
     'case_priority_dom' => array(
         'P1' => 'ज्यादा',
         'P2' => 'मध्यम',
@@ -439,7 +439,7 @@ $app_list_strings = array(
         'Medium' => 'मध्यम',
         'Low' => 'निम्न',
     ),
-    'project_task_priority_default' => 'मध्यम',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'शुरू नहीं',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => 'होल्ड पर',
         'Completed' => 'पूरा हुआ',
     ),
-    'project_status_default' => 'मसौदा',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'दिन',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'खाता',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'लेखा',
@@ -552,7 +552,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'बीजक',
         'AOS_Contracts' => 'अनुबंध',
     ),
-    'issue_priority_default_key' => 'मध्यम',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'अति आवश्यक',
         'High' => 'ज्यादा',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => 'अमान्य',
     ),
 
-    'issue_status_default_key' => 'नया',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'नया',
         'Assigned' => 'सौंपा गया',
@@ -578,7 +578,7 @@ $app_list_strings = array(
         'Rejected' => 'अस्वीकृत',
     ),
 
-    'bug_priority_default_key' => 'मध्यम',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'अति आवश्यक',
         'High' => 'ज्यादा',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'अमान्य',
         'Later' => 'बाद में',
     ),
-    'bug_status_default_key' => 'नया',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'नया',
         'Assigned' => 'सौंपा गया',
@@ -603,7 +603,7 @@ $app_list_strings = array(
         'Pending' => 'लंबित',
         'Rejected' => 'अस्वीकृत',
     ),
-    'bug_type_default_key' => 'बग',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'दोष',
         'Feature' => 'विशेषता',
@@ -2479,7 +2479,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'लाइब्रेरी';
 $app_list_strings['moduleList']['EmailAddresses'] = 'ईमेल पता';
-$app_list_strings['project_priority_default'] = 'मध्यम';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'ज्यादा',
     'Medium' => 'मध्यम',
@@ -3234,13 +3234,13 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'केस अपडेट
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== कृपया इस लाइन के ऊपर उत्तर दें ==========';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'खुला';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'खुला',
         'Closed' => 'बंद है',
     );
-$app_list_strings['case_status_default_key'] = 'नया खोलें';
+$app_list_strings['case_status_default_key'] = 'Open_New';
 $app_list_strings['case_status_dom'] =
     array(
         'Open_New' => 'नया',
