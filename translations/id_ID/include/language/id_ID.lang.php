@@ -47,7 +47,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 //to translate, only modify the right value in each key/value pair
 $app_list_strings = array(
 //e.g. auf Deutsch 'Contacts'=>'Contakten',
-    'language_pack_name' => 'Bahasa Indonesia - id_ID',
+    'language_pack_name' => 'US English',
     'moduleList' => array(
         'Home' => 'Rumah',
         'ResourceCalendar' => 'Kalender Sumber Daya',
@@ -255,7 +255,7 @@ $app_list_strings = array(
         'Net 15' => 'Net 15',
         'Net 30' => 'Net 30',
     ),
-    'sales_stage_default_key' => 'Prospeksi',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Prospeksi',
         'Qualification' => 'Kualifikasi',
@@ -324,7 +324,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'Belum Dimulai',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'Dalam Penyelesaian',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Akun',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Akun',
@@ -2987,7 +2987,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Silahkan balas diata
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Buka';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Buka',
