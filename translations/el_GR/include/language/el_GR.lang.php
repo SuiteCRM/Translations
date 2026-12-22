@@ -47,7 +47,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 //to translate, only modify the right value in each key/value pair
 $app_list_strings = array(
 //e.g. auf Deutsch 'Contacts'=>'Contakten',
-    'language_pack_name' => 'Ελληνικά (Greek) - el_GR',
+    'language_pack_name' => 'US English',
     'moduleList' => array(
         'Home' => 'Αρχική Σελίδα',
         'ResourceCalendar' => 'Ημερολόγιο Πόρων',
@@ -198,7 +198,7 @@ $app_list_strings = array(
         'Utilities' => 'Κοινωφελής Επιχείρηση',
         'Other' => 'Άλλο:',
     ),
-    'lead_source_default_key' => 'Αυτοδημιούργητος',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Ψυχρό Τηλεφώνημα',
@@ -230,7 +230,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Βασικός Υπεύθυνος',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Βασικός Υπεύθυνος',
@@ -255,7 +255,7 @@ $app_list_strings = array(
         'Net 15' => 'Καθαρό Κέρδος 15',
         'Net 30' => 'Καθαρό Κέρδος 30',
     ),
-    'sales_stage_default_key' => 'Έρευνα',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Έρευνα',
         'Qualification' => 'Προσόν',
@@ -318,13 +318,13 @@ $app_list_strings = array(
         86400 => '1 ημέρα πριν',
     ),
 
-    'task_priority_default' => 'Μεσαία',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'High',
         'Medium' => 'Μεσαία',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'Δεν έχει ξεκινήσει',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Δεν έχει Αρχίσει',
         'In Progress' => 'Σε εξέλιξη',
@@ -332,7 +332,7 @@ $app_list_strings = array(
         'Pending Input' => 'Εκκρεμής',
         'Deferred' => 'Αναβαλλόμενη',
     ),
-    'meeting_status_default' => 'Προγραμματισμένη',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Προγραμματισμένη',
         'Held' => 'Πραγματοποιήθηκε',
@@ -345,7 +345,7 @@ $app_list_strings = array(
         'Other' => 'Άλλο:',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Προγραμματισμένη',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Προγραμματισμένη',
         'Held' => 'Πραγματοποιήθηκε',
@@ -398,7 +398,7 @@ $app_list_strings = array(
         'Medium' => 'Μεσαία',
         'Low' => 'Low',
     ),
-    'project_task_priority_default' => 'Μεσαία',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Δεν έχει Αρχίσει',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Λογαριασμοί',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Λογαριασμό',
@@ -511,7 +511,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Τιμολόγια ',
         'AOS_Contracts' => 'Συμβόλαια',
     ),
-    'issue_priority_default_key' => 'Μεσαία',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Επείγων',
         'High' => 'High',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => 'Διαθέσιμη',
     ),
 
-    'issue_status_default_key' => 'Νέος',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Νέος',
         'Assigned' => 'Assigned',
@@ -537,7 +537,7 @@ $app_list_strings = array(
         'Rejected' => 'Rejected',
     ),
 
-    'bug_priority_default_key' => 'Μεσαία',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Επείγων',
         'High' => 'High',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => 'Διαθέσιμη',
         'Later' => 'Αργότερα',
     ),
-    'bug_status_default_key' => 'Νέος',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Νέος',
         'Assigned' => 'Assigned',
@@ -562,7 +562,7 @@ $app_list_strings = array(
         'Pending' => 'Σε Εκκρεμότητα',
         'Rejected' => 'Rejected',
     ),
-    'bug_type_default_key' => 'Σφάλμα Σημ. Εντοπισμού',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Ελαττωματικό',
         'Feature' => 'Ιδιόμορφο',
@@ -2211,7 +2211,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Βιβλιοθήκη';
 $app_list_strings['moduleList']['EmailAddresses'] = 'Διευθύνσεις Email';
-$app_list_strings['project_priority_default'] = 'Μεσαία';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'High',
     'Medium' => 'Μεσαία',
@@ -2971,7 +2971,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '=== Παρακαλώ απαντ
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Άνοιγμα';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Άνοιγμα',
