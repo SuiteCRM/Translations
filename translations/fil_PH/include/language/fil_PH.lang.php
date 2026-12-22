@@ -200,7 +200,7 @@ $app_list_strings = array(
         'Utilities' => 'Mga Utility',
         'Other' => 'At iba pa',
     ),
-    'lead_source_default_key' => 'Binuo sa sarili',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Malamig na tawag',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ],
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Pangunahing gumagawa ng desisyon',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Ang desisyon ng pangunahing paggawa',
@@ -258,7 +258,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Ang kontakt na pangunahin',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Ang kontakt na pangunahin',
@@ -269,7 +269,7 @@ $app_list_strings = array(
         'Net 15' => 'Net 15',
         'Net 30' => 'Net 30',
     ),
-    'sales_stage_default_key' => 'Nagpapag-asa',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Ang pag-asa',
         'Qualification' => 'Kwalipikasyon',
@@ -359,13 +359,13 @@ $app_list_strings = array(
         86400 => 'Isang araw',
     ),
 
-    'task_priority_default' => 'Katamtaman',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Mataas',
         'Medium' => 'Katamtaman',
         'Low' => 'Mababa',
     ),
-    'task_status_default' => 'Hindi sinimulan',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Hindi sinimulan',
         'In Progress' => 'Isinasagawa',
@@ -373,7 +373,7 @@ $app_list_strings = array(
         'Pending Input' => 'Input ng Nakabinbin',
         'Deferred' => 'Pinagpaliban',
     ),
-    'meeting_status_default' => 'Binalak',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Binalak',
         'Held' => 'Ginanap',
@@ -386,13 +386,13 @@ $app_list_strings = array(
         'Other' => 'At iba pa',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Binalak',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Binalak',
         'Held' => 'Ginanap',
         'Not Held' => 'Hindi ginanap',
     ),
-    'call_direction_default' => 'I-papalabas',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'I-papasok',
         'Outbound' => 'I-papalabas',
@@ -439,7 +439,7 @@ $app_list_strings = array(
         'Medium' => 'Katamtaman',
         'Low' => 'Low',
     ),
-    'project_task_priority_default' => 'Katamtaman',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Hindi sinimulan',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => 'Sa hawak',
         'Completed' => 'Kumpleto',
     ),
-    'project_status_default' => 'Ang draft',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Mga araw',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Mga account',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Ang akawnt',
@@ -552,7 +552,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Ang mga invoice',
         'AOS_Contracts' => 'Mga kontrata',
     ),
-    'issue_priority_default_key' => 'Katamtaman',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Madalian',
         'High' => 'Mataas',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => 'Hindi wastong',
     ),
 
-    'issue_status_default_key' => 'Bago',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Bago',
         'Assigned' => 'Inatasan',
@@ -578,7 +578,7 @@ $app_list_strings = array(
         'Rejected' => 'Tinanggihan',
     ),
 
-    'bug_priority_default_key' => 'Katamtaman',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Madalian',
         'High' => 'Mataas',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'Hindi wastong',
         'Later' => 'Mamaya',
     ),
-    'bug_status_default_key' => 'Bago',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Bago',
         'Assigned' => 'Inatasan',
@@ -2494,7 +2494,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Bahay aklatan';
 $app_list_strings['moduleList']['EmailAddresses'] = 'Email address';
-$app_list_strings['project_priority_default'] = 'Katamtaman';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Mataas',
     'Medium' => 'Katamtaman',
@@ -3300,7 +3300,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Ang mga kaso ay i-update'
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '==========Pakiusap tumugon sa itaas ng linyang ito ==========';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Buksan';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Buksan',
