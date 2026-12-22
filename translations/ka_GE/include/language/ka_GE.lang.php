@@ -200,7 +200,7 @@ $app_list_strings = array(
         'Utilities' => 'საშუალებები',
         'Other' => 'სხვა',
     ),
-    'lead_source_default_key' => 'თვითგენერირებული',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'ცივი ზარი',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ],
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'გადაწყვეტილების მიმღები',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'გადაწყვეტილების მიმღები',
@@ -258,7 +258,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'პირველადი კონტაქტი',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'პირველადი კონტაქტი',
@@ -269,7 +269,7 @@ $app_list_strings = array(
         'Net 15' => 'Net 15',
         'Net 30' => 'Net 30',
     ),
-    'sales_stage_default_key' => 'დაზვერვა',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'დაზვერვა',
         'Qualification' => 'კვალიფიკაცია',
@@ -359,13 +359,13 @@ $app_list_strings = array(
         86400 => '1 დღე',
     ),
 
-    'task_priority_default' => 'საშუალო',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'მაღალი',
         'Medium' => 'საშუალო',
         'Low' => 'დაბალი',
     ),
-    'task_status_default' => 'არ დაწყებული',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'არ დაწყებული',
         'In Progress' => 'პროგრესირებს',
@@ -373,7 +373,7 @@ $app_list_strings = array(
         'Pending Input' => 'შეყვანის მოლოდინი',
         'Deferred' => 'გადადებული',
     ),
-    'meeting_status_default' => 'დაგეგმილი',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'დაგეგმილი',
         'Held' => 'შენარჩუნებული',
@@ -386,13 +386,13 @@ $app_list_strings = array(
         'Other' => 'სხვა',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'დაგეგმილი',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'დაგეგმილი',
         'Held' => 'შენარჩუნებული',
         'Not Held' => 'არ შენარჩუნებული',
     ),
-    'call_direction_default' => 'გასაგზავნი წერილი',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'შემომავალი',
         'Outbound' => 'გასაგზავნი წერილი',
@@ -439,7 +439,7 @@ $app_list_strings = array(
         'Medium' => 'საშუალო',
         'Low' => 'Low',
     ),
-    'project_task_priority_default' => 'საშუალო',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'არ დაწყებული',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => 'მოლოდინში',
         'Completed' => 'დასრულებულია',
     ),
-    'project_status_default' => 'დრაფტი',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'დღე',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'ანგარიშები',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'ანგარიში',
@@ -552,7 +552,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'ინვოისები',
         'AOS_Contracts' => 'კონტრაქტები',
     ),
-    'issue_priority_default_key' => 'საშუალო',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'სასწრაფო',
         'High' => 'მაღალი',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => 'არასწორი',
     ),
 
-    'issue_status_default_key' => 'ახალი',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'ახალი',
         'Assigned' => 'მინიჭებულია',
@@ -578,7 +578,7 @@ $app_list_strings = array(
         'Rejected' => 'უარყოფილია',
     ),
 
-    'bug_priority_default_key' => 'საშუალო',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'სასწრაფო',
         'High' => 'მაღალი',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'არასწორი',
         'Later' => 'მოგვიანებით',
     ),
-    'bug_status_default_key' => 'ახალი',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'ახალი',
         'Assigned' => 'მინიჭებულია',
@@ -603,7 +603,7 @@ $app_list_strings = array(
         'Pending' => 'ველოდებით',
         'Rejected' => 'უარყოფილია',
     ),
-    'bug_type_default_key' => 'შეცდომა',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'წუნი',
         'Feature' => 'ფუნქცია',
@@ -2495,7 +2495,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Library';
 $app_list_strings['moduleList']['EmailAddresses'] = 'ელ. ფოსტის მისამართი';
-$app_list_strings['project_priority_default'] = 'საშუალო';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'მაღალი',
     'Medium' => 'საშუალო',
