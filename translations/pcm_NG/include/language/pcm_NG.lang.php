@@ -198,7 +198,7 @@ $app_list_strings = array(
         'Utilities' => 'Utilities dem',
         'Other' => 'Other',
     ),
-    'lead_source_default_key' => 'Self generated',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Call wey get as e be',
@@ -230,7 +230,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'De main decision maker',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'De main decision maker',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Main contact',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Main contact',
@@ -324,7 +324,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'Neva start',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Neva start',
         'In Progress' => 'Dey go on',
@@ -562,7 +562,7 @@ $app_list_strings = array(
         'Pending' => 'Pending',
         'Rejected' => 'Rejected',
     ),
-    'bug_type_default_key' => 'Gbege',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'No good',
         'Feature' => 'E Dey part',
