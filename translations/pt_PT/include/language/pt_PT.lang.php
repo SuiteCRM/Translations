@@ -365,7 +365,7 @@ $app_list_strings = array(
         'Medium' => 'Média',
         'Low' => 'Baixa',
     ),
-    'task_status_default' => 'Não iniciado',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Não iniciado',
         'In Progress' => 'Em curso',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => 'Suspenso',
         'Completed' => 'Concluído',
     ),
-    'project_status_default' => 'Rascunho',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Dias',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Contas',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Conta',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => 'Não válido',
     ),
 
-    'issue_status_default_key' => 'Novo',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Novo',
         'Assigned' => 'Atribuído',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'Não válido',
         'Later' => 'Posteriormente',
     ),
-    'bug_status_default_key' => 'Novo',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Novo',
         'Assigned' => 'Atribuído',
@@ -603,7 +603,7 @@ $app_list_strings = array(
         'Pending' => 'Pendente',
         'Rejected' => 'Rejeitado',
     ),
-    'bug_type_default_key' => 'Anomalia',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Defeito',
         'Feature' => 'Característica',
@@ -2491,7 +2491,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Biblioteca';
 $app_list_strings['moduleList']['EmailAddresses'] = 'Endereço de email';
-$app_list_strings['project_priority_default'] = 'Média';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Alta',
     'Medium' => 'Média',
@@ -3246,7 +3246,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Atualizações da ocorrê
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========= Por favor, responda acima desta linha =========';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Abrir';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Abrir',
