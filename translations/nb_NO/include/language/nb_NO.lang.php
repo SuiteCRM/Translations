@@ -365,7 +365,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'Ikke påbegynt',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'I progresjon',
@@ -3253,7 +3253,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Sak Oppdateringer';
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '=== Vennligst svar over denne linjen ===';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Åpne';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Open',
