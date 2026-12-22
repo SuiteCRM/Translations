@@ -365,7 +365,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => '未開始',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => '處理中',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => '等待',
         'Completed' => 'Completed',
     ),
-    'project_status_default' => '草稿',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => '天',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => '客戶',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Account',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => '無效',
     ),
 
-    'issue_status_default_key' => '新建',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => '新建',
         'Assigned' => 'Assigned',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => '無效',
         'Later' => '以後',
     ),
-    'bug_status_default_key' => '新建',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => '新建',
         'Assigned' => 'Assigned',
@@ -603,7 +603,7 @@ $app_list_strings = array(
         'Pending' => 'Pending',
         'Rejected' => 'Rejected',
     ),
-    'bug_type_default_key' => '缺陷追蹤',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => '缺陷',
         'Feature' => '特性',
@@ -3248,7 +3248,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = '案件更新';
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '= = = 請在這條線上面回復 = = =';
 
 //aop
-$app_list_strings['case_state_default_key'] = '開啟中';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => '開啟中',
