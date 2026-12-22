@@ -47,7 +47,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 //to translate, only modify the right value in each key/value pair
 $app_list_strings = array(
 //e.g. auf Deutsch 'Contacts'=>'Contakten',
-    'language_pack_name' => 'Slovenčina (Slovakia) - sk_SK',
+    'language_pack_name' => 'US English',
     'moduleList' => array(
         'Home' => 'Domov',
         'ResourceCalendar' => 'Zdroje podľa kalendára',
@@ -198,7 +198,7 @@ $app_list_strings = array(
         'Utilities' => 'Technické vybavenie',
         'Other' => 'Ostatní',
     ),
-    'lead_source_default_key' => 'Vlastné generované',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Vstupný (studený) hovor',
@@ -230,7 +230,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Osoba s hlavnými rozhodovacími právomocami',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Osoba s hlavnými rozhodovacími právomocami',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Primárny kontakt',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Primárny kontakt',
@@ -255,7 +255,7 @@ $app_list_strings = array(
         'Net 15' => 'Net 15',
         'Net 30' => 'Net 30',
     ),
-    'sales_stage_default_key' => 'Vyhľadávanie',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Vyhľadávanie',
         'Qualification' => 'Kvalifikácia',
@@ -318,13 +318,13 @@ $app_list_strings = array(
         86400 => '1 deň pred',
     ),
 
-    'task_priority_default' => 'Stredná',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Vysoká',
         'Medium' => 'Stredná',
         'Low' => 'Nízka',
     ),
-    'task_status_default' => 'Nezačaté',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Nezačatý',
         'In Progress' => 'V činnosti',
@@ -332,7 +332,7 @@ $app_list_strings = array(
         'Pending Input' => 'Čakajúci na vstup',
         'Deferred' => 'Odložený',
     ),
-    'meeting_status_default' => 'Plánované',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Plánované',
         'Held' => 'Pozdržaný',
@@ -345,13 +345,13 @@ $app_list_strings = array(
         'Other' => 'Ostatní',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Plánované',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Plánované',
         'Held' => 'Pozdržaný',
         'Not Held' => 'Nepozdržaný',
     ),
-    'call_direction_default' => 'Odchádzajúci',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Prichádzajúci',
         'Outbound' => 'Odchádzajúci',
@@ -398,7 +398,7 @@ $app_list_strings = array(
         'Medium' => 'Stredná',
         'Low' => 'Low',
     ),
-    'project_task_priority_default' => 'Stredná',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Nezačatý',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => 'Podržaný',
         'Completed' => 'Dokončený',
     ),
-    'project_status_default' => 'Koncept',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Dni',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Firmy',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Firma',
@@ -511,7 +511,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Faktúry',
         'AOS_Contracts' => 'Zmluvy',
     ),
-    'issue_priority_default_key' => 'Stredná',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Urgentné',
         'High' => 'Vysoká',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => 'Neplatný',
     ),
 
-    'issue_status_default_key' => 'Nový',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Nový',
         'Assigned' => 'Priradené',
@@ -537,7 +537,7 @@ $app_list_strings = array(
         'Rejected' => 'Zamietnutý',
     ),
 
-    'bug_priority_default_key' => 'Stredná',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Urgentné',
         'High' => 'Vysoká',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => 'Neplatný',
         'Later' => 'Neskôr',
     ),
-    'bug_status_default_key' => 'Nový',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Nový',
         'Assigned' => 'Priradené',
@@ -2211,7 +2211,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Knižnica';
 $app_list_strings['moduleList']['EmailAddresses'] = 'E-mailová Adresa';
-$app_list_strings['project_priority_default'] = 'Stredná';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Vysoká',
     'Medium' => 'Stredná',
@@ -2971,7 +2971,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '====== Odpovedajte nad týmto r
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Otvorené';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Otvorené',
