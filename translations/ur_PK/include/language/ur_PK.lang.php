@@ -200,7 +200,7 @@ $app_list_strings = array(
         'Utilities' => 'افادیت',
         'Other' => 'Other',
     ),
-    'lead_source_default_key' => 'خود پیدا ہوا',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'ٹھنڈا پیغام',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ],
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'بنیادی فیصلے بنانے والے',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'بنیادی فیصلے بنانے والے',
@@ -258,7 +258,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'بنیادی رابطہ',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'بنیادی رابطہ',
@@ -269,7 +269,7 @@ $app_list_strings = array(
         'Net 15' => 'جال 15',
         'Net 30' => 'جال 30',
     ),
-    'sales_stage_default_key' => 'متوقع',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'متوقع',
         'Qualification' => 'قابلیت',
@@ -359,13 +359,13 @@ $app_list_strings = array(
         86400 => '1 دن',
     ),
 
-    'task_priority_default' => 'درمیانہ',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'High',
         'Medium' => 'درمیانہ',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'شروع نہیں کیا',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'شروع نہیں کیا',
         'In Progress' => 'پیش رفت میں',
@@ -439,7 +439,7 @@ $app_list_strings = array(
         'Medium' => 'درمیانہ',
         'Low' => 'Low',
     ),
-    'project_task_priority_default' => 'درمیانہ',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'شروع نہیں کیا',
@@ -552,7 +552,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'تِجارتی سامان کی فہرِست',
         'AOS_Contracts' => 'معاہدے',
     ),
-    'issue_priority_default_key' => 'درمیانہ',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'بہت لازمی',
         'High' => 'High',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => 'درست نہیں',
     ),
 
-    'issue_status_default_key' => 'نئی',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'نئی',
         'Assigned' => 'معینہ',
@@ -578,7 +578,7 @@ $app_list_strings = array(
         'Rejected' => 'ناقابل قبول',
     ),
 
-    'bug_priority_default_key' => 'درمیانہ',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'نہایت ضروری',
         'High' => 'High',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'درست نہیں',
         'Later' => 'بعد میں',
     ),
-    'bug_status_default_key' => 'نئی',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'نئی',
         'Assigned' => 'معینہ',
@@ -2492,7 +2492,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'لائبریری';
 $app_list_strings['moduleList']['EmailAddresses'] = 'ای میل پتہ';
-$app_list_strings['project_priority_default'] = 'درمیانہ';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'High',
     'Medium' => 'درمیانہ',
@@ -3247,7 +3247,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'کیس کی تازہ کا
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== اس لائن سے اوپر جواب دیں ==========';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'کھلا ہے';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'کھلا ہے',
