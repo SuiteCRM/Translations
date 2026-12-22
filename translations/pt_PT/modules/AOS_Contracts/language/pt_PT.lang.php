@@ -124,7 +124,7 @@ $mod_strings = array(
     'LBL_SHIPPING_TAX_AMT_USDOLLAR' => 'Portes de envio (moeda predefinida)',
     'LBL_GRAND_TOTAL_USDOLLAR' => 'Total final (moeda predefinida)',
 
-    'LBL_CALL_ID' => 'ID do telefonema',
+    'LBL_CALL_ID' => 'ID da chamada',
     'LBL_AOS_LINE_ITEM_GROUPS' => 'Grupos de itens de linha',
     'LBL_AOS_PRODUCT_QUOTES' => 'Proposta de produtos',
     'LBL_AOS_QUOTES_AOS_CONTRACTS' => 'Propostas: Contratos',

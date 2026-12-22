@@ -6,16 +6,16 @@
  ******************************************/
 
 $manifest = array(
-    'name' => 'Spanish (Spain)',
+    'name' => 'Spanish (Latin America)',
     'description' => 'Traducción: crowdin.com/project/suitecrmtranslations',
     'type' => 'langpack',
     'is_uninstallable' => 'Yes',
-    'author' => 'Comunidad SuiteCRM',
+    'author' => 'SuiteCRM Community',
     'version' => '8.9-1',
     'published_date' => '2026-01-16',
 );
 $installdefs = array(
-    'id' => 'es_ES',
+    'id' => 'es_419',
     'image_dir' => '<basepath>/images',
     'copy' => array(
         array('from' => '<basepath>/include', 'to' => 'include'),

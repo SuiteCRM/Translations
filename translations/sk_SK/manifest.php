@@ -6,11 +6,11 @@
  ******************************************/
 
 $manifest = array(
-    'name' => 'Slovenčina (Slovakia)',
+    'name' => 'Slovak (Slovakia)',
     'description' => 'Translation: crowdin.com/project/suitecrmtranslations',
     'type' => 'langpack',
-    'is_uninstallable' => 'Áno',
-    'author' => 'Komunita SuiteCRM',
+    'is_uninstallable' => 'Yes',
+    'author' => 'SuiteCRM Community',
     'version' => '8.9-1',
     'published_date' => '2026-01-16',
 );
