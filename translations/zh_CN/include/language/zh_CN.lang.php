@@ -47,7 +47,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 //to translate, only modify the right value in each key/value pair
 $app_list_strings = array(
 //e.g. auf Deutsch 'Contacts'=>'Contakten',
-    'language_pack_name' => '中文(简体) Chinese (Simplified) - zh_CN',
+    'language_pack_name' => 'US English',
     'moduleList' => array(
         'Home' => '首页',
         'ResourceCalendar' => '资源日历',
@@ -198,7 +198,7 @@ $app_list_strings = array(
         'Utilities' => '公用事业',
         'Other' => '其他',
     ),
-    'lead_source_default_key' => '自产',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => '陌生电访',
@@ -230,7 +230,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => '主要决策者',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => '主要决策者',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => '主要联系人',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => '主要联系人',
@@ -255,7 +255,7 @@ $app_list_strings = array(
         'Net 15' => '15天内付款',
         'Net 30' => '30天内付款',
     ),
-    'sales_stage_default_key' => '寻找探询',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => '寻找探询',
         'Qualification' => '鉴定客户',
@@ -318,13 +318,13 @@ $app_list_strings = array(
         86400 => '提前 1 天',
     ),
 
-    'task_priority_default' => '中',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => '高',
         'Medium' => '中',
         'Low' => '低',
     ),
-    'task_status_default' => '未开始',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => '未开始',
         'In Progress' => '正在执行',
@@ -332,7 +332,7 @@ $app_list_strings = array(
         'Pending Input' => '等待输入',
         'Deferred' => '延期',
     ),
-    'meeting_status_default' => '已计划',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => '已计划',
         'Held' => '已举办',
@@ -345,13 +345,13 @@ $app_list_strings = array(
         'Other' => '其他',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => '已计划',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => '已计划',
         'Held' => '已举办',
         'Not Held' => '未举办',
     ),
-    'call_direction_default' => '呼出',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => '呼入',
         'Outbound' => '呼出',
@@ -398,7 +398,7 @@ $app_list_strings = array(
         'Medium' => '中',
         'Low' => '低',
     ),
-    'project_task_priority_default' => '中',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => '未开始',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => '待确认',
         'Completed' => '已完成',
     ),
-    'project_status_default' => '草稿',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => '天',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => '客户',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => '客户',
@@ -511,7 +511,7 @@ $app_list_strings = array(
         'AOS_Invoices' => '发票',
         'AOS_Contracts' => '合同',
     ),
-    'issue_priority_default_key' => '中',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => '紧急',
         'High' => '高',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => '无效',
     ),
 
-    'issue_status_default_key' => '新建',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => '新建',
         'Assigned' => '负责人',
@@ -537,7 +537,7 @@ $app_list_strings = array(
         'Rejected' => '已拒绝',
     ),
 
-    'bug_priority_default_key' => '中',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => '紧急',
         'High' => '高',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => '无效',
         'Later' => '推迟',
     ),
-    'bug_status_default_key' => '新建',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => '新建',
         'Assigned' => '负责人',
@@ -2228,7 +2228,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = '图书馆';
 $app_list_strings['moduleList']['EmailAddresses'] = 'Email 地址';
-$app_list_strings['project_priority_default'] = '中';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => '高',
     'Medium' => '中',
@@ -2988,7 +2988,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== 请在此线上方�
 
 
 //aop
-$app_list_strings['case_state_default_key'] = '打开';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => '打开',
