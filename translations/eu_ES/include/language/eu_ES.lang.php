@@ -47,7 +47,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 //to translate, only modify the right value in each key/value pair
 $app_list_strings = array(
 //e.g. auf Deutsch 'Contacts'=>'Contakten',
-    'language_pack_name' => 'US English',
+    'language_pack_name' => ' Euskal (Basque Spain) - eu_ES',
     'moduleList' => array(
         'Home' => 'Hasiera',
         'ResourceCalendar' => 'Resource Calendar',
