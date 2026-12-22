@@ -9,10 +9,10 @@ $manifest = array(
     'name' => 'Dutch (Netherlands)',
     'description' => 'Vertaling: crowdin.com/project/suitecrmtranslations',
     'type' => 'langpack',
-    'is_uninstallable' => 'Ja',
+    'is_uninstallable' => 'Yes',
     'author' => 'SuiteCRM Community',
     'version' => '7.15-1',
-    'published_date' => '16-01-2026',
+    'published_date' => '2026-01-16',
 );
 $installdefs = array(
     'id' => 'nl_NL',
