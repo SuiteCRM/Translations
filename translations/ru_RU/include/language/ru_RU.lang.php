@@ -244,7 +244,7 @@ $app_list_strings = array(
     ],
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Ответственный за основные решения',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Ответственный за основные решения',
@@ -365,7 +365,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'Проект',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Проект',
         'In Progress' => 'В процессе...',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => 'Приостановлен',
         'Completed' => 'Completed',
     ),
-    'project_status_default' => 'Черновик',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'дней',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Контрагенты',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Контрагент',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => 'Недействительно',
     ),
 
-    'issue_status_default_key' => 'Новый',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Новый',
         'Assigned' => 'Назначенный',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'Недействительно',
         'Later' => 'Отложено',
     ),
-    'bug_status_default_key' => 'Новый',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Новый',
         'Assigned' => 'Назначенный',
@@ -3253,7 +3253,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Обновления об
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Пожалуйста, пишите ответ выше этой линии ==========';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Открыто';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Открыто',
