@@ -200,7 +200,7 @@ $app_list_strings = array(
         'Utilities' => 'Đa dụng',
         'Other' => 'Khác',
     ),
-    'lead_source_default_key' => 'Tự tạo',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Cuộc gọi hoàn hảo',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ],
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Người ra quyết định chính',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Người ra quyết định chính',
@@ -258,7 +258,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'liên hệ chính',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Liên hệ chính',
@@ -269,7 +269,7 @@ $app_list_strings = array(
         'Net 15' => 'Net 15',
         'Net 30' => 'Net 30',
     ),
-    'sales_stage_default_key' => 'Tiềm năng',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Tiềm năng',
         'Qualification' => 'Trình độ chuyên môn',
@@ -359,13 +359,13 @@ $app_list_strings = array(
         86400 => '1 ngày',
     ),
 
-    'task_priority_default' => 'Đa phương tiện',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Cao',
         'Medium' => 'Đa phương tiện',
         'Low' => 'Thấp',
     ),
-    'task_status_default' => 'Chưa bắt đầu',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Chưa bắt đầu',
         'In Progress' => 'Đang tiến hành',
@@ -373,7 +373,7 @@ $app_list_strings = array(
         'Pending Input' => 'Đang chờ xử lý đầu vào',
         'Deferred' => 'Hoãn lại',
     ),
-    'meeting_status_default' => 'Lên kế hoạch',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Lên kế hoạch',
         'Held' => 'Đã giữ lại',
@@ -386,13 +386,13 @@ $app_list_strings = array(
         'Other' => 'Khác',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Lên kế hoạch',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Lên kế hoạch',
         'Held' => 'Được tổ chức',
         'Not Held' => 'Không được tổ chức',
     ),
-    'call_direction_default' => 'Xuất cảnh',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Trong giới hạn',
         'Outbound' => 'Xuất cảnh',
@@ -439,7 +439,7 @@ $app_list_strings = array(
         'Medium' => 'Đa phương tiện',
         'Low' => 'Thấp',
     ),
-    'project_task_priority_default' => 'Đa phương tiện',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Chưa bắt đầu',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => 'Chờ đợi',
         'Completed' => 'Hoàn thành',
     ),
-    'project_status_default' => 'Dự thảo',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Ngày',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Tài khoản',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Tài khoản',
@@ -552,7 +552,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Hóa đơn',
         'AOS_Contracts' => 'Hợp đồng',
     ),
-    'issue_priority_default_key' => 'Đa phương tiện',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Khẩn cấp',
         'High' => 'Cao',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => 'Không hợp lệ',
     ),
 
-    'issue_status_default_key' => 'Mới',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Mới',
         'Assigned' => 'Đã giao',
@@ -578,7 +578,7 @@ $app_list_strings = array(
         'Rejected' => 'Đã từ chối',
     ),
 
-    'bug_priority_default_key' => 'Đa phương tiện',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Khẩn cấp',
         'High' => 'Cao',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'Không hợp lệ',
         'Later' => 'Sau',
     ),
-    'bug_status_default_key' => 'Mới',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Mới',
         'Assigned' => 'Đã giao',
@@ -603,7 +603,7 @@ $app_list_strings = array(
         'Pending' => 'Trì hoãn',
         'Rejected' => 'Đã từ chối',
     ),
-    'bug_type_default_key' => 'Lỗi',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Khiếm khuyết',
         'Feature' => 'Tính năng',
@@ -2478,7 +2478,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Thư viện';
 $app_list_strings['moduleList']['EmailAddresses'] = 'Địa chỉ Email';
-$app_list_strings['project_priority_default'] = 'Đa phương tiện';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Cao',
     'Medium' => 'Đa phương tiện',
@@ -3233,7 +3233,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Cập nhật Vụ việc'
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Vui lòng trả lời trên dòng này ==========';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Mở';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Mở',

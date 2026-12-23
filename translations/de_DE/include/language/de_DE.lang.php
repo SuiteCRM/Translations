@@ -200,7 +200,7 @@ $app_list_strings = array(
         'Utilities' => 'Versorger',
         'Other' => 'Sonstige',
     ),
-    'lead_source_default_key' => 'Selbst generierter Kunde',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Kalt Akquise',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ],
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Hauptentscheidungsträger',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Hauptentscheidungsträger',
@@ -258,7 +258,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Hauptkontakt',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Hauptkontakt',
@@ -359,13 +359,13 @@ $app_list_strings = array(
         86400 => '1 Tag',
     ),
 
-    'task_priority_default' => 'Mittel',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Hoch',
         'Medium' => 'Mittel',
         'Low' => 'Niedrig',
     ),
-    'task_status_default' => 'Nicht begonnen',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Nicht begonnen',
         'In Progress' => 'In Bearbeitung',
@@ -392,7 +392,7 @@ $app_list_strings = array(
         'Held' => 'Durchgeführt',
         'Not Held' => 'Nicht durchgeführt',
     ),
-    'call_direction_default' => 'Ausgehend',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Eingehend',
         'Outbound' => 'Ausgehend',
@@ -439,7 +439,7 @@ $app_list_strings = array(
         'Medium' => 'Mittel',
         'Low' => 'Niedrig',
     ),
-    'project_task_priority_default' => 'Mittel',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Nicht begonnen',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => 'Gesperrt',
         'Completed' => 'Abgeschlossen',
     ),
-    'project_status_default' => 'Entwurf',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Tage',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Firmen',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Firma',
@@ -552,7 +552,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Rechnungen',
         'AOS_Contracts' => 'Verträge',
     ),
-    'issue_priority_default_key' => 'Mittel',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Dringend',
         'High' => 'Hoch',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => 'Ungültig',
     ),
 
-    'issue_status_default_key' => 'Neu',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Neu',
         'Assigned' => 'Zugewiesen',
@@ -578,7 +578,7 @@ $app_list_strings = array(
         'Rejected' => 'Zurückgewiesen',
     ),
 
-    'bug_priority_default_key' => 'Mittel',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Dringend',
         'High' => 'Hoch',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'Ungültig',
         'Later' => 'Später',
     ),
-    'bug_status_default_key' => 'Neu',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Neu',
         'Assigned' => 'Zugewiesen',
@@ -603,7 +603,7 @@ $app_list_strings = array(
         'Pending' => 'Ausstehend',
         'Rejected' => 'Zurückgewiesen',
     ),
-    'bug_type_default_key' => 'Fehler',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Defekt',
         'Feature' => 'Eigenschaft',
@@ -2479,7 +2479,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Bibliothek';
 $app_list_strings['moduleList']['EmailAddresses'] = 'E-Mail Adresse';
-$app_list_strings['project_priority_default'] = 'Mittel';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Hoch',
     'Medium' => 'Mittel',
@@ -3234,7 +3234,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Fall Updates';
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '=== Antworten bitte oberhalb dieser Zeile ===';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Offen';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Offen',

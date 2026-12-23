@@ -244,7 +244,7 @@ $app_list_strings = array(
     ],
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Primär beslutsfattare',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Primär beslutsfattare',
@@ -258,7 +258,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Primär kontakt',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Primär kontakt',
@@ -269,7 +269,7 @@ $app_list_strings = array(
         'Net 15' => '15 dagar netto',
         'Net 30' => '30 dagar netto',
     ),
-    'sales_stage_default_key' => 'Prospektering',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Prospektering',
         'Qualification' => 'Kvalifikation',
@@ -359,7 +359,7 @@ $app_list_strings = array(
         86400 => '1 dag',
     ),
 
-    'task_priority_default' => 'Medel',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Hög',
         'Medium' => 'Medel',
@@ -373,7 +373,7 @@ $app_list_strings = array(
         'Pending Input' => 'Inväntar information',
         'Deferred' => 'Uppskjuten',
     ),
-    'meeting_status_default' => 'Planerad',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Planerad',
         'Held' => 'Genomfört',
@@ -386,13 +386,13 @@ $app_list_strings = array(
         'Other' => 'Övrigt',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Planerad',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Planerad',
         'Held' => 'Genomfört',
         'Not Held' => 'Ej genomfört',
     ),
-    'call_direction_default' => 'Utgående',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Inkommande',
         'Outbound' => 'Utgående',
@@ -439,7 +439,7 @@ $app_list_strings = array(
         'Medium' => 'Medel',
         'Low' => 'Låg',
     ),
-    'project_task_priority_default' => 'Medel',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Inte påbörjad',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => 'Avvaktar',
         'Completed' => 'Slutförd',
     ),
-    'project_status_default' => 'Utkast',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Dagar',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'Ogiltig',
         'Later' => 'Senare',
     ),
-    'bug_status_default_key' => 'Ny',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Ny',
         'Assigned' => 'Tilldelad',
@@ -603,7 +603,7 @@ $app_list_strings = array(
         'Pending' => 'Väntande',
         'Rejected' => 'Avvisad',
     ),
-    'bug_type_default_key' => 'Fel',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Defekt',
         'Feature' => 'Funktion',
@@ -2493,7 +2493,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Bibliotek';
 $app_list_strings['moduleList']['EmailAddresses'] = 'E-postadress';
-$app_list_strings['project_priority_default'] = 'Medel';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Hög',
     'Medium' => 'Medel',
@@ -3254,7 +3254,7 @@ $app_list_strings['case_state_dom'] =
         'Open' => 'Öppna',
         'Closed' => 'Stängd',
     );
-$app_list_strings['case_status_default_key'] = 'Öppen_ny';
+$app_list_strings['case_status_default_key'] = 'Open_New';
 $app_list_strings['case_status_dom'] =
     array(
         'Open_New' => 'Ny',

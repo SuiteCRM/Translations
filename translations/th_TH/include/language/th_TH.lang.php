@@ -365,7 +365,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'ยังไม่ได้เริ่ม',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'ดำเนินการ',
@@ -373,7 +373,7 @@ $app_list_strings = array(
         'Pending Input' => 'Pending Input',
         'Deferred' => 'ยืดเวลา',
     ),
-    'meeting_status_default' => 'วางแผน',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'วางแผน',
         'Held' => 'ระงับ',
@@ -386,7 +386,7 @@ $app_list_strings = array(
         'Other' => 'Other',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'วางแผน',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'วางแผน',
         'Held' => 'Held',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'ข้อมูลลูกค้า',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'ข้อมูลลูกค้า',
@@ -3249,7 +3249,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'ปรับปรุง�
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '=== กรุณาตอบกลับเหนือเส้นนี้ ===';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'เปิด';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'เปิด',

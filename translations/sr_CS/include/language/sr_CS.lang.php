@@ -3233,7 +3233,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Ažuriranja slučaja';
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Molimo da odgovorite iznad ove linije ==========';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Otvoreno';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Open',

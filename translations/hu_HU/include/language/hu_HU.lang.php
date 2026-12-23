@@ -200,7 +200,7 @@ $app_list_strings = array(
         'Utilities' => 'Közművek',
         'Other' => 'Other',
     ),
-    'lead_source_default_key' => 'Önálló megkeresés',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Hideg hívás',
@@ -365,7 +365,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'Nincs elkezdve',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'Folyamatban',
@@ -373,7 +373,7 @@ $app_list_strings = array(
         'Pending Input' => 'Pending Input',
         'Deferred' => 'Elhalasztva',
     ),
-    'meeting_status_default' => 'Tervezett',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Planned',
         'Held' => 'Megtartott',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => 'Várakozik',
         'Completed' => 'Completed',
     ),
-    'project_status_default' => 'Vázlat',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Napok',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Ügyfelek',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Ügyfél',
@@ -3244,7 +3244,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Teljes üzenetszál';
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '=== Kérjük, válaszát e sor fölé írja!  ===';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Nyitva';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Megnyitás',

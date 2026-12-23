@@ -200,7 +200,7 @@ $app_list_strings = array(
         'Utilities' => 'Nástroje',
         'Other' => 'Jiné',
     ),
-    'lead_source_default_key' => 'Živnostník',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Vstupní hovor',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ],
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Primární decision maker',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Primární decision maker',
@@ -258,7 +258,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Primární kontakt',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Primární kontakt',
@@ -269,7 +269,7 @@ $app_list_strings = array(
         'Net 15' => 'Netto 15',
         'Net 30' => 'Netto 30',
     ),
-    'sales_stage_default_key' => 'Průzkum',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Průzkum',
         'Qualification' => 'Kvalifikace',
@@ -359,13 +359,13 @@ $app_list_strings = array(
         86400 => '1 den',
     ),
 
-    'task_priority_default' => 'Střední',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Vysoká',
         'Medium' => 'Střední',
         'Low' => 'Nízká',
     ),
-    'task_status_default' => 'Nezapočato',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Nezahájeno',
         'In Progress' => 'V procesu',
@@ -373,7 +373,7 @@ $app_list_strings = array(
         'Pending Input' => 'Čekající vstup',
         'Deferred' => 'Odloženo',
     ),
-    'meeting_status_default' => 'Plánováno',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Plánováno',
         'Held' => 'Proběhlo',
@@ -386,13 +386,13 @@ $app_list_strings = array(
         'Other' => 'Jiné',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Plánováno',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Plánováno',
         'Held' => 'Proběhlo',
         'Not Held' => 'Neproběhlo',
     ),
-    'call_direction_default' => 'Odchozí',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Příchozí',
         'Outbound' => 'Odchozí',
@@ -439,7 +439,7 @@ $app_list_strings = array(
         'Medium' => 'Střední',
         'Low' => 'Low',
     ),
-    'project_task_priority_default' => 'Střední',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Nezahájeno',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => 'Pozastavený',
         'Completed' => 'Dokončeno',
     ),
-    'project_status_default' => 'Koncept',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Dny',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Firmy',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Firma',
@@ -552,7 +552,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Faktury',
         'AOS_Contracts' => 'Kontrakty',
     ),
-    'issue_priority_default_key' => 'Střední',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Naléhavá',
         'High' => 'Vysoká',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => 'Neplatné',
     ),
 
-    'issue_status_default_key' => 'Nový',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Nový',
         'Assigned' => 'Přiřazeno',
@@ -578,7 +578,7 @@ $app_list_strings = array(
         'Rejected' => 'Zamítnuto',
     ),
 
-    'bug_priority_default_key' => 'Střední',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Naléhavá',
         'High' => 'Vysoká',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'Neplatné',
         'Later' => 'Později',
     ),
-    'bug_status_default_key' => 'Nový',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Nový',
         'Assigned' => 'Přiřazeno',
@@ -603,7 +603,7 @@ $app_list_strings = array(
         'Pending' => 'Čekající',
         'Rejected' => 'Zamítnuto',
     ),
-    'bug_type_default_key' => 'Chyba',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Porucha',
         'Feature' => 'Funkce',
@@ -2494,7 +2494,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Knihovna';
 $app_list_strings['moduleList']['EmailAddresses'] = 'Emailová adresa';
-$app_list_strings['project_priority_default'] = 'Střední';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Vysoká',
     'Medium' => 'Střední',
@@ -3249,7 +3249,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Aktualizace případu';
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '=== Prosím odpovězte nad tímto řádkem ===';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Otevřené';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Otevřít',

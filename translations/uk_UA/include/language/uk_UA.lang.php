@@ -269,7 +269,7 @@ $app_list_strings = array(
         'Net 15' => 'Нетто 15',
         'Net 30' => 'Нетто 30',
     ),
-    'sales_stage_default_key' => 'Розвідка',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Просіювання кандидатів',
         'Qualification' => 'Кваліфікація',
@@ -365,7 +365,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'Проект',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'У процесі',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Контрагенти',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Account',
@@ -3250,7 +3250,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Оновлення у З�
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '============ Будь ласка, дайте відповідь вище цього рядка ========';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Відкрито';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Відкрито',

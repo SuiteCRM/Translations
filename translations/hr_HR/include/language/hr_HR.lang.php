@@ -269,7 +269,7 @@ $app_list_strings = array(
         'Net 15' => 'Neto 15 dana',
         'Net 30' => 'Neto 30 dana',
     ),
-    'sales_stage_default_key' => 'Istraživanje potencijalnog kupca',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Istraživanje potencijalnog kupca',
         'Qualification' => 'Kvalifikacija',
@@ -365,7 +365,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'Nije započet',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'U tijeku',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Tvrtke',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Account',
@@ -3249,7 +3249,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Ažuriranja slučajeva';
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Molimo vas odgovorite iznad ove crte ==========';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Otvoren';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Open',
