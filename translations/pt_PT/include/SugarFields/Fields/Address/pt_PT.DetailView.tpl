@@ -7,35 +7,35 @@
  * SuiteCRM is an extension to SugarCRM Community Edition developed by SalesAgility Ltd.
  * Copyright (C) 2011 - 2019 SalesAgility Ltd.
  *
- * Este programa é livre; pode redistribuí-lo e/ou modificá-lo sob
- * os termos da GNU (Licença Pública Geral) Affero, versão 3, conforme publicado pela
- * "Free Software Foundation" com a adição da seguinte permissão
- *da Secção 15, conforme permitido na Secção 7(a): POR QUALQUER PARTE DO TRABALHO COBERTO
- * EM QUE OS DIREITOS DE CÓPIA SÃO DETIDOS POR SUGARCRM, A SUGARCRM EXIBE OS DETALHES DA GARANTIA
- *COM RESPEITO PELOS DIREITOS DE TERCEIROS.
+ * This program is free software; you can redistribute it and/or modify it under
+ * the terms of the GNU Affero General Public License version 3 as published by the
+ * Free Software Foundation with the addition of the following permission added
+ * to Section 15 as permitted in Section 7(a): FOR ANY PART OF THE COVERED WORK
+ * IN WHICH THE COPYRIGHT IS OWNED BY SUGARCRM, SUGARCRM DISCLAIMS THE WARRANTY
+ * OF NON INFRINGEMENT OF THIRD PARTY RIGHTS.
  *
- * Este programa é distribuído na esperança de ser útil, mas SEM
- * QUALQUER GARANTIA; sem mesmo a garantia implícita de COMERCIABILIDADE ou ADEQUAÇÃO
- *PARA UM USO ESPECÍFICO. Veja a Licença Pública Geral GNU Affero para mais
- * detalhes.
+ * This program is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+ * FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more
+ * details.
  *
- * Deve ter recebido uma cópia da GNU (Licença Pública Geral) Affero, juntamente com
- * esse programa; se não, veja http://www.gnu.org/licenses ou escreva para Free
+ * You should have received a copy of the GNU Affero General Public License along with
+ * this program; if not, see http://www.gnu.org/licenses or write to the Free
  * Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA
  * 02110-1301 USA.
  *
- * Pode entrar em contacto com SugarCRM, Inc. sede em 10050 North Wolfe Road,
- * SW2-130, Cupertino, CA 95014, USA. ou para o endereço de correio eletrónico contact@sugarcrm.com.
+ * You can contact SugarCRM, Inc. headquarters at 10050 North Wolfe Road,
+ * SW2-130, Cupertino, CA 95014, USA. or at email address contact@sugarcrm.com.
  *
- * Os paineis de utilizador interativos em versões de código-fonte modificado ou programação orientada ao objecto
- * deste programa devem exibir as Disposições Legais Adequadas, conforme necessário pela
+ * The interactive user interfaces in modified source and object code versions
+ * of this program must display Appropriate Legal Notices, as required under
  * Section 5 of the GNU Affero General Public License version 3.
  *
- * De acordo com a Secção 7(b) da GNU (Licença Pública Geral) Affero, versão 3,
- * estes Avisos Legais Apropriados devem manter a exibição do "Powered by"
- * O logótipo do "SugarCRM" e o logótipo "Supercharged by SuiteCRM". Se a exibição dos logótipos não é
- * razoavelmente exequível por razões técnicas, as Avisos Legais Apropriados devem
- * exibir as palavras "Powered by SugarCRM" e "Supercharged by SuiteCRM".
+ * In accordance with Section 7(b) of the GNU Affero General Public License version 3,
+ * these Appropriate Legal Notices must retain the display of the "Powered by
+ * SugarCRM" logo and "Supercharged by SuiteCRM" logo. If the display of the logos is not
+ * reasonably feasible for technical reasons, the Appropriate Legal Notices must
+ * display the words "Powered by SugarCRM" and "Supercharged by SuiteCRM".
  */
 *}
 <table border='0' cellpadding='0' cellspacing='0' width='100%'>
@@ -65,9 +65,9 @@
         {{/if}}
         <td class='dataField' width='1%'>
             {{*
-            Este é um código personalizado que você pode definir para ser exibido na segunda coluna da
-            tabela do endereço.  Um exemplo seria o botão "Copiar" presente na visão detalhada das Contas.
-            Ver modules/Accounts/views/view.detail.php para ver o valor a ser definido
+            This is custom code that you may set to show on the second column of the address
+            table.  An example would be the "Copy" button present from the Accounts detailview.
+            See modules/Accounts/views/view.detail.php to see the value being set
             *}}
             {$custom_code_{{$displayParams.key}}}
         </td>
