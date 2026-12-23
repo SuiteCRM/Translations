@@ -324,7 +324,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'Планирана',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'В процес на изпълнение',
@@ -562,7 +562,7 @@ $app_list_strings = array(
         'Pending' => 'Pending',
         'Rejected' => 'Rejected',
     ),
-    'bug_type_default_key' => 'Проблем',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Недостатък (Дефект)',
         'Feature' => 'Свойство (Черта)',

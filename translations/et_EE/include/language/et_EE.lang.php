@@ -324,7 +324,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => 'Pole alustatud',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => 'Töös',
@@ -2988,7 +2988,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Palun kirjuta vastus
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Avatud';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Avatud',

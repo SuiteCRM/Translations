@@ -198,7 +198,7 @@ $app_list_strings = array(
         'Utilities' => 'Komunalinės paslaugos',
         'Other' => 'Kita',
     ),
-    'lead_source_default_key' => 'Automatiškai sugeneruotas',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Aktyvūs pardavimai',
@@ -230,7 +230,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Pagrindinis sprendimų priėmėjas',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Pagrindinis sprendimų priėmėjas',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Pagrindinis kontaktas',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Pagrindinis kontaktas',
@@ -255,7 +255,7 @@ $app_list_strings = array(
         'Net 15' => '15 dienų',
         'Net 30' => '30 dienų',
     ),
-    'sales_stage_default_key' => 'Rinkos tyrimas',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Rinkos tyrimas',
         'Qualification' => 'Kvalifikacija',
@@ -318,13 +318,13 @@ $app_list_strings = array(
         86400 => '1 diena prieš',
     ),
 
-    'task_priority_default' => 'Vidutinis',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Aukštas',
         'Medium' => 'Vidutinis',
         'Low' => 'Žemas',
     ),
-    'task_status_default' => 'Nepradėta',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Nepradėta',
         'In Progress' => 'Progrese',
@@ -332,7 +332,7 @@ $app_list_strings = array(
         'Pending Input' => 'Laukiama informacijos',
         'Deferred' => 'Atidėtas',
     ),
-    'meeting_status_default' => 'Planuotas',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Planuotas',
         'Held' => 'Įvykęs',
@@ -345,13 +345,13 @@ $app_list_strings = array(
         'Other' => 'Kita',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Planuotas',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Planuotas',
         'Held' => 'Sulaikytas',
         'Not Held' => 'Nesulaikytas',
     ),
-    'call_direction_default' => 'Išsiunčiamasis',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Ateinantis',
         'Outbound' => 'Išsiunčiamasis',
@@ -398,7 +398,7 @@ $app_list_strings = array(
         'Medium' => 'Vidutinis',
         'Low' => 'Žemas',
     ),
-    'project_task_priority_default' => 'Vidutinis',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Nepradėta',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => 'Sulaikyta',
         'Completed' => 'Baigta',
     ),
-    'project_status_default' => 'Eskizas',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Dienos',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Naudotojai',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Klientas',
@@ -511,7 +511,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Sąskaitos',
         'AOS_Contracts' => 'Sutartys',
     ),
-    'issue_priority_default_key' => 'Vidutinis',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Skubus',
         'High' => 'Aukštas',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => 'Neteisingas',
     ),
 
-    'issue_status_default_key' => 'Naujas',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Naujas',
         'Assigned' => 'Priskirtas',
@@ -537,7 +537,7 @@ $app_list_strings = array(
         'Rejected' => 'Rejected',
     ),
 
-    'bug_priority_default_key' => 'Vidutinis',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Urgent',
         'High' => 'Aukštas',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => 'Neteisingas',
         'Later' => 'Vėliau',
     ),
-    'bug_status_default_key' => 'Naujas',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Naujas',
         'Assigned' => 'Priskirtas',
@@ -562,7 +562,7 @@ $app_list_strings = array(
         'Pending' => 'Pending',
         'Rejected' => 'Rejected',
     ),
-    'bug_type_default_key' => 'Klaida',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Defektas',
         'Feature' => 'Savybė',
@@ -2223,7 +2223,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Biblioteka';
 $app_list_strings['moduleList']['EmailAddresses'] = 'El. paštas:';
-$app_list_strings['project_priority_default'] = 'Vidutinis';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Aukštas',
     'Medium' => 'Vidutinis',
@@ -2983,7 +2983,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Prašome atsakymą r
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Atviras';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Open',

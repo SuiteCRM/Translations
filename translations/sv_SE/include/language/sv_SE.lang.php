@@ -318,7 +318,7 @@ $app_list_strings = array(
         86400 => '1 dag innan',
     ),
 
-    'task_priority_default' => 'Medel',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Hög',
         'Medium' => 'Medel',
@@ -332,7 +332,7 @@ $app_list_strings = array(
         'Pending Input' => 'Inväntar uppgifter',
         'Deferred' => 'Uppskjuten',
     ),
-    'meeting_status_default' => 'Planerad',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Planerad',
         'Held' => 'Genomfört',
@@ -345,13 +345,13 @@ $app_list_strings = array(
         'Other' => 'Annat',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Planerad',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Planerad',
         'Held' => 'Genomfört',
         'Not Held' => 'Ej genomfört',
     ),
-    'call_direction_default' => 'Utgående',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Inkommande',
         'Outbound' => 'Utgående',
@@ -398,7 +398,7 @@ $app_list_strings = array(
         'Medium' => 'Medel',
         'Low' => 'Låg',
     ),
-    'project_task_priority_default' => 'Medel',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Inte påbörjad',

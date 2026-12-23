@@ -230,7 +230,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => '主な意思決定者',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => '主な意思決定者',
@@ -324,7 +324,7 @@ $app_list_strings = array(
         'Medium' => 'Medium',
         'Low' => 'Low',
     ),
-    'task_status_default' => '未開始',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Not Started',
         'In Progress' => '進行中',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => '保留中',
         'Completed' => 'Completed',
     ),
-    'project_status_default' => '草案',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => '日',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => '取引先',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => '取引先',
@@ -2987,7 +2987,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '====== この行より上につ
 
 
 //aop
-$app_list_strings['case_state_default_key'] = '開店';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => '開く',

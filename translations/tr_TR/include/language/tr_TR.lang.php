@@ -198,7 +198,7 @@ $app_list_strings = array(
         'Utilities' => 'Alt yapı',
         'Other' => 'Diğer',
     ),
-    'lead_source_default_key' => 'Otomatik Oluşturuldu',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Soğuk telefon araması',
@@ -230,7 +230,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Birincil Karar Verici',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Birincil karar verici',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Birincil ilgili',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Birincil ilgili',
@@ -255,7 +255,7 @@ $app_list_strings = array(
         'Net 15' => 'Net 15',
         'Net 30' => 'Net 30',
     ),
-    'sales_stage_default_key' => 'Aday',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Aday',
         'Qualification' => 'Ön değerlendirme',
@@ -318,13 +318,13 @@ $app_list_strings = array(
         86400 => '1 gün önce',
     ),
 
-    'task_priority_default' => 'Orta',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Yüksek',
         'Medium' => 'Orta',
         'Low' => 'Düşük',
     ),
-    'task_status_default' => 'Başlamadı',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Başlatılmadı',
         'In Progress' => 'Sürüyor',
@@ -332,7 +332,7 @@ $app_list_strings = array(
         'Pending Input' => 'Yanıt bekleniyor',
         'Deferred' => 'Ertelendi',
     ),
-    'meeting_status_default' => 'Planlandı',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Planlanmış',
         'Held' => 'Yapıldı',
@@ -345,13 +345,13 @@ $app_list_strings = array(
         'Other' => 'Diğer',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Planlanmış',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Planlanmış',
         'Held' => 'Yapıldı',
         'Not Held' => 'Yapılmadı',
     ),
-    'call_direction_default' => 'Giden',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Gelen',
         'Outbound' => 'Giden',
@@ -398,7 +398,7 @@ $app_list_strings = array(
         'Medium' => 'Orta',
         'Low' => 'Düşük',
     ),
-    'project_task_priority_default' => 'Orta',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Başlatılmadı',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => 'Askıda',
         'Completed' => 'Tamanlanmış',
     ),
-    'project_status_default' => 'Taslak',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Gün',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Hesaplar',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Hesap',
@@ -511,7 +511,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Faturalar',
         'AOS_Contracts' => 'Sözleşmeler',
     ),
-    'issue_priority_default_key' => 'Orta',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Acil',
         'High' => 'Yüksek',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => 'Geçersiz',
     ),
 
-    'issue_status_default_key' => 'Yeni',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Yeni',
         'Assigned' => 'Atanmış',
@@ -537,7 +537,7 @@ $app_list_strings = array(
         'Rejected' => 'Reddedilmiş',
     ),
 
-    'bug_priority_default_key' => 'Orta',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Acil',
         'High' => 'Yüksek',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => 'Geçersiz',
         'Later' => 'Sonra',
     ),
-    'bug_status_default_key' => 'Yeni',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Yeni',
         'Assigned' => 'Atanmış',
@@ -562,7 +562,7 @@ $app_list_strings = array(
         'Pending' => 'Bekliyor',
         'Rejected' => 'Reddedilmiş',
     ),
-    'bug_type_default_key' => 'Hata',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Kusur',
         'Feature' => 'Özellik',
@@ -2227,7 +2227,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Kitaplık';
 $app_list_strings['moduleList']['EmailAddresses'] = 'E-posta adresi';
-$app_list_strings['project_priority_default'] = 'Orta';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Yüksek',
     'Medium' => 'Orta',
@@ -2987,13 +2987,13 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Lütfen yanıtınız
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Açık';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Açık',
         'Closed' => 'Kapalı',
     );
-$app_list_strings['case_status_default_key'] = 'Yeni_Ac';
+$app_list_strings['case_status_default_key'] = 'Open_New';
 $app_list_strings['case_status_dom'] =
     array(
         'Open_New' => 'Yeni',

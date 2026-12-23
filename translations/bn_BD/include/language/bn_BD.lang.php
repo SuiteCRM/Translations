@@ -198,7 +198,7 @@ $app_list_strings = array(
         'Utilities' => 'উপযোগিতা',
         'Other' => 'অন্যান্য',
     ),
-    'lead_source_default_key' => 'স্বয়ং উত্পন্ন',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'ঠান্ডা কল',
@@ -230,7 +230,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'প্রাথমিক সিদ্ধান্ত মেকার',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'প্রাথমিক সিদ্ধান্ত মেকার',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'প্রাথমিক যোগাযোগ',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'প্রাথমিক যোগাযোগ',
@@ -255,7 +255,7 @@ $app_list_strings = array(
         'Net 15' => 'নেট 15',
         'Net 30' => 'নেট 30',
     ),
-    'sales_stage_default_key' => 'প্রত্যাশা',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'প্রত্যাশা',
         'Qualification' => 'যোগ্যতা',
@@ -318,13 +318,13 @@ $app_list_strings = array(
         86400 => '১ দিন আগে',
     ),
 
-    'task_priority_default' => 'মধ্যম',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'উচ্চ',
         'Medium' => 'মধ্যম',
         'Low' => 'কম',
     ),
-    'task_status_default' => 'শুরু না',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'শুরু না',
         'In Progress' => 'চলমান',
@@ -332,7 +332,7 @@ $app_list_strings = array(
         'Pending Input' => 'মুলতুবি থাকা ইনপুট',
         'Deferred' => 'বিলম্বিত',
     ),
-    'meeting_status_default' => 'পরিকল্পিত',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'পরিকল্পিত',
         'Held' => 'দখলী',
@@ -345,13 +345,13 @@ $app_list_strings = array(
         'Other' => 'অন্যান্য',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'পরিকল্পিত',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'পরিকল্পিত',
         'Held' => 'দখলী',
         'Not Held' => 'অনুষ্ঠিত হয়নি',
     ),
-    'call_direction_default' => 'বিদেশগামী',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'ইনবাউন্ড',
         'Outbound' => 'বিদেশগামী',
@@ -398,7 +398,7 @@ $app_list_strings = array(
         'Medium' => 'মধ্যম',
         'Low' => 'Low',
     ),
-    'project_task_priority_default' => 'মধ্যম',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'শুরু না',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => 'স্হগিত',
         'Completed' => 'সম্পন্ন',
     ),
-    'project_status_default' => 'খসড়া',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'দিন',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'অ্যাকাউন্ট',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'হিসাব',
@@ -511,7 +511,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'চালান',
         'AOS_Contracts' => 'চুক্তি',
     ),
-    'issue_priority_default_key' => 'মধ্যম',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'জরুরী',
         'High' => 'উচ্চ',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => 'অকার্যকর',
     ),
 
-    'issue_status_default_key' => 'নতুন',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'নতুন',
         'Assigned' => 'বরাদ্দ',
@@ -537,7 +537,7 @@ $app_list_strings = array(
         'Rejected' => 'প্রত্যাখ্যাত',
     ),
 
-    'bug_priority_default_key' => 'মধ্যম',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'জরুরী',
         'High' => 'উচ্চ',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => 'অকার্যকর',
         'Later' => 'পরবর্তীতে',
     ),
-    'bug_status_default_key' => 'নতুন',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'নতুন',
         'Assigned' => 'বরাদ্দ',
@@ -562,7 +562,7 @@ $app_list_strings = array(
         'Pending' => 'মুলতুবী',
         'Rejected' => 'প্রত্যাখ্যাত',
     ),
-    'bug_type_default_key' => 'বাগ',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'খুঁত',
         'Feature' => 'বৈশিষ্ট্য',
@@ -2228,7 +2228,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Library';
 $app_list_strings['moduleList']['EmailAddresses'] = 'ইমেল ঠিকানা';
-$app_list_strings['project_priority_default'] = 'মধ্যম';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'উচ্চ',
     'Medium' => 'মধ্যম',

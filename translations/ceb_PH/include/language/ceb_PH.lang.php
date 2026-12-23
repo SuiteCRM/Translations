@@ -199,7 +199,7 @@ $app_list_strings = array(
         'Utilities' => 'Utilitis',
         'Other' => 'Uban pa',
     ),
-    'lead_source_default_key' => 'Imong kaugalingong gebuhat',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Bugnaw tawag',
@@ -231,7 +231,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Unang nag Disisyon Maghimoay',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Manghimoay sa Unang Desisyon',
@@ -245,7 +245,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Unang ge Kontak',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Unang ge Kontak',
@@ -256,7 +256,7 @@ $app_list_strings = array(
         'Net 15' => 'Pukot 15',
         'Net 30' => 'Pukot 30',
     ),
-    'sales_stage_default_key' => 'Master sa tan aw',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Master sa tan aw',
         'Qualification' => 'Pag apil',
@@ -319,13 +319,13 @@ $app_list_strings = array(
         86400 => '1 ka adlaw prayor',
     ),
 
-    'task_priority_default' => 'Katunga nga kadak-onon',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Taas',
         'Medium' => 'Katunga nga kadak-onon',
         'Low' => 'Ubos',
     ),
-    'task_status_default' => 'Wala pa na sugdan',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Wala pa na sugdan',
         'In Progress' => 'Ge prosiso',
@@ -333,7 +333,7 @@ $app_list_strings = array(
         'Pending Input' => 'Gahuwat sa Input',
         'Deferred' => 'Na Agian',
     ),
-    'meeting_status_default' => 'Plano',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Gi-plano',
         'Held' => 'Naay Buhaton',
@@ -346,13 +346,13 @@ $app_list_strings = array(
         'Other' => 'Uban pa',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Gi-plano',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Gi-plano',
         'Held' => 'Naay Buhaton',
         'Not Held' => 'Walay buhaton',
     ),
-    'call_direction_default' => 'Gawasang bawn',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Inbawn',
         'Outbound' => 'Gawasang bawn',
@@ -399,7 +399,7 @@ $app_list_strings = array(
         'Medium' => 'Katunga nga kadak-onon',
         'Low' => 'Low',
     ),
-    'project_task_priority_default' => 'Katunga nga kadak-onon',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Wala pa na sugdan',
@@ -438,7 +438,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Mga Account',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Account',
@@ -512,7 +512,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Mga Resibo',
         'AOS_Contracts' => 'Mga kontrata',
     ),
-    'issue_priority_default_key' => 'Katunga nga kadak-onon',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Urgent',
         'High' => 'Taas',
@@ -529,7 +529,7 @@ $app_list_strings = array(
         'Invalid' => 'Dili balid',
     ),
 
-    'issue_status_default_key' => 'Bag-o',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Bag-o',
         'Assigned' => 'Gi-assign',
@@ -538,7 +538,7 @@ $app_list_strings = array(
         'Rejected' => 'Wala dawata',
     ),
 
-    'bug_priority_default_key' => 'Katunga nga kadak-onon',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Urgent',
         'High' => 'Taas',
@@ -555,7 +555,7 @@ $app_list_strings = array(
         'Invalid' => 'Dili balid',
         'Later' => 'Unya na',
     ),
-    'bug_status_default_key' => 'Bag-o',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Bag-o',
         'Assigned' => 'Gi-assign',
@@ -2231,7 +2231,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Librarya';
 $app_list_strings['moduleList']['EmailAddresses'] = 'Email Address';
-$app_list_strings['project_priority_default'] = 'Katunga nga kadak-onon';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Taas',
     'Medium' => 'Katunga nga kadak-onon',
@@ -2991,7 +2991,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Palihog og tubag sa 
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Ablihi';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Ablihi',

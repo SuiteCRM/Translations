@@ -318,7 +318,7 @@ $app_list_strings = array(
         86400 => '1 day prior',
     ),
 
-    'task_priority_default' => 'درمیانہ',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'اعلی',
         'Medium' => 'درمیانہ',
@@ -398,7 +398,7 @@ $app_list_strings = array(
         'Medium' => 'درمیانہ',
         'Low' => 'Low',
     ),
-    'project_task_priority_default' => 'درمیانہ',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Not Started',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => 'On Hold',
         'Completed' => 'Completed',
     ),
-    'project_status_default' => 'مسودہ',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'دن',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'کهاتے',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'کھاتہ',
@@ -511,7 +511,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'تِجارتی سامان کی فہرِست',
         'AOS_Contracts' => 'معاہدے',
     ),
-    'issue_priority_default_key' => 'درمیانہ',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Urgent',
         'High' => 'اعلی',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => 'غلط',
     ),
 
-    'issue_status_default_key' => 'نیا',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'نیا',
         'Assigned' => 'معینہ',
@@ -537,7 +537,7 @@ $app_list_strings = array(
         'Rejected' => 'ناقابل قبول',
     ),
 
-    'bug_priority_default_key' => 'درمیانہ',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Urgent',
         'High' => 'اعلی',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => 'غلط',
         'Later' => 'Later',
     ),
-    'bug_status_default_key' => 'نیا',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'نیا',
         'Assigned' => 'معینہ',
@@ -562,7 +562,7 @@ $app_list_strings = array(
         'Pending' => 'باقی',
         'Rejected' => 'ناقابل قبول',
     ),
-    'bug_type_default_key' => 'خرابی',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Defect',
         'Feature' => 'Feature',
@@ -2228,7 +2228,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Library';
 $app_list_strings['moduleList']['EmailAddresses'] = 'ای میل کا پتہ';
-$app_list_strings['project_priority_default'] = 'درمیانہ';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'اعلی',
     'Medium' => 'درمیانہ',

@@ -198,7 +198,7 @@ $app_list_strings = array(
         'Utilities' => 'خدمات',
         'Other' => 'أخرى',
     ),
-    'lead_source_default_key' => 'نتجت آلياً',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'مكالمة للتسويق',
@@ -230,7 +230,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'متخذ القرار الرئيسي',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'متخذ القرار الرئيسي',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'جهة الاتصال الرئيسية',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'جهة الاتصال الرئيسية',
@@ -255,7 +255,7 @@ $app_list_strings = array(
         'Net 15' => 'الصافي 15',
         'Net 30' => 'صافي 30',
     ),
-    'sales_stage_default_key' => 'تتبع',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'تتبع',
         'Qualification' => 'تقييم',
@@ -318,13 +318,13 @@ $app_list_strings = array(
         86400 => 'قبل يوم واحد',
     ),
 
-    'task_priority_default' => 'متوسط',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'عالي',
         'Medium' => 'متوسط',
         'Low' => 'منخفض',
     ),
-    'task_status_default' => 'لم يبدأ',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'لم يبدأ',
         'In Progress' => 'جاري التنفيذ',
@@ -332,7 +332,7 @@ $app_list_strings = array(
         'Pending Input' => 'بإنتظار مُعطيات أخرى',
         'Deferred' => 'مؤجل',
     ),
-    'meeting_status_default' => 'حُدد الاجتماع',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'حُدد الاجتماع',
         'Held' => 'تم الاجتماع',
@@ -345,13 +345,13 @@ $app_list_strings = array(
         'Other' => 'أخرى',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'حُدد الاجتماع',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'ُدد وقتها',
         'Held' => 'تمت',
         'Not Held' => 'لم تتم',
     ),
-    'call_direction_default' => 'صادرة',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'واردة',
         'Outbound' => 'صادرة',
@@ -398,7 +398,7 @@ $app_list_strings = array(
         'Medium' => 'متوسط',
         'Low' => 'منخفضة',
     ),
-    'project_task_priority_default' => 'متوسط',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'لم يبدأ',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => 'مؤجل',
         'Completed' => 'تم التنفيذ',
     ),
-    'project_status_default' => 'مُسودة',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'أيام',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'الحسابات',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'حساب',
@@ -511,7 +511,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'الفواتير',
         'AOS_Contracts' => 'العقود',
     ),
-    'issue_priority_default_key' => 'متوسط',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'مُستعجل',
         'High' => 'عالي',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => 'غير صالح',
     ),
 
-    'issue_status_default_key' => 'جديد',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'جديد',
         'Assigned' => 'كُلف به',
@@ -537,7 +537,7 @@ $app_list_strings = array(
         'Rejected' => 'مهمل',
     ),
 
-    'bug_priority_default_key' => 'متوسط',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'مُستعجل',
         'High' => 'عالي',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => 'غير صالح',
         'Later' => 'فيما بعد',
     ),
-    'bug_status_default_key' => 'جديد',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'جديد',
         'Assigned' => 'كُلف به',
@@ -562,7 +562,7 @@ $app_list_strings = array(
         'Pending' => 'معلق',
         'Rejected' => 'مرفوض',
     ),
-    'bug_type_default_key' => 'الأخطاء',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'عيب',
         'Feature' => 'ميزه',
@@ -2223,7 +2223,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'مكتبة';
 $app_list_strings['moduleList']['EmailAddresses'] = 'عنوان البريد الإلكتروني';
-$app_list_strings['project_priority_default'] = 'متوسط';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'عالي',
     'Medium' => 'متوسط',
@@ -2983,13 +2983,13 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '= = = الرجاء أكتب ا�
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'افتح';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'مفتوح',
         'Closed' => 'مغلق',
     );
-$app_list_strings['case_status_default_key'] = 'مفتوحة_جديدة';
+$app_list_strings['case_status_default_key'] = 'Open_New';
 $app_list_strings['case_status_dom'] =
     array(
         'Open_New' => 'جديد',

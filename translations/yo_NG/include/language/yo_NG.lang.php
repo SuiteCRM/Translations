@@ -198,7 +198,7 @@ $app_list_strings = array(
         'Utilities' => 'Nnkan elo',
         'Other' => 'Omiiran',
     ),
-    'lead_source_default_key' => 'Ti ara ẹni',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Ipe tutu',
@@ -230,7 +230,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Ẹlẹda ipinnu akọkọ',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Ẹlẹda ipinnu akọkọ',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Olubasọrọ akọkọ',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Olubasọrọ akọkọ',
@@ -255,7 +255,7 @@ $app_list_strings = array(
         'Net 15' => 'Ipele 15',
         'Net 30' => 'Ipele 30',
     ),
-    'sales_stage_default_key' => 'Ireti',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Ireti',
         'Qualification' => 'Qualification',
@@ -318,13 +318,13 @@ $app_list_strings = array(
         86400 => 'Ojo kan saaju',
     ),
 
-    'task_priority_default' => 'Aarin',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Giga',
         'Medium' => 'Aarin',
         'Low' => 'Kekere',
     ),
-    'task_status_default' => 'Ko ti bere',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Ko ti bere',
         'In Progress' => 'Ni ilosiwaju',
@@ -332,7 +332,7 @@ $app_list_strings = array(
         'Pending Input' => 'Ti nwọle Ti nwọle',
         'Deferred' => 'Ti da duro',
     ),
-    'meeting_status_default' => 'Iseto',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Iseto',
         'Held' => 'Waye',
@@ -345,13 +345,13 @@ $app_list_strings = array(
         'Other' => 'Omiiran',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Iseto',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Iseto',
         'Held' => 'Waye',
         'Not Held' => 'Ko waye',
     ),
-    'call_direction_default' => 'On\'lo',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Oun\'bo',
         'Outbound' => 'On\'lo',
@@ -398,7 +398,7 @@ $app_list_strings = array(
         'Medium' => 'Aarin',
         'Low' => 'Low',
     ),
-    'project_task_priority_default' => 'Aarin',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Ko ti bere',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => 'Wa ni idaduro',
         'Completed' => 'Ti pari',
     ),
-    'project_status_default' => 'Akopamo',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Ojo',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Akanti',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Akanti',
@@ -511,7 +511,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Risiti',
         'AOS_Contracts' => 'Awon adehun',
     ),
-    'issue_priority_default_key' => 'Aarin',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Kiakia',
         'High' => 'Giga',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => 'Aifẹsẹmulẹ',
     ),
 
-    'issue_status_default_key' => 'Titun',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Titun',
         'Assigned' => 'Ayan si',
@@ -537,7 +537,7 @@ $app_list_strings = array(
         'Rejected' => 'Ko',
     ),
 
-    'bug_priority_default_key' => 'Aarin',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Kiakia',
         'High' => 'Giga',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => 'Aifẹsẹmulẹ',
         'Later' => 'Nigbamii',
     ),
-    'bug_status_default_key' => 'Titun',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Titun',
         'Assigned' => 'Ayan si',
@@ -562,7 +562,7 @@ $app_list_strings = array(
         'Pending' => 'Ni isunmotosi',
         'Rejected' => 'Ko',
     ),
-    'bug_type_default_key' => 'Awon kokoro',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Aṣiṣe',
         'Feature' => 'Eya',
@@ -2229,7 +2229,7 @@ Nikan adirẹsi Adirẹsi ni ao lo nigbati o ba n ṣiṣẹ pẹlu Awọn oluba
 
 $app_list_strings['moduleList']['Library'] = 'Ile iwadi';
 $app_list_strings['moduleList']['EmailAddresses'] = 'Adiresi emaili';
-$app_list_strings['project_priority_default'] = 'Aarin';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Giga',
     'Medium' => 'Aarin',

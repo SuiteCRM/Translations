@@ -198,7 +198,7 @@ $app_list_strings = array(
         'Utilities' => 'Хэрэглээ (цахилгаа, ус, бохир, цэвэрлэгээ гм)',
         'Other' => 'Бусад',
     ),
-    'lead_source_default_key' => 'Өөрөө ирсэн',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Хүйтэн дуудлага',
@@ -230,7 +230,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Гол шийдвэр гаргагч',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Гол шийдвэр гаргагч',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Гол холбоо барих',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Гол холбоо барих',
@@ -255,7 +255,7 @@ $app_list_strings = array(
         'Net 15' => 'Net 15',
         'Net 30' => 'Net 30',
     ),
-    'sales_stage_default_key' => 'Сонирхсон',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Сонирхсон',
         'Qualification' => 'Үнэлэлт дүгнэлт',
@@ -318,13 +318,13 @@ $app_list_strings = array(
         86400 => '1 өдрийн өмнө',
     ),
 
-    'task_priority_default' => 'Дундаж',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Өндөр',
         'Medium' => 'Дундаж',
         'Low' => 'Бага',
     ),
-    'task_status_default' => 'Эхлээгүй',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Эхлээгүй',
         'In Progress' => 'Ажиллаж байна',
@@ -332,7 +332,7 @@ $app_list_strings = array(
         'Pending Input' => 'Шийдвэр хүлээж байна',
         'Deferred' => 'Хойшлуулсан',
     ),
-    'meeting_status_default' => 'Төлөвлөсөн',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Төлөвлөсөн',
         'Held' => 'Болсон',
@@ -345,13 +345,13 @@ $app_list_strings = array(
         'Other' => 'Бусад',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Төлөвлөсөн',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Төлөвлөсөн',
         'Held' => 'Болсон',
         'Not Held' => 'Болоогүй',
     ),
-    'call_direction_default' => 'Гарах дуудлага',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Ирсэн дуудлага',
         'Outbound' => 'Гарах дуудлага',
@@ -398,7 +398,7 @@ $app_list_strings = array(
         'Medium' => 'Дундаж',
         'Low' => 'Low',
     ),
-    'project_task_priority_default' => 'Дундаж',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Эхлээгүй',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => 'Хүлээгдсэн',
         'Completed' => 'Дууссан',
     ),
-    'project_status_default' => 'Ноорог',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Өдөр',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Байгууллагууд',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Байгууллага',
@@ -511,7 +511,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Нэхэмжлэх',
         'AOS_Contracts' => 'Гэрээ',
     ),
-    'issue_priority_default_key' => 'Дундаж',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Яаралтай',
         'High' => 'Өндөр',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => 'Хүчингүй',
     ),
 
-    'issue_status_default_key' => 'Шинэ',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Шинэ',
         'Assigned' => 'Хуваарилсан',
@@ -537,7 +537,7 @@ $app_list_strings = array(
         'Rejected' => 'Татгалзсан',
     ),
 
-    'bug_priority_default_key' => 'Дундаж',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Яаралтай',
         'High' => 'Өндөр',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => 'Хүчингүй',
         'Later' => 'Дараа хийх',
     ),
-    'bug_status_default_key' => 'Шинэ',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Шинэ',
         'Assigned' => 'Хуваарилсан',
@@ -562,7 +562,7 @@ $app_list_strings = array(
         'Pending' => 'Хүлээгдсэн',
         'Rejected' => 'Татгалзсан',
     ),
-    'bug_type_default_key' => 'Прог-ын Алдаа',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Дифэкт-Алдаа',
         'Feature' => 'Шинэ функц',
@@ -2230,7 +2230,7 @@ No results matching your search criteria. Try broadening your search.',
 
 $app_list_strings['moduleList']['Library'] = 'Номын сан';
 $app_list_strings['moduleList']['EmailAddresses'] = 'Мэйл хаяг';
-$app_list_strings['project_priority_default'] = 'Дундаж';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Өндөр',
     'Medium' => 'Дундаж',
@@ -2990,7 +2990,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Хариугаа э�
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Нээлттэй';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Нээлттэй',

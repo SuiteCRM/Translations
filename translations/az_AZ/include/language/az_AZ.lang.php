@@ -198,7 +198,7 @@ $app_list_strings = array(
         'Utilities' => 'Kommunal xidmətlər',
         'Other' => 'Digər',
     ),
-    'lead_source_default_key' => 'Özü yaradılmış',
+    'lead_source_default_key' => 'Self Generated',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Soyuq çağırma',
@@ -230,7 +230,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Əsas qərar qəbul edən',
+    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Əsas qərar qəbul edən',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Əsas Əlaqə',
+    'case_relationship_type_default_key' => 'Primary Contact',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Əsas Əlaqə',
@@ -255,7 +255,7 @@ $app_list_strings = array(
         'Net 15' => 'Xalis 15',
         'Net 30' => 'Xalis 30',
     ),
-    'sales_stage_default_key' => 'Kəşfiyyat',
+    'sales_stage_default_key' => 'Prospecting',
     'sales_stage_dom' => array(
         'Prospecting' => 'Kəşfiyyat',
         'Qualification' => 'İxtisas',
@@ -318,13 +318,13 @@ $app_list_strings = array(
         86400 => '1 gün əvvəl',
     ),
 
-    'task_priority_default' => 'Orta',
+    'task_priority_default' => 'Medium',
     'task_priority_dom' => array(
         'High' => 'Yüksək',
         'Medium' => 'Orta',
         'Low' => 'Aşağı',
     ),
-    'task_status_default' => 'Başlamayıb',
+    'task_status_default' => 'Not Started',
     'task_status_dom' => array(
         'Not Started' => 'Başlamayıb',
         'In Progress' => 'Davam edir',
@@ -332,7 +332,7 @@ $app_list_strings = array(
         'Pending Input' => 'Giriş gözləyir',
         'Deferred' => 'Təxirə salınmışdır',
     ),
-    'meeting_status_default' => 'Planlanmışdır',
+    'meeting_status_default' => 'Planned',
     'meeting_status_dom' => array(
         'Planned' => 'Planlanmışdır',
         'Held' => 'Tutulub',
@@ -345,13 +345,13 @@ $app_list_strings = array(
         'Other' => 'Digər',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Planlanmışdır',
+    'call_status_default' => 'Planned',
     'call_status_dom' => array(
         'Planned' => 'Planlanmışdır',
         'Held' => 'Tutulub',
         'Not Held' => 'Tutulmayıb',
     ),
-    'call_direction_default' => 'Çıxış',
+    'call_direction_default' => 'Outbound',
     'call_direction_dom' => array(
         'Inbound' => 'Giriş',
         'Outbound' => 'Çıxış',
@@ -398,7 +398,7 @@ $app_list_strings = array(
         'Medium' => 'Orta',
         'Low' => 'Low',
     ),
-    'project_task_priority_default' => 'Orta',
+    'project_task_priority_default' => 'Medium',
 
     'project_task_status_options' => array(
         'Not Started' => 'Başlamayıb',
@@ -422,7 +422,7 @@ $app_list_strings = array(
         'On_Hold' => 'Saxlamada',
         'Completed' => 'Başa çatmışdır',
     ),
-    'project_status_default' => 'Qaralama',
+    'project_status_default' => 'Draft',
 
     'project_duration_units_dom' => array(
         'Days' => 'Günlər',
@@ -437,7 +437,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Hesablar',
+    'record_type_default_key' => 'Accounts',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Hesab',
@@ -511,7 +511,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Qəbzlər',
         'AOS_Contracts' => 'Müqavilələr',
     ),
-    'issue_priority_default_key' => 'Orta',
+    'issue_priority_default_key' => 'Medium',
     'issue_priority_dom' => array(
         'Urgent' => 'Təcili',
         'High' => 'Yüksək',
@@ -528,7 +528,7 @@ $app_list_strings = array(
         'Invalid' => 'Etibarsız',
     ),
 
-    'issue_status_default_key' => 'Yeni',
+    'issue_status_default_key' => 'New',
     'issue_status_dom' => array(
         'New' => 'Yeni',
         'Assigned' => 'Təyin edilmiş',
@@ -537,7 +537,7 @@ $app_list_strings = array(
         'Rejected' => 'Rədd edilmiş',
     ),
 
-    'bug_priority_default_key' => 'Orta',
+    'bug_priority_default_key' => 'Medium',
     'bug_priority_dom' => array(
         'Urgent' => 'Təcili',
         'High' => 'Yüksək',
@@ -554,7 +554,7 @@ $app_list_strings = array(
         'Invalid' => 'Etibarsız',
         'Later' => 'Sonra',
     ),
-    'bug_status_default_key' => 'Yeni',
+    'bug_status_default_key' => 'New',
     'bug_status_dom' => array(
         'New' => 'Yeni',
         'Assigned' => 'Təyin edilmiş',
@@ -562,7 +562,7 @@ $app_list_strings = array(
         'Pending' => 'Gözləmədə',
         'Rejected' => 'Rədd edilmiş',
     ),
-    'bug_type_default_key' => 'Boşluq',
+    'bug_type_default_key' => 'Bug',
     'bug_type_dom' => array(
         'Defect' => 'Qüsur',
         'Feature' => 'Xüsusiyyət',
@@ -2227,7 +2227,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Kitabxana';
 $app_list_strings['moduleList']['EmailAddresses'] = 'E-poçt Ünvanları';
-$app_list_strings['project_priority_default'] = 'Orta';
+$app_list_strings['project_priority_default'] = 'Medium';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Yüksək',
     'Medium' => 'Orta',
@@ -2987,7 +2987,7 @@ $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '========== Please reply above t
 
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Açmaq';
+$app_list_strings['case_state_default_key'] = 'Open';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Açmaq',
