@@ -254,8 +254,8 @@ $mod_strings = array(
     // Portal Labels
     'LBL_AOP_DISABLED' => 'AOP är inaktiverat. Aktivera det i inställningarna',
     'LBL_CREATE_PORTAL_USER_FAILED' => 'Det gick inte att skapa portalanvändaren',
-    'LBL_ENABLE_PORTAL_USER_FAILED' => 'Misslyckades med att aktivera portalanvändare',
-    'LBL_DISABLE_PORTAL_USER_FAILED' => 'Misslyckades med att inaktivera portalanvändare',
+    'LBL_ENABLE_PORTAL_USER_FAILED' => 'Det gick inte att aktivera portalanvändare',
+    'LBL_DISABLE_PORTAL_USER_FAILED' => 'Det gick inte att inaktivera portalanvändare',
     'LBL_CREATE_PORTAL_USER_SUCCESS' => 'Skapade portalanvändare',
     'LBL_ENABLE_PORTAL_USER_SUCCESS' => 'Aktiverade portalanvändare',
     'LBL_DISABLE_PORTAL_USER_SUCCESS' => 'Inaktiverade portalanvändare',
