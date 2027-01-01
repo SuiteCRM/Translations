@@ -24,8 +24,8 @@
  * Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA
  * 02110-1301 USA.
  *
- * You can contact SugarCRM, Inc. headquarters at 10050 North Wolfe Road,
- * SW2-130, Cupertino, CA 95014, USA. or at email address contact@sugarcrm.com.
+ * You can contact SugarCRM, Inc. huvudkontor på 10050 North Wolfe Road,
+ * SW2-130, Cupertino, CA 95014, USA. eller via e-post till contact@sugarcrm.com.
  *
  * The interactive user interfaces in modified source and object code versions
  * of this program must display Appropriate Legal Notices, as required under
@@ -65,9 +65,9 @@
         {{/if}}
         <td class='dataField' width='1%'>
             {{*
-            This is custom code that you may set to show on the second column of the address
-            table.  An example would be the "Copy" button present from the Accounts detailview.
-            See modules/Accounts/views/view.detail.php to see the value being set
+            Det här är anpassad kod som du kan ange för att visa i adressens andra kolumn
+            tabell.  Ett exempel är knappen ”Kopiera” i detaljvyn för konton.
+            Se modules/Accounts/views/view.detail.php för att se vilket värde som anges
             *}}
             {$custom_code_{{$displayParams.key}}}
         </td>
