@@ -1,18 +1,18 @@
 {*
 /**
  *
- * SugarCRM Community Edition este un program de management al relațiilor cu clienții dezvoltat de
+ * SugarCRM Community Edition is a customer relationship management program developed by
  * SugarCRM, Inc. Copyright (C) 2004-2013 SugarCRM Inc.
  *
  * SuiteCRM is an extension to SugarCRM Community Edition developed by SalesAgility Ltd.
  * Copyright (C) 2011 - 2019 SalesAgility Ltd.
  *
- * Acest program este software gratuit; îl puteți redistribui şi/sau modifica sub
- * termenii licenței publice generale GNU Affero General Public License versiunea 3, publicată de către
- * Fundația Software Gratuit cu adăugarea următoarei permisiuni adăugate
- * la secţiunea 15, după cum este permis la Secțiunea 7 (a): PENTRU ORICE PARTE A OPEREI REGLEMENTATE
- * ÎN CARE DREPTURILE DE AUTOR SUNT DEȚINUTE DE SUGARCRM, SUGARCRM EXCLUDE GARANȚIA
- PRIVIND NEÎNCĂLCAREA DREPTURILOR TERȚILOR.
+ * This program is free software; you can redistribute it and/or modify it under
+ * the terms of the GNU Affero General Public License version 3 as published by the
+ * Free Software Foundation with the addition of the following permission added
+ * to Section 15 as permitted in Section 7(a): FOR ANY PART OF THE COVERED WORK
+ * IN WHICH THE COPYRIGHT IS OWNED BY SUGARCRM, SUGARCRM DISCLAIMS THE WARRANTY
+ * OF NON INFRINGEMENT OF THIRD PARTY RIGHTS.
  *
  * This program is distributed in the hope that it will be useful, but WITHOUT
  * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
@@ -28,10 +28,10 @@
  * SW2-130, Cupertino, CA 95014, USA. or at email address contact@sugarcrm.com.
  *
  * The interactive user interfaces in modified source and object code versions
- * Acest program trebuie să afișeze notificări juridice corespunzătoare, în conformitate cu
- * Secțiunea 5 a GNU Affero General Public License, versiunea 3.
+ * of this program must display Appropriate Legal Notices, as required under
+ * Section 5 of the GNU Affero General Public License version 3.
  *
- * În conformitate cu Secțiunea 7 litera (b) din GNU Affero General Public License, versiunea 3
+ * In accordance with Section 7(b) of the GNU Affero General Public License version 3,
  * these Appropriate Legal Notices must retain the display of the "Powered by
  * SugarCRM" logo and "Supercharged by SuiteCRM" logo. If the display of the logos is not
  * reasonably feasible for technical reasons, the Appropriate Legal Notices must

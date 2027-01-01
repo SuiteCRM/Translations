@@ -129,7 +129,7 @@ $mod_strings['LBL_CONFIG_ADDRESS_TYPE_FOR_MEETINGS'] = 'Adresstyp för möten:';
 $mod_strings['LBL_CONFIG_ADDRESS_TYPE_FOR_PROSPECTS'] = 'Adresstyp för prospekt/mål:';
 $mod_strings['LBL_CONFIG_RELATED_OBJECT_THRU_FLEX_RELATE'] = 'Relaterat objekt via Flex Relate-fält';
 
-$mod_strings['LBL_CONFIG_MARKER_GROUP_FIELD_SETTINGS_TITLE'] = "Inställningar för markörgruppsfält: Detta definierar det ”fält” som används som gruppparameter när markörer visas på en karta. Exempel: assigned_user_name, industry, status, sales_stage, priority";
+$mod_strings['LBL_CONFIG_MARKER_GROUP_FIELD_SETTINGS_TITLE'] = "Inställningar för markörgruppens fält. Här anges det fält som används som gruppparameter när markörer visas på en karta. Exempel: assigned_user_name, industry, status, sales_stage, priority";
 $mod_strings['LBL_CONFIG_GROUP_FIELD_FOR'] = 'Gruppfält för ';
 $mod_strings['LBL_CONFIG_GROUP_FIELD_FOR_ACCOUNTS'] = 'Gruppfält för konton:';
 $mod_strings['LBL_CONFIG_GROUP_FIELD_FOR_CONTACTS'] = 'Gruppfält för kontakter:';

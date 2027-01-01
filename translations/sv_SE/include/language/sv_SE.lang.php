@@ -200,7 +200,7 @@ $app_list_strings = array(
         'Utilities' => 'Verktyg',
         'Other' => 'Annat',
     ),
-    'lead_source_default_key' => 'Self Generated',
+    'lead_source_default_key' => 'Självgenererad',
     'lead_source_dom' => array(
         '' => '',
         'Cold Call' => 'Kallsamtal',
@@ -244,7 +244,7 @@ $app_list_strings = array(
     ],
     //Note:  do not translate opportunity_relationship_type_default_key
 //       it is the key for the default opportunity_relationship_type_dom value
-    'opportunity_relationship_type_default_key' => 'Primary Decision Maker',
+    'opportunity_relationship_type_default_key' => 'Primär beslutsfattare',
     'opportunity_relationship_type_dom' => array(
         '' => '',
         'Primary Decision Maker' => 'Primär beslutsfattare',
@@ -258,7 +258,7 @@ $app_list_strings = array(
     ),
     //Note:  do not translate case_relationship_type_default_key
 //       it is the key for the default case_relationship_type_dom value
-    'case_relationship_type_default_key' => 'Primary Contact',
+    'case_relationship_type_default_key' => 'Primär kontakt',
     'case_relationship_type_dom' => array(
         '' => '',
         'Primary Contact' => 'Primär kontakt',
@@ -269,7 +269,7 @@ $app_list_strings = array(
         'Net 15' => '15 dagar netto',
         'Net 30' => '30 dagar netto',
     ),
-    'sales_stage_default_key' => 'Prospecting',
+    'sales_stage_default_key' => 'Prospektering',
     'sales_stage_dom' => array(
         'Prospecting' => 'Prospektering',
         'Qualification' => 'Kvalifikation',
@@ -359,13 +359,13 @@ $app_list_strings = array(
         86400 => '1 dag',
     ),
 
-    'task_priority_default' => 'Medium',
+    'task_priority_default' => 'Medel',
     'task_priority_dom' => array(
         'High' => 'Hög',
         'Medium' => 'Medel',
         'Low' => 'Låg',
     ),
-    'task_status_default' => 'Not Started',
+    'task_status_default' => 'Inte påbörjad',
     'task_status_dom' => array(
         'Not Started' => 'Inte påbörjad',
         'In Progress' => 'Under Pågående',
@@ -373,7 +373,7 @@ $app_list_strings = array(
         'Pending Input' => 'Inväntar information',
         'Deferred' => 'Uppskjuten',
     ),
-    'meeting_status_default' => 'Planned',
+    'meeting_status_default' => 'Planerad',
     'meeting_status_dom' => array(
         'Planned' => 'Planerad',
         'Held' => 'Genomfört',
@@ -386,13 +386,13 @@ $app_list_strings = array(
         'Other' => 'Övrigt',
         'Sugar' => 'SuiteCRM',
     ),
-    'call_status_default' => 'Planned',
+    'call_status_default' => 'Planerad',
     'call_status_dom' => array(
         'Planned' => 'Planerad',
         'Held' => 'Genomfört',
         'Not Held' => 'Ej genomfört',
     ),
-    'call_direction_default' => 'Outbound',
+    'call_direction_default' => 'Utgående',
     'call_direction_dom' => array(
         'Inbound' => 'Inkommande',
         'Outbound' => 'Utgående',
@@ -439,7 +439,7 @@ $app_list_strings = array(
         'Medium' => 'Medel',
         'Low' => 'Låg',
     ),
-    'project_task_priority_default' => 'Medium',
+    'project_task_priority_default' => 'Medel',
 
     'project_task_status_options' => array(
         'Not Started' => 'Inte påbörjad',
@@ -463,7 +463,7 @@ $app_list_strings = array(
         'On_Hold' => 'Avvaktar',
         'Completed' => 'Slutförd',
     ),
-    'project_status_default' => 'Draft',
+    'project_status_default' => 'Utkast',
 
     'project_duration_units_dom' => array(
         'Days' => 'Dagar',
@@ -478,7 +478,7 @@ $app_list_strings = array(
 
     // Note:  do not translate record_type_default_key
     //        it is the key for the default record_type_module value
-    'record_type_default_key' => 'Accounts',
+    'record_type_default_key' => 'Konton',
     'record_type_display' => array(
         '' => '',
         'Accounts' => 'Företag',
@@ -552,7 +552,7 @@ $app_list_strings = array(
         'AOS_Invoices' => 'Fakturor',
         'AOS_Contracts' => 'Kontrakt',
     ),
-    'issue_priority_default_key' => 'Medium',
+    'issue_priority_default_key' => 'Medel',
     'issue_priority_dom' => array(
         'Urgent' => 'Akut',
         'High' => 'Hög',
@@ -569,7 +569,7 @@ $app_list_strings = array(
         'Invalid' => 'Ogiltig',
     ),
 
-    'issue_status_default_key' => 'New',
+    'issue_status_default_key' => 'Ny',
     'issue_status_dom' => array(
         'New' => 'Ny',
         'Assigned' => 'Tilldelad',
@@ -578,7 +578,7 @@ $app_list_strings = array(
         'Rejected' => 'Avvisad',
     ),
 
-    'bug_priority_default_key' => 'Medium',
+    'bug_priority_default_key' => 'Medel',
     'bug_priority_dom' => array(
         'Urgent' => 'Brådskande',
         'High' => 'Hög',
@@ -595,7 +595,7 @@ $app_list_strings = array(
         'Invalid' => 'Ogiltig',
         'Later' => 'Senare',
     ),
-    'bug_status_default_key' => 'New',
+    'bug_status_default_key' => 'Ny',
     'bug_status_dom' => array(
         'New' => 'Ny',
         'Assigned' => 'Tilldelad',
@@ -603,7 +603,7 @@ $app_list_strings = array(
         'Pending' => 'Väntande',
         'Rejected' => 'Avvisad',
     ),
-    'bug_type_default_key' => 'Bug',
+    'bug_type_default_key' => 'Fel',
     'bug_type_dom' => array(
         'Defect' => 'Defekt',
         'Feature' => 'Funktion',
@@ -1226,7 +1226,7 @@ $app_strings = array(
     'LBL_Blank' => ' ', /*for 508 compliance fix*/
     'LBL_ID_FF_ADD' => 'Lägg till', /*for 508 compliance fix*/
     'LBL_ID_FF_ADD_EMAIL' => 'Lägg till e-postadress', /*for 508 compliance fix*/
-    'LBL_HIDE_SHOW' => 'Visa/Dölj', /*for 508 compliance fix*/
+    'LBL_HIDE_SHOW' => 'Dölj/Visa', /*for 508 compliance fix*/
     'LBL_DELETE_INLINE' => 'Radera', /*for 508 compliance fix*/
     'LBL_ID_FF_CLEAR' => 'Rensa', /*for 508 compliance fix*/
     'LBL_ID_FF_VCARD' => 'vCard', /*for 508 compliance fix*/
@@ -1352,7 +1352,7 @@ $app_strings = array(
     'LBL_EMAIL_ERROR_GENERAL_TITLE' => 'Ett fel har uppstått.',
     'LBL_EMAIL_ERROR_MESSAGE_DELETED' => 'Meddelande raderat från servern.',
     'LBL_EMAIL_ERROR_IMAP_MESSAGE_DELETED' => 'Meddelandet är borttaget från servern eller flyttat till en annan mapp.',
-    'LBL_EMAIL_ERROR_MAILSERVERCONNECTION' => 'Misslyckades att koppla upp mot servern. Var god kontakta din administratör',
+    'LBL_EMAIL_ERROR_MAILSERVERCONNECTION' => 'Det gick inte att ansluta till e-postservern. Kontakta din administratör.',
     'LBL_EMAIL_ERROR_MOVE' => 'Flytt av epost mellan servrar och/eller epostkonton stödjs ej för tillfället.',
     'LBL_EMAIL_ERROR_MOVE_TITLE' => 'Fel vid flytt',
     'LBL_EMAIL_ERROR_NAME' => 'Namn är obligatoriskt',
@@ -1663,7 +1663,7 @@ $app_strings = array(
     'LBL_DONE_BUTTON_TITLE' => 'Klar',
     'LBL_FAVORITES' => 'Favoriter',
     'LBL_VCARD' => 'vCard',
-    'LBL_EMPTY_VCARD' => 'Vänligen välj vCard fil',
+    'LBL_EMPTY_VCARD' => 'Välj en vCard-fil',
     'LBL_EMPTY_REQUIRED_VCARD' => 'vCard har inte alla obligatoriska fält för denna modul. Se suitecrm.log för detaljer.',
     'LBL_VCARD_ERROR_FILESIZE' => 'Den uppladdade filen överskrider storleksgränsen 30000 byte som har angetts i HTML-formuläret.',
     'LBL_VCARD_ERROR_DEFAULT' => 'Det gick inte att överföra vCard-filen. Se suitecrm.log för detaljer.',
@@ -2437,12 +2437,12 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Powered By SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM har utvecklats och sammanställts av <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. Programmet tillhandahålls I BEFINTLIGT SKICK, utan garanti. Licensierat under AGPLv3.',
     'LBL_SUITE_DESC2' => 'Detta program är fri programvara; Du kan vidaredistribuera det och/eller modifiera det enligt villkoren i GNU Affero General Public License version 3 som publicerats av Free Software Foundation, inklusive ytterligare tillstånd som anges i rubriken källkod.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM är ett varumärke som tillhör SuiteCRM Ltd. Alla andra företags- och produktnamn kan vara varumärken som tillhör respektive företag.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Återställ lösenord',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Skicka anmälningsbekräftelse',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Bekräfta anmälan för konto/kontakt/lead/prospekt',
-    'LBL_CONFIRM_OPT_IN_IS_DISABLED' => 'Anmälan är inaktiverad. Kontakta administratör.',
-    'LBL_CONTACT_HAS_NO_PRIMARY_EMAIL' => 'Kontakten saknar primär e-postadress',
+    'LBL_CONFIRM_OPT_IN_IS_DISABLED' => 'Utskick av bekräftelsemeddelanden för samtycke är inaktiverade. Aktivera alternativet för bekräftat samtycke i e-postinställningarna eller kontakta din administratör.',
+    'LBL_CONTACT_HAS_NO_PRIMARY_EMAIL' => 'Det går inte att skicka ett bekräftelsemeddelande för samtycke eftersom kontakten saknar primär e-postadress.',
     'LBL_CONFIRM_EMAIL_SENDING_FAILED' => 'E-postmeddelandet skickades inte',
     'LBL_CONFIRM_EMAIL_SENT' => 'E-postmeddelandet skickades',
 
@@ -2476,7 +2476,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'Tvåfaktorsautentisering har inaktiverats',
     'LBL_FACTOR_AUTH_SUCCESS' => 'Tvåfaktorsautentisering lyckades',
     'LBL_FACTOR_AUTH_FAIL' => "Tvåfaktorsautentisering misslyckades. Försök igen.",
-    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Too many incorrect codes. Try again later.',
+    'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'För många felaktiga koder. Försök igen senare.',
 
     'LBL_VERIFY_2FA' => 'Verifiera kod',
     'LBL_TWO_FACTOR_AUTH' => 'Tvåfaktorsautentisering',
@@ -2493,7 +2493,7 @@ $app_strings = array(
 
 $app_list_strings['moduleList']['Library'] = 'Bibliotek';
 $app_list_strings['moduleList']['EmailAddresses'] = 'E-postadress';
-$app_list_strings['project_priority_default'] = 'Medium';
+$app_list_strings['project_priority_default'] = 'Medel';
 $app_list_strings['project_priority_options'] = array(
     'High' => 'Hög',
     'Medium' => 'Medel',
@@ -3248,7 +3248,7 @@ $app_list_strings['moduleList']['AOP_Case_Updates'] = 'Händelse uppdatering';
 $app_strings['LBL_AOP_EMAIL_REPLY_DELIMITER'] = '=== Vänligen svara ovanför raden ===';
 
 //aop
-$app_list_strings['case_state_default_key'] = 'Open';
+$app_list_strings['case_state_default_key'] = 'Öppen';
 $app_list_strings['case_state_dom'] =
     array(
         'Open' => 'Öppna',
@@ -3959,8 +3959,8 @@ $app_list_strings['email_confirmed_opt_in_dom'] = array(
     'confirmed-opt-in' => 'Bekräfta anmälan'
 );
 
-$app_strings['RESPONSE_SEND_CONFIRM_OPT_IN_EMAIL'] = 'Bekräftelse email har lagts till email kön för %s email adressen(adresserna). ';
-$app_strings['RESPONSE_SEND_CONFIRM_OPT_IN_EMAIL_NOT_OPT_IN'] = 'Kan ej skicka email till%s email adress(er), då medgivande saknas. ';
+$app_strings['RESPONSE_SEND_CONFIRM_OPT_IN_EMAIL'] = 'Bekräftelsemeddelandet om samtycke har lagts i e-postkön för %s e-postadress(er). ';
+$app_strings['RESPONSE_SEND_CONFIRM_OPT_IN_EMAIL_NOT_OPT_IN'] = 'Det går inte att skicka e-post till %s e-postadress(er) eftersom mottagarna inte har gett sitt medgivande. ';
 $app_strings['RESPONSE_SEND_CONFIRM_OPT_IN_EMAIL_MISSING_EMAIL_ADDRESS_ID'] = '%s emailadress saknar giltigt id. ';
 
 $app_strings['ERR_TWO_FACTOR_FAILED'] = 'Tvåfaktorsautentisering misslyckades';
@@ -4223,7 +4223,7 @@ $app_strings['LBL_TCPDF_ENGINE'] = 'TCPDF motor';
 
 
 $app_strings['ERR_INVALID_FILE_NAME'] = 'Ogiltigt filnamn:';
-$app_strings['LBL_LOGGER_VALID_FILENAME_CHARACTERS'] = 'Detta kan bara vara alfanumeriska tecken, plus \'.\' , \'-\' och \'_\'';
+$app_strings['LBL_LOGGER_VALID_FILENAME_CHARACTERS'] = 'Endast alfanumeriska tecken samt ”.”, ”-” och ”_” är tillåtna';
 $app_strings['LBL_LOGGER_INVALID_FILENAME'] = 'Ogiltigt filnamn för import';
 
 $app_strings['LBL_PASSWORD_SET_NEW_VALUE_TO_RESET'] = 'Lösenordet är angivet. Ange ett värde för att välja ett nytt lösenord.';
@@ -4474,7 +4474,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Det går inte att hitta dokumentrev
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Vill du ta bort den här revisionen?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Dokumentet hittades inte.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'Ett eller flera bifogade dokument har tagits bort och kan inte skickas.';
-$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'You do not have access to one or more of the attachments, so the email was not sent.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'Du saknar åtkomst till en eller flera bilagor, så meddelandet skickades inte.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'Den här posten kan inte avfärdas medan den fortfarande pågår.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Det gick inte att avfärda. Försök igen.';
