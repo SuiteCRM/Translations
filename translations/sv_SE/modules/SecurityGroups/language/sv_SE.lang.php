@@ -121,7 +121,7 @@ $mod_strings = array(
     'LBL_ERROR_EXPORT_WHERE_CHANGED' => 'Uppdateringen misslyckades eftersom sökfiltret ändrades. Försök igen.',
 
     'LBL_INBOUND_EMAIL' => 'Konto för inkommande e-post',
-    'LBL_INBOUND_EMAIL_DESC' => 'Tillåt endast åtkomst till ett e-postkonto om användaren tillhör en grupp som är tilldelad e-postkontot.',
+    'LBL_INBOUND_EMAIL_DESC' => 'Tillåt endast åtkomst till ett e-postkonto om användaren tillhör en grupp som tilldelats e-postkontot.',
     'LBL_PRIMARY_GROUP' => 'Primär grupp',
     'LBL_CHECKMARK' => 'Kryssruta',
 
