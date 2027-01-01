@@ -155,7 +155,7 @@ $mod_strings = array(
     'LBL_SCHEDULING_FORM_TITLE' => 'Resurslista',
     'LBL_REMOVE' => 'Ta bort',
     'LBL_VIEW_DETAIL' => 'Visa detaljer',
-    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Use Business Hours',
+    'LBL_OVERRIDE_BUSINESS_HOURS' => 'Använd kontorstider',
 
     'LBL_IMPORT_PROJECTS' => 'Importera projekt',
 
@@ -175,7 +175,7 @@ $mod_strings = array(
     'LBL_PROJECT_CONTACTS_1_FROM_CONTACTS_TITLE' => 'Projektkontakter från kontakttitel',
     'LBL_AM_PROJECTTEMPLATES_PROJECT_1_FROM_PROJECT_TITLE' => 'Projektmallar: Projekt från projekt titel',
     'LBL_AOS_QUOTES_PROJECT' => 'Offerter: Projekt',
-    'LBL_TASKS_NOT_FOUND' => 'Det finns inga uppgifter att bygga Gantttabellen',
+    'LBL_TASKS_NOT_FOUND' => 'Det finns inga uppgifter att bygga gantttabellen av',
 
 
     'LBL_ASCENDING' => 'Stigande',

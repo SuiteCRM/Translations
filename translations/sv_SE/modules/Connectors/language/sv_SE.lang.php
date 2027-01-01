@@ -45,7 +45,7 @@ if (!defined('sugarEntry') || !sugarEntry) {
 
 $mod_strings = array(
 
-    'LBL_ADMINISTRATION_MAIN' => '"Connector" inställningar',
+    'LBL_ADMINISTRATION_MAIN' => 'Anslutningsinställningar',
     'LBL_AVAILABLE' => 'Tillgänglig',
     'LBL_BACK' => '< Tillbaka',
     'LBL_CONFIRM_CONTINUE_SAVE' => 'Några obligatoriska fält har lämnats tomma, fullfölj och spara ändringar?',
@@ -54,7 +54,7 @@ $mod_strings = array(
     'LBL_DEFAULT' => 'Standard',
     'LBL_DISABLED' => 'Inaktiverad',
     'LBL_ENABLED' => 'Aktiverad',
-    'LBL_EXTERNAL' => 'Gör det möjligt för användare att skapa poster för externa konton för denna "connector".',
+    'LBL_EXTERNAL' => 'Låt användare skapa externa kontoposter för den här anslutningen.',
     'LBL_EXTERNAL_SET_PROPERTIES' => ' För att kunna använda denna "connector" måste även egenskaperna ställas in på Ange "connector" egenskaper inställningssidan.',
     'LBL_MERGE' => 'Slå ihop',
     'LBL_MODIFY_DISPLAY_TITLE' => 'Aktivera "Connectors"',

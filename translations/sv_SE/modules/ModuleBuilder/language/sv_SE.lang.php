@@ -618,7 +618,7 @@ $mod_strings = array(
     'LBL_POPHELP_IMPORTABLE' => '<b>Ja</b>: Fältet kommer att inkluderas vid en importåtgärd.<br><b>Nej</b>: Fältet kommer inte att inkluderas vid en import.<br><b>Obligatorisk</b>: Ett värde för fältet måste anges vid varje import.',
     'LBL_POPHELP_IMAGE_WIDTH' => 'Ange ett tal för Bredden, mätt i pixlar.<br> Den uppladdade bilden kommer att skalas till denna Bredd.',
     'LBL_POPHELP_IMAGE_HEIGHT' => 'Ange ett tal för Höjden, mätt i pixlar.<br> Den uppladdade bilden kommer att skalas till denna Höjd.',
-    'LBL_POPHELP_DUPLICATE_MERGE' => '<b>Aktiverad</b>: Fältet kommer att visas i funktionen Sammanslå Dubletter, men kommer inte att vara tillgänglig att användas i filteregenskaperna för funktionen Hitta dubbletter.<br><b>Inaktiverad</b>: Fältet kommer inte att visas i funktionen Sammanslå Dubbletter, och kommer inte att vara tillgänglig att användas i filteregenskaperna för funktionen Hitta dubbletter.',
+    'LBL_POPHELP_DUPLICATE_MERGE' => '<b>Aktiverad</b>: Fältet visas i funktionen Slå samman dubbletter men kan inte användas som filtervillkor i Hitta dubbletter.<br><b>Inaktiverad</b>: Fältet visas inte i Slå samman dubbletter och kan inte användas som filtervillkor i Hitta dubbletter.<br><b>Filter</b>: Fältet visas i Slå samman dubbletter och kan användas som filtervillkor i Hitta dubbletter.<br><b>Förvalt filter</b>: Fältet visas i Slå samman dubbletter och används som standard som filtervillkor i Hitta dubbletter.<br><b>Endast filter</b>: Fältet visas inte i Slå samman dubbletter men kan användas som filtervillkor i Hitta dubbletter.',
 
 //Revert Module labels
     'LBL_RESET' => 'Återställ',
