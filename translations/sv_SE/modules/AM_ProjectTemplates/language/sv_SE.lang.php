@@ -137,7 +137,7 @@ $mod_strings = array(
     'LBL_NO_ACCESS' => 'Du har inte behörighet att skapa $module',
     'LBL_SCHEDULING_FORM_TITLE' => 'Resurslista',
     'LBL_NONE' => 'Ingen',
-    'LBL_TASKS_NOT_FOUND' => 'Det finns inga uppgifter att bygga gantttabellen av',
+    'LBL_TASKS_NOT_FOUND' => 'Det finns inga uppgifter att bygga Gantt-tabellen',
 
     'LBL_AM_PROJECTTEMPLATES_PROJECT_1_FROM_PROJECT_TITLE' => 'Projektmallar: Projekt från projekt titel',
 
